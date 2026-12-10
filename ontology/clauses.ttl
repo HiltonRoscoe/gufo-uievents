@@ -1,0 +1,2543 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#clauses> a owl:Ontology ;
+    dc:title "gUFO-UI Events clause manifest"@en ;
+    rdfs:comment "Section ids of the four pinned editions. Headings only. One clause per section id. Not part of the reasoned ontology."@en .
+
+uievents:Clause-title a cov:Clause ;
+    cov:clauseNumber "title" ;
+    cov:clauseTitle "Pointer Events"@en ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-subtitle a cov:Clause ;
+    cov:clauseNumber "subtitle" ;
+    cov:clauseTitle "Level 4"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-abstract a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "Abstract"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-sotd a cov:Clause ;
+    cov:clauseNumber "sotd" ;
+    cov:clauseTitle "Status of This Document"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-table-of-contents a cov:Clause ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:clauseTitle "Table of Contents"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-x1-introduction a cov:Clause ;
+    cov:clauseNumber "x1-introduction" ;
+    cov:clauseTitle "1. Introduction"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x2-conformance a cov:Clause ;
+    cov:clauseNumber "x2-conformance" ;
+    cov:clauseTitle "2. Conformance"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-pointer-events-and-interfaces a cov:Clause ;
+    cov:clauseNumber "x3-pointer-events-and-interfaces" ;
+    cov:clauseTitle "3. Pointer Events and interfaces"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x3-1-pointerevent-interface a cov:Clause ;
+    cov:clauseNumber "x3-1-pointerevent-interface" ;
+    cov:clauseTitle "3.1 PointerEvent interface"@en ;
+    cov:parentClause uievents:Clause-x3-pointer-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-1-button-states a cov:Clause ;
+    cov:clauseNumber "x3-1-1-button-states" ;
+    cov:clauseTitle "3.1.1 Button states"@en ;
+    cov:parentClause uievents:Clause-x3-1-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x3-1-1-1-chorded-button-interactions a cov:Clause ;
+    cov:clauseNumber "x3-1-1-1-chorded-button-interactions" ;
+    cov:clauseTitle "3.1.1.1 Chorded button interactions"@en ;
+    cov:parentClause uievents:Clause-x3-1-1-button-states ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-1-2-the-button-property a cov:Clause ;
+    cov:clauseNumber "x3-1-1-2-the-button-property" ;
+    cov:clauseTitle "3.1.1.2 The button property"@en ;
+    cov:parentClause uievents:Clause-x3-1-1-button-states ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-1-3-the-buttons-property a cov:Clause ;
+    cov:clauseNumber "x3-1-1-3-the-buttons-property" ;
+    cov:clauseTitle "3.1.1.3 The buttons property"@en ;
+    cov:parentClause uievents:Clause-x3-1-1-button-states ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-2-the-primary-pointer a cov:Clause ;
+    cov:clauseNumber "x3-1-2-the-primary-pointer" ;
+    cov:clauseTitle "3.1.2 The primary pointer"@en ;
+    cov:parentClause uievents:Clause-x3-1-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-3-firing-events-using-the-pointerevent-interface a cov:Clause ;
+    cov:clauseNumber "x3-1-3-firing-events-using-the-pointerevent-interface" ;
+    cov:clauseTitle "3.1.3 Firing events using the PointerEvent interface"@en ;
+    cov:parentClause uievents:Clause-x3-1-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-3-1-attributes-and-default-actions a cov:Clause ;
+    cov:clauseNumber "x3-1-3-1-attributes-and-default-actions" ;
+    cov:clauseTitle "3.1.3.1 Attributes and default actions"@en ;
+    cov:parentClause uievents:Clause-x3-1-3-firing-events-using-the-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-3-2-process-pending-pointer-capture a cov:Clause ;
+    cov:clauseNumber "x3-1-3-2-process-pending-pointer-capture" ;
+    cov:clauseTitle "3.1.3.2 Process pending pointer capture"@en ;
+    cov:parentClause uievents:Clause-x3-1-3-firing-events-using-the-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-3-3-suppressing-a-pointer-event-stream a cov:Clause ;
+    cov:clauseNumber "x3-1-3-3-suppressing-a-pointer-event-stream" ;
+    cov:clauseTitle "3.1.3.3 Suppressing a pointer event stream"@en ;
+    cov:parentClause uievents:Clause-x3-1-3-firing-events-using-the-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-4-boundary-events-caused-by-layout-changes a cov:Clause ;
+    cov:clauseNumber "x3-1-4-boundary-events-caused-by-layout-changes" ;
+    cov:clauseTitle "3.1.4 Boundary events caused by layout changes"@en ;
+    cov:parentClause uievents:Clause-x3-1-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-1-5-converting-between-tiltx-tilty-and-altitudeangle-azimuthangle a cov:Clause ;
+    cov:clauseNumber "x3-1-5-converting-between-tiltx-tilty-and-altitudeangle-azimuthangle" ;
+    cov:clauseTitle "3.1.5 Converting between tiltX / tiltY and altitudeAngle / azimuthAngle"@en ;
+    cov:parentClause uievents:Clause-x3-1-pointerevent-interface ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-2-pointerevent-algorithms a cov:Clause ;
+    cov:clauseNumber "x3-2-pointerevent-algorithms" ;
+    cov:clauseTitle "3.2 PointerEvent Algorithms"@en ;
+    cov:parentClause uievents:Clause-x3-pointer-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x3-2-1-initialize-a-pointerevent a cov:Clause ;
+    cov:clauseNumber "x3-2-1-initialize-a-pointerevent" ;
+    cov:clauseTitle "3.2.1 initialize a PointerEvent"@en ;
+    cov:parentClause uievents:Clause-x3-2-pointerevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-2-2-create-a-pointerevent a cov:Clause ;
+    cov:clauseNumber "x3-2-2-create-a-pointerevent" ;
+    cov:clauseTitle "3.2.2 create a PointerEvent"@en ;
+    cov:parentClause uievents:Clause-x3-2-pointerevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-2-3-create-pointerevent-from-mouseevent a cov:Clause ;
+    cov:clauseNumber "x3-2-3-create-pointerevent-from-mouseevent" ;
+    cov:clauseTitle "3.2.3 create PointerEvent from MouseEvent"@en ;
+    cov:parentClause uievents:Clause-x3-2-pointerevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-pointer-event-types a cov:Clause ;
+    cov:clauseNumber "x3-3-pointer-event-types" ;
+    cov:clauseTitle "3.3 Pointer Event types"@en ;
+    cov:parentClause uievents:Clause-x3-pointer-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x3-3-1-pointerover a cov:Clause ;
+    cov:clauseNumber "x3-3-1-pointerover" ;
+    cov:clauseTitle "3.3.1 pointerover"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-2-pointerenter a cov:Clause ;
+    cov:clauseNumber "x3-3-2-pointerenter" ;
+    cov:clauseTitle "3.3.2 pointerenter"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-3-pointerdown a cov:Clause ;
+    cov:clauseNumber "x3-3-3-pointerdown" ;
+    cov:clauseTitle "3.3.3 pointerdown"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-4-pointermove a cov:Clause ;
+    cov:clauseNumber "x3-3-4-pointermove" ;
+    cov:clauseTitle "3.3.4 pointermove"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-5-pointerrawupdate a cov:Clause ;
+    cov:clauseNumber "x3-3-5-pointerrawupdate" ;
+    cov:clauseTitle "3.3.5 pointerrawupdate"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-6-pointerup a cov:Clause ;
+    cov:clauseNumber "x3-3-6-pointerup" ;
+    cov:clauseTitle "3.3.6 pointerup"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-7-pointercancel a cov:Clause ;
+    cov:clauseNumber "x3-3-7-pointercancel" ;
+    cov:clauseTitle "3.3.7 pointercancel"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-8-pointerout a cov:Clause ;
+    cov:clauseNumber "x3-3-8-pointerout" ;
+    cov:clauseTitle "3.3.8 pointerout"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-9-pointerleave a cov:Clause ;
+    cov:clauseNumber "x3-3-9-pointerleave" ;
+    cov:clauseTitle "3.3.9 pointerleave"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-10-gotpointercapture a cov:Clause ;
+    cov:clauseNumber "x3-3-10-gotpointercapture" ;
+    cov:clauseTitle "3.3.10 gotpointercapture"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-11-lostpointercapture a cov:Clause ;
+    cov:clauseNumber "x3-3-11-lostpointercapture" ;
+    cov:clauseTitle "3.3.11 lostpointercapture"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-12-click-auxclick-and-contextmenu a cov:Clause ;
+    cov:clauseNumber "x3-3-12-click-auxclick-and-contextmenu" ;
+    cov:clauseTitle "3.3.12 click , auxclick , and contextmenu"@en ;
+    cov:parentClause uievents:Clause-x3-3-pointer-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-12-1-event-attributes a cov:Clause ;
+    cov:clauseNumber "x3-3-12-1-event-attributes" ;
+    cov:clauseTitle "3.3.12.1 Event attributes"@en ;
+    cov:parentClause uievents:Clause-x3-3-12-click-auxclick-and-contextmenu ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-12-2-event-coordinates a cov:Clause ;
+    cov:clauseNumber "x3-3-12-2-event-coordinates" ;
+    cov:clauseTitle "3.3.12.2 Event coordinates"@en ;
+    cov:parentClause uievents:Clause-x3-3-12-click-auxclick-and-contextmenu ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-3-12-3-event-dispatch a cov:Clause ;
+    cov:clauseNumber "x3-3-12-3-event-dispatch" ;
+    cov:clauseTitle "3.3.12.3 Event dispatch"@en ;
+    cov:parentClause uievents:Clause-x3-3-12-click-auxclick-and-contextmenu ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x4-extensions-to-the-element-interface a cov:Clause ;
+    cov:clauseNumber "x4-extensions-to-the-element-interface" ;
+    cov:clauseTitle "4. Extensions to the Element interface"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x5-extensions-to-the-globaleventhandlers-mixin a cov:Clause ;
+    cov:clauseNumber "x5-extensions-to-the-globaleventhandlers-mixin" ;
+    cov:clauseTitle "5. Extensions to the GlobalEventHandlers mixin"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x6-extensions-to-the-navigator-interface a cov:Clause ;
+    cov:clauseNumber "x6-extensions-to-the-navigator-interface" ;
+    cov:clauseTitle "6. Extensions to the Navigator interface"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x7-declaring-direct-manipulation-behavior a cov:Clause ;
+    cov:clauseNumber "x7-declaring-direct-manipulation-behavior" ;
+    cov:clauseTitle "7. Declaring direct manipulation behavior"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x7-1-the-touch-action-css-property a cov:Clause ;
+    cov:clauseNumber "x7-1-the-touch-action-css-property" ;
+    cov:clauseTitle "7.1 The touch-action CSS property"@en ;
+    cov:parentClause uievents:Clause-x7-declaring-direct-manipulation-behavior ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x7-2-determining-supported-direct-manipulation-behavior a cov:Clause ;
+    cov:clauseNumber "x7-2-determining-supported-direct-manipulation-behavior" ;
+    cov:clauseTitle "7.2 Determining supported direct manipulation behavior"@en ;
+    cov:parentClause uievents:Clause-x7-declaring-direct-manipulation-behavior ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x7-3-details-of-touch-action-values a cov:Clause ;
+    cov:clauseNumber "x7-3-details-of-touch-action-values" ;
+    cov:clauseTitle "7.3 Details of touch-action values"@en ;
+    cov:parentClause uievents:Clause-x7-declaring-direct-manipulation-behavior ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-pointer-capture a cov:Clause ;
+    cov:clauseNumber "x8-pointer-capture" ;
+    cov:clauseTitle "8. Pointer capture"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-1-introduction a cov:Clause ;
+    cov:clauseNumber "x8-1-introduction" ;
+    cov:clauseTitle "8.1 Introduction"@en ;
+    cov:parentClause uievents:Clause-x8-pointer-capture ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-2-setting-pointer-capture a cov:Clause ;
+    cov:clauseNumber "x8-2-setting-pointer-capture" ;
+    cov:clauseTitle "8.2 Setting pointer capture"@en ;
+    cov:parentClause uievents:Clause-x8-pointer-capture ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-3-releasing-pointer-capture a cov:Clause ;
+    cov:clauseNumber "x8-3-releasing-pointer-capture" ;
+    cov:clauseTitle "8.3 Releasing pointer capture"@en ;
+    cov:parentClause uievents:Clause-x8-pointer-capture ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-4-implicit-pointer-capture a cov:Clause ;
+    cov:clauseNumber "x8-4-implicit-pointer-capture" ;
+    cov:clauseTitle "8.4 Implicit pointer capture"@en ;
+    cov:parentClause uievents:Clause-x8-pointer-capture ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-5-implicit-release-of-pointer-capture a cov:Clause ;
+    cov:clauseNumber "x8-5-implicit-release-of-pointer-capture" ;
+    cov:clauseTitle "8.5 Implicit release of pointer capture"@en ;
+    cov:parentClause uievents:Clause-x8-pointer-capture ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-coalesced-and-predicted-events a cov:Clause ;
+    cov:clauseNumber "x9-coalesced-and-predicted-events" ;
+    cov:clauseTitle "9. Coalesced and predicted events"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x9-1-coalesced-events a cov:Clause ;
+    cov:clauseNumber "x9-1-coalesced-events" ;
+    cov:clauseTitle "9.1 Coalesced events"@en ;
+    cov:parentClause uievents:Clause-x9-coalesced-and-predicted-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-2-predicted-events a cov:Clause ;
+    cov:clauseNumber "x9-2-predicted-events" ;
+    cov:clauseTitle "9.2 Predicted events"@en ;
+    cov:parentClause uievents:Clause-x9-coalesced-and-predicted-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-3-populating-and-maintaining-the-coalesced-and-predicted-events-lists a cov:Clause ;
+    cov:clauseNumber "x9-3-populating-and-maintaining-the-coalesced-and-predicted-events-lists" ;
+    cov:clauseTitle "9.3 Populating and maintaining the coalesced and predicted events lists"@en ;
+    cov:parentClause uievents:Clause-x9-coalesced-and-predicted-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x10-compatibility-mapping-with-mouse-events a cov:Clause ;
+    cov:clauseNumber "x10-compatibility-mapping-with-mouse-events" ;
+    cov:clauseTitle "10. Compatibility mapping with mouse events"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x10-1-tracking-the-effective-position-of-the-legacy-mouse-pointer a cov:Clause ;
+    cov:clauseNumber "x10-1-tracking-the-effective-position-of-the-legacy-mouse-pointer" ;
+    cov:clauseTitle "10.1 Tracking the effective position of the legacy mouse pointer"@en ;
+    cov:parentClause uievents:Clause-x10-compatibility-mapping-with-mouse-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x10-2-mapping-for-devices-that-support-hover a cov:Clause ;
+    cov:clauseNumber "x10-2-mapping-for-devices-that-support-hover" ;
+    cov:clauseTitle "10.2 Mapping for devices that support hover"@en ;
+    cov:parentClause uievents:Clause-x10-compatibility-mapping-with-mouse-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x10-3-mapping-for-devices-that-do-not-support-hover a cov:Clause ;
+    cov:clauseNumber "x10-3-mapping-for-devices-that-do-not-support-hover" ;
+    cov:clauseTitle "10.3 Mapping for devices that do not support hover"@en ;
+    cov:parentClause uievents:Clause-x10-compatibility-mapping-with-mouse-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-mouse-events-and-interfaces a cov:Clause ;
+    cov:clauseNumber "x11-mouse-events-and-interfaces" ;
+    cov:clauseTitle "11. Mouse Events and Interfaces"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x11-1-mouseevent-interface a cov:Clause ;
+    cov:clauseNumber "x11-1-mouseevent-interface" ;
+    cov:clauseTitle "11.1 MouseEvent interface"@en ;
+    cov:parentClause uievents:Clause-x11-mouse-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-mouseevent-algorithms a cov:Clause ;
+    cov:clauseNumber "x11-2-mouseevent-algorithms" ;
+    cov:clauseTitle "11.2 MouseEvent Algorithms"@en ;
+    cov:parentClause uievents:Clause-x11-mouse-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x11-2-1-native-os-requirements a cov:Clause ;
+    cov:clauseNumber "x11-2-1-native-os-requirements" ;
+    cov:clauseTitle "11.2.1 Native OS Requirements"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-2-constructing-mouse-events a cov:Clause ;
+    cov:clauseNumber "x11-2-2-constructing-mouse-events" ;
+    cov:clauseTitle "11.2.2 Constructing Mouse Events"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-3-global-state-for-mouseevent a cov:Clause ;
+    cov:clauseNumber "x11-2-3-global-state-for-mouseevent" ;
+    cov:clauseTitle "11.2.3 Global State for MouseEvent"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x11-2-3-1-user-agent-level-state a cov:Clause ;
+    cov:clauseNumber "x11-2-3-1-user-agent-level-state" ;
+    cov:clauseTitle "11.2.3.1 User Agent-Level State"@en ;
+    cov:parentClause uievents:Clause-x11-2-3-global-state-for-mouseevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-3-2-window-level-state a cov:Clause ;
+    cov:clauseNumber "x11-2-3-2-window-level-state" ;
+    cov:clauseTitle "11.2.3.2 Window-Level State"@en ;
+    cov:parentClause uievents:Clause-x11-2-3-global-state-for-mouseevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-4-internal-state-for-mouseevent a cov:Clause ;
+    cov:clauseNumber "x11-2-4-internal-state-for-mouseevent" ;
+    cov:clauseTitle "11.2.4 Internal State for MouseEvent"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-5-hit-test a cov:Clause ;
+    cov:clauseNumber "x11-2-5-hit-test" ;
+    cov:clauseTitle "11.2.5 hit test"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-6-initialize-a-mouseevent a cov:Clause ;
+    cov:clauseNumber "x11-2-6-initialize-a-mouseevent" ;
+    cov:clauseTitle "11.2.6 initialize a MouseEvent"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-7-set-mouse-event-modifiers a cov:Clause ;
+    cov:clauseNumber "x11-2-7-set-mouse-event-modifiers" ;
+    cov:clauseTitle "11.2.7 set mouse event modifiers"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-8-create-a-cancelable-mouseevent a cov:Clause ;
+    cov:clauseNumber "x11-2-8-create-a-cancelable-mouseevent" ;
+    cov:clauseTitle "11.2.8 create a cancelable MouseEvent"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-9-create-a-non-cancelable-mouseevent a cov:Clause ;
+    cov:clauseNumber "x11-2-9-create-a-non-cancelable-mouseevent" ;
+    cov:clauseTitle "11.2.9 create a non-cancelable MouseEvent"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-10-calculate-mouseevent-button-attribute a cov:Clause ;
+    cov:clauseNumber "x11-2-10-calculate-mouseevent-button-attribute" ;
+    cov:clauseTitle "11.2.10 calculate MouseEvent button attribute"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-11-set-mouseevent-attributes-from-native a cov:Clause ;
+    cov:clauseNumber "x11-2-11-set-mouseevent-attributes-from-native" ;
+    cov:clauseTitle "11.2.11 set MouseEvent attributes from native"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-12-handle-native-mouse-down a cov:Clause ;
+    cov:clauseNumber "x11-2-12-handle-native-mouse-down" ;
+    cov:clauseTitle "11.2.12 handle native mouse down"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-13-handle-native-mouse-up a cov:Clause ;
+    cov:clauseNumber "x11-2-13-handle-native-mouse-up" ;
+    cov:clauseTitle "11.2.13 handle native mouse up"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-14-handle-native-mouse-click a cov:Clause ;
+    cov:clauseNumber "x11-2-14-handle-native-mouse-click" ;
+    cov:clauseTitle "11.2.14 handle native mouse click"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-15-send-click-event a cov:Clause ;
+    cov:clauseNumber "x11-2-15-send-click-event" ;
+    cov:clauseTitle "11.2.15 send click event"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-16-handle-native-mouse-double-click a cov:Clause ;
+    cov:clauseNumber "x11-2-16-handle-native-mouse-double-click" ;
+    cov:clauseTitle "11.2.16 handle native mouse double click"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-17-handle-native-mouse-move a cov:Clause ;
+    cov:clauseNumber "x11-2-17-handle-native-mouse-move" ;
+    cov:clauseTitle "11.2.17 handle native mouse move"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-18-maybe-show-context-menu a cov:Clause ;
+    cov:clauseNumber "x11-2-18-maybe-show-context-menu" ;
+    cov:clauseTitle "11.2.18 maybe show context menu"@en ;
+    cov:parentClause uievents:Clause-x11-2-mouseevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-3-mouse-event-order a cov:Clause ;
+    cov:clauseNumber "x11-3-mouse-event-order" ;
+    cov:clauseTitle "11.3 Mouse Event Order"@en ;
+    cov:parentClause uievents:Clause-x11-mouse-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-mouse-event-types a cov:Clause ;
+    cov:clauseNumber "x11-4-mouse-event-types" ;
+    cov:clauseTitle "11.4 Mouse Event Types"@en ;
+    cov:parentClause uievents:Clause-x11-mouse-events-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x11-4-1-auxclick a cov:Clause ;
+    cov:clauseNumber "x11-4-1-auxclick" ;
+    cov:clauseTitle "11.4.1 auxclick"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-2-click a cov:Clause ;
+    cov:clauseNumber "x11-4-2-click" ;
+    cov:clauseTitle "11.4.2 click"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-3-contextmenu a cov:Clause ;
+    cov:clauseNumber "x11-4-3-contextmenu" ;
+    cov:clauseTitle "11.4.3 contextmenu"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-4-dblclick a cov:Clause ;
+    cov:clauseNumber "x11-4-4-dblclick" ;
+    cov:clauseTitle "11.4.4 dblclick"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-5-mousedown a cov:Clause ;
+    cov:clauseNumber "x11-4-5-mousedown" ;
+    cov:clauseTitle "11.4.5 mousedown"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-6-mouseenter a cov:Clause ;
+    cov:clauseNumber "x11-4-6-mouseenter" ;
+    cov:clauseTitle "11.4.6 mouseenter"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-7-mouseleave a cov:Clause ;
+    cov:clauseNumber "x11-4-7-mouseleave" ;
+    cov:clauseTitle "11.4.7 mouseleave"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-8-mousemove a cov:Clause ;
+    cov:clauseNumber "x11-4-8-mousemove" ;
+    cov:clauseTitle "11.4.8 mousemove"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-9-mouseout a cov:Clause ;
+    cov:clauseNumber "x11-4-9-mouseout" ;
+    cov:clauseTitle "11.4.9 mouseout"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-10-mouseover a cov:Clause ;
+    cov:clauseNumber "x11-4-10-mouseover" ;
+    cov:clauseTitle "11.4.10 mouseover"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-11-mouseup a cov:Clause ;
+    cov:clauseNumber "x11-4-11-mouseup" ;
+    cov:clauseTitle "11.4.11 mouseup"@en ;
+    cov:parentClause uievents:Clause-x11-4-mouse-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-wheelevents a cov:Clause ;
+    cov:clauseNumber "events-wheelevents" ;
+    cov:clauseTitle "12. Wheel Events and interfaces"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-interface-wheelevent a cov:Clause ;
+    cov:clauseNumber "interface-wheelevent" ;
+    cov:clauseTitle "12.1 WheelEvent interface"@en ;
+    cov:parentClause uievents:Clause-events-wheelevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-wheel-types a cov:Clause ;
+    cov:clauseNumber "events-wheel-types" ;
+    cov:clauseTitle "12.2 Wheel Event Types"@en ;
+    cov:parentClause uievents:Clause-events-wheelevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x12-3-wheel a cov:Clause ;
+    cov:clauseNumber "x12-3-wheel" ;
+    cov:clauseTitle "12.3 wheel"@en ;
+    cov:parentClause uievents:Clause-events-wheelevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-cancelability-of-wheel-events a cov:Clause ;
+    cov:clauseNumber "cancelability-of-wheel-events" ;
+    cov:clauseTitle "12.3.1 cancelability of wheel events"@en ;
+    cov:parentClause uievents:Clause-x12-3-wheel ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x13-examples a cov:Clause ;
+    cov:clauseNumber "x13-examples" ;
+    cov:clauseTitle "13. Examples"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-x14-security-and-privacy-considerations a cov:Clause ;
+    cov:clauseNumber "x14-security-and-privacy-considerations" ;
+    cov:clauseTitle "14. Security and privacy considerations"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x15-glossary a cov:Clause ;
+    cov:clauseNumber "x15-glossary" ;
+    cov:clauseTitle "15. Glossary"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-event-initializers a cov:Clause ;
+    cov:clauseNumber "legacy-event-initializers" ;
+    cov:clauseTitle "16. Legacy Event Initializers"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-idl-interface-MouseEvent-initializers a cov:Clause ;
+    cov:clauseNumber "idl-interface-MouseEvent-initializers" ;
+    cov:clauseTitle "16.1 Initializers for interface MouseEvent"@en ;
+    cov:parentClause uievents:Clause-legacy-event-initializers ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-a-acknowledgments a cov:Clause ;
+    cov:clauseNumber "a-acknowledgments" ;
+    cov:clauseTitle "A. Acknowledgments"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-b-revision-history a cov:Clause ;
+    cov:clauseNumber "b-revision-history" ;
+    cov:clauseTitle "B. Revision history"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-c-idl-index a cov:Clause ;
+    cov:clauseNumber "c-idl-index" ;
+    cov:clauseTitle "C. IDL Index"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-d-references a cov:Clause ;
+    cov:clauseNumber "d-references" ;
+    cov:clauseTitle "D. References"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-d-1-normative-references a cov:Clause ;
+    cov:clauseNumber "d-1-normative-references" ;
+    cov:clauseTitle "D.1 Normative references"@en ;
+    cov:parentClause uievents:Clause-d-references ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-d-2-informative-references a cov:Clause ;
+    cov:clauseNumber "d-2-informative-references" ;
+    cov:clauseTitle "D.2 Informative references"@en ;
+    cov:parentClause uievents:Clause-d-references ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-x2-pointer-lock-and-interfaces a cov:Clause ;
+    cov:clauseNumber "x2-pointer-lock-and-interfaces" ;
+    cov:clauseTitle "2. Pointer Lock and Interfaces"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-x2-1-the-pointer-lock-state-definition a cov:Clause ;
+    cov:clauseNumber "x2-1-the-pointer-lock-state-definition" ;
+    cov:clauseTitle "2.1 The pointer lock state definition"@en ;
+    cov:parentClause uievents:Clause-x2-pointer-lock-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x2-2-pointerlockoptions-dictionary a cov:Clause ;
+    cov:clauseNumber "x2-2-pointerlockoptions-dictionary" ;
+    cov:clauseTitle "2.2 PointerLockOptions dictionary"@en ;
+    cov:parentClause uievents:Clause-x2-pointer-lock-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x2-3-pointerlockchange-and-pointerlockerror-events a cov:Clause ;
+    cov:clauseNumber "x2-3-pointerlockchange-and-pointerlockerror-events" ;
+    cov:clauseTitle "2.3 pointerlockchange and pointerlockerror Events"@en ;
+    cov:parentClause uievents:Clause-x2-pointer-lock-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x2-4-exit-pointer-lock a cov:Clause ;
+    cov:clauseNumber "x2-4-exit-pointer-lock" ;
+    cov:clauseTitle "2.4 Exit Pointer Lock"@en ;
+    cov:parentClause uievents:Clause-x2-pointer-lock-and-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x3-extensions-to-the-element-interface a cov:Clause ;
+    cov:clauseNumber "x3-extensions-to-the-element-interface" ;
+    cov:clauseTitle "3. Extensions to the Element Interface"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x4-extensions-to-the-document-interface a cov:Clause ;
+    cov:clauseNumber "x4-extensions-to-the-document-interface" ;
+    cov:clauseTitle "4. Extensions to the Document Interface"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x5-extensions-to-the-documentorshadowroot-mixin a cov:Clause ;
+    cov:clauseNumber "x5-extensions-to-the-documentorshadowroot-mixin" ;
+    cov:clauseTitle "5. Extensions to the DocumentOrShadowRoot Mixin"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x6-extensions-to-the-mouseevent-interface a cov:Clause ;
+    cov:clauseNumber "x6-extensions-to-the-mouseevent-interface" ;
+    cov:clauseTitle "6. Extensions to the MouseEvent Interface"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x7-extensions-to-the-mouseeventinit-dictionary a cov:Clause ;
+    cov:clauseNumber "x7-extensions-to-the-mouseeventinit-dictionary" ;
+    cov:clauseTitle "7. Extensions to the MouseEventInit Dictionary"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x8-requirements a cov:Clause ;
+    cov:clauseNumber "x8-requirements" ;
+    cov:clauseTitle "8. Requirements"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-use-cases a cov:Clause ;
+    cov:clauseNumber "x9-use-cases" ;
+    cov:clauseTitle "9. Use Cases"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf false .
+
+uievents:Clause-x9-1-relative-view-port-rotation-of-free-moving-virtual-actors a cov:Clause ;
+    cov:clauseNumber "x9-1-relative-view-port-rotation-of-free-moving-virtual-actors" ;
+    cov:clauseTitle "9.1 Relative view-port rotation of free moving virtual actors"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-2-free-rotation-of-3d-models-or-panning-of-2d-layers a cov:Clause ;
+    cov:clauseNumber "x9-2-free-rotation-of-3d-models-or-panning-of-2d-layers" ;
+    cov:clauseTitle "9.2 Free rotation of 3D models or panning of 2D layers"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-3-relative-movement-of-actors a cov:Clause ;
+    cov:clauseNumber "x9-3-relative-movement-of-actors" ;
+    cov:clauseTitle "9.3 Relative movement of actors"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-4-jog-movement-over-spinner-controls a cov:Clause ;
+    cov:clauseNumber "x9-4-jog-movement-over-spinner-controls" ;
+    cov:clauseTitle "9.4 Jog movement over spinner controls"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-5-synthetic-cursor-interaction-with-html-dom-ui a cov:Clause ;
+    cov:clauseNumber "x9-5-synthetic-cursor-interaction-with-html-dom-ui" ;
+    cov:clauseTitle "9.5 Synthetic cursor interaction with HTML DOM UI"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-6-view-port-panning-by-moving-a-mouse-cursor-against-the-bounds-of-a-view-port a cov:Clause ;
+    cov:clauseNumber "x9-6-view-port-panning-by-moving-a-mouse-cursor-against-the-bounds-of-a-view-port" ;
+    cov:clauseTitle "9.6 View-port panning by moving a mouse cursor against the bounds of a view-port."@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-7-game-lobby-timer-based-pointer-lock a cov:Clause ;
+    cov:clauseNumber "x9-7-game-lobby-timer-based-pointer-lock" ;
+    cov:clauseTitle "9.7 Game Lobby, timer based pointer lock"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x9-8-game-portal a cov:Clause ;
+    cov:clauseNumber "x9-8-game-portal" ;
+    cov:clauseTitle "9.8 Game Portal"@en ;
+    cov:parentClause uievents:Clause-x9-use-cases ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x10-security a cov:Clause ;
+    cov:clauseNumber "x10-security" ;
+    cov:clauseTitle "10. Security"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-frequently-asked-questions a cov:Clause ;
+    cov:clauseNumber "x11-frequently-asked-questions" ;
+    cov:clauseTitle "11. Frequently Asked Questions"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf false .
+
+uievents:Clause-x11-1-why-not-merge-with-mouse-capture-setcapture a cov:Clause ;
+    cov:clauseNumber "x11-1-why-not-merge-with-mouse-capture-setcapture" ;
+    cov:clauseTitle "11.1 Why not merge with Mouse Capture: setCapture()?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-2-why-not-repurpose-mouseevent-s-clientx-y-screenx-y a cov:Clause ;
+    cov:clauseNumber "x11-2-why-not-repurpose-mouseevent-s-clientx-y-screenx-y" ;
+    cov:clauseTitle "11.2 Why not repurpose MouseEvent's .clientX/Y .screenX/Y?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-3-why-use-movementx-y-instead-of-deltax-y a cov:Clause ;
+    cov:clauseNumber "x11-3-why-use-movementx-y-instead-of-deltax-y" ;
+    cov:clauseTitle "11.3 Why use .movementX/Y instead of .deltaX/Y?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-4-why-bundle-all-functionality-hiding-cursor-providing-mouse-deltas-instead-of-using-css-to-hide-the-cursor-always-providing-delta-values-and-offering-an-api-to-restrict-the-cursor-movement-to-a-portion-of-the-web-page a cov:Clause ;
+    cov:clauseNumber "x11-4-why-bundle-all-functionality-hiding-cursor-providing-mouse-deltas-instead-of-using-css-to-hide-the-cursor-always-providing-delta-values-and-offering-an-api-to-restrict-the-cursor-movement-to-a-portion-of-the-web-page" ;
+    cov:clauseTitle "11.4 Why bundle all functionality (hiding cursor, providing mouse deltas) instead of using CSS to hide the cursor, always providing delta values, and offering an API to restrict the cursor movement to a portion of the web page?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-5-high-resolution-deltas-high-frequency-updates a cov:Clause ;
+    cov:clauseNumber "x11-5-high-resolution-deltas-high-frequency-updates" ;
+    cov:clauseTitle "11.5 High resolution deltas / High frequency updates?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-6-why-modify-mouseevent-and-reuse-existing-mouse-events-instead-of-creating-a-mouse-delta-event a cov:Clause ;
+    cov:clauseNumber "x11-6-why-modify-mouseevent-and-reuse-existing-mouse-events-instead-of-creating-a-mouse-delta-event" ;
+    cov:clauseTitle "11.6 Why modify MouseEvent and reuse existing mouse events instead of creating a mouse delta event?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x11-7-why-separate-targets-for-mouse-events-under-pointer-lock-and-keyboard-input-focus a cov:Clause ;
+    cov:clauseNumber "x11-7-why-separate-targets-for-mouse-events-under-pointer-lock-and-keyboard-input-focus" ;
+    cov:clauseTitle "11.7 Why separate targets for mouse events under pointer lock and keyboard input focus?"@en ;
+    cov:parentClause uievents:Clause-x11-frequently-asked-questions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-x12-conformance a cov:Clause ;
+    cov:clauseNumber "x12-conformance" ;
+    cov:clauseTitle "12. Conformance"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-b-references a cov:Clause ;
+    cov:clauseNumber "b-references" ;
+    cov:clauseTitle "B. References"@en ;
+    cov:parentClause uievents:Clause-title ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-b-1-normative-references a cov:Clause ;
+    cov:clauseNumber "b-1-normative-references" ;
+    cov:clauseTitle "B.1 Normative references"@en ;
+    cov:parentClause uievents:Clause-b-references ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-b-2-informative-references a cov:Clause ;
+    cov:clauseNumber "b-2-informative-references" ;
+    cov:clauseTitle "B.2 Informative references"@en ;
+    cov:parentClause uievents:Clause-b-references ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-ui-events-keyboardevent-key-values a cov:Clause ;
+    cov:clauseNumber "ui-events-keyboardevent-key-values" ;
+    cov:clauseTitle "UI Events KeyboardEvent key Values"@en ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-contents a cov:Clause ;
+    cov:clauseNumber "contents" ;
+    cov:clauseTitle "Table of Contents"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-introduction a cov:Clause ;
+    cov:clauseNumber "introduction" ;
+    cov:clauseTitle "1. Introduction"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-style-conventions a cov:Clause ;
+    cov:clauseNumber "style-conventions" ;
+    cov:clauseTitle "1.1. Stylistic Conventions"@en ;
+    cov:parentClause uievents:Clause-introduction ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-key-attr-values a cov:Clause ;
+    cov:clauseNumber "key-attr-values" ;
+    cov:clauseTitle "2. Keyboard Event key Attribute Values"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-unicode a cov:Clause ;
+    cov:clauseNumber "keys-unicode" ;
+    cov:clauseTitle "2.1. Unicode Values"@en ;
+    cov:parentClause uievents:Clause-key-attr-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-control a cov:Clause ;
+    cov:clauseNumber "control" ;
+    cov:clauseTitle "2.1.1. Control Characters"@en ;
+    cov:parentClause uievents:Clause-keys-unicode ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-selecting-key-attribute-values a cov:Clause ;
+    cov:clauseNumber "selecting-key-attribute-values" ;
+    cov:clauseTitle "2.2. Selecting key Attribute Values"@en ;
+    cov:parentClause uievents:Clause-key-attr-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-h-clipboard-read a cov:Clause ;
+    cov:clauseNumber "h-clipboard-read" ;
+    cov:clauseTitle "2.2.1. select an appropriate key attribute value"@en ;
+    cov:parentClause uievents:Clause-selecting-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-named-key-attribute-values a cov:Clause ;
+    cov:clauseNumber "named-key-attribute-values" ;
+    cov:clauseTitle "3. Named key Attribute Values"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-special a cov:Clause ;
+    cov:clauseNumber "keys-special" ;
+    cov:clauseTitle "3.1. Special Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-modifier a cov:Clause ;
+    cov:clauseNumber "keys-modifier" ;
+    cov:clauseTitle "3.2. Modifier Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-whitespace a cov:Clause ;
+    cov:clauseNumber "keys-whitespace" ;
+    cov:clauseTitle "3.3. Whitespace Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-navigation a cov:Clause ;
+    cov:clauseNumber "keys-navigation" ;
+    cov:clauseTitle "3.4. Navigation Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-editing a cov:Clause ;
+    cov:clauseNumber "keys-editing" ;
+    cov:clauseTitle "3.5. Editing Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-ui a cov:Clause ;
+    cov:clauseNumber "keys-ui" ;
+    cov:clauseTitle "3.6. UI Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-device a cov:Clause ;
+    cov:clauseNumber "keys-device" ;
+    cov:clauseTitle "3.7. Device Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-composition a cov:Clause ;
+    cov:clauseNumber "keys-composition" ;
+    cov:clauseTitle "3.8. IME and Composition Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-function a cov:Clause ;
+    cov:clauseNumber "keys-function" ;
+    cov:clauseTitle "3.9. General-Purpose Function Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-multimedia a cov:Clause ;
+    cov:clauseNumber "keys-multimedia" ;
+    cov:clauseTitle "3.10. Multimedia Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-multimedia-numpad a cov:Clause ;
+    cov:clauseNumber "keys-multimedia-numpad" ;
+    cov:clauseTitle "3.11. Multimedia Numpad Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-audio a cov:Clause ;
+    cov:clauseNumber "keys-audio" ;
+    cov:clauseTitle "3.12. Audio Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-speech a cov:Clause ;
+    cov:clauseNumber "keys-speech" ;
+    cov:clauseTitle "3.13. Speech Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-apps a cov:Clause ;
+    cov:clauseNumber "keys-apps" ;
+    cov:clauseTitle "3.14. Application Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-browser a cov:Clause ;
+    cov:clauseNumber "keys-browser" ;
+    cov:clauseTitle "3.15. Browser Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-mobile a cov:Clause ;
+    cov:clauseNumber "keys-mobile" ;
+    cov:clauseTitle "3.16. Mobile Phone Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-tv a cov:Clause ;
+    cov:clauseNumber "keys-tv" ;
+    cov:clauseTitle "3.17. TV Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-media-controller a cov:Clause ;
+    cov:clauseNumber "keys-media-controller" ;
+    cov:clauseTitle "3.18. Media Controller Keys"@en ;
+    cov:parentClause uievents:Clause-named-key-attribute-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-accessibility a cov:Clause ;
+    cov:clauseNumber "accessibility" ;
+    cov:clauseTitle "4. Accessibility"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-i18n a cov:Clause ;
+    cov:clauseNumber "i18n" ;
+    cov:clauseTitle "5. I18n"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-security a cov:Clause ;
+    cov:clauseNumber "security" ;
+    cov:clauseTitle "6. Security Considerations"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-privacy a cov:Clause ;
+    cov:clauseNumber "privacy" ;
+    cov:clauseTitle "7. Privacy Considerations"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-acknowledgements-contributors a cov:Clause ;
+    cov:clauseNumber "acknowledgements-contributors" ;
+    cov:clauseTitle "8. Acknowledgements"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-w3c-conformance a cov:Clause ;
+    cov:clauseNumber "w3c-conformance" ;
+    cov:clauseTitle "Conformance"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-w3c-conventions a cov:Clause ;
+    cov:clauseNumber "w3c-conventions" ;
+    cov:clauseTitle "Document conventions"@en ;
+    cov:parentClause uievents:Clause-w3c-conformance ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-w3c-conformant-algorithms a cov:Clause ;
+    cov:clauseNumber "w3c-conformant-algorithms" ;
+    cov:clauseTitle "Conformant Algorithms"@en ;
+    cov:parentClause uievents:Clause-w3c-conformance ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-index a cov:Clause ;
+    cov:clauseNumber "index" ;
+    cov:clauseTitle "Index"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-index-defined-here a cov:Clause ;
+    cov:clauseNumber "index-defined-here" ;
+    cov:clauseTitle "Terms defined by this specification"@en ;
+    cov:parentClause uievents:Clause-index ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-index-defined-elsewhere a cov:Clause ;
+    cov:clauseNumber "index-defined-elsewhere" ;
+    cov:clauseTitle "Terms defined by reference"@en ;
+    cov:parentClause uievents:Clause-index ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-references a cov:Clause ;
+    cov:clauseNumber "references" ;
+    cov:clauseTitle "References"@en ;
+    cov:parentClause uievents:Clause-ui-events-keyboardevent-key-values ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-normative a cov:Clause ;
+    cov:clauseNumber "normative" ;
+    cov:clauseTitle "Normative References"@en ;
+    cov:parentClause uievents:Clause-references ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-informative a cov:Clause ;
+    cov:clauseNumber "informative" ;
+    cov:clauseTitle "Informative References"@en ;
+    cov:parentClause uievents:Clause-references ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-ui-events a cov:Clause ;
+    cov:clauseNumber "ui-events" ;
+    cov:clauseTitle "UI Events"@en ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-ui-events-intro a cov:Clause ;
+    cov:clauseNumber "ui-events-intro" ;
+    cov:clauseTitle "1. Introduction"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-ui-events-overview a cov:Clause ;
+    cov:clauseNumber "ui-events-overview" ;
+    cov:clauseTitle "1.1. Overview"@en ;
+    cov:parentClause uievents:Clause-ui-events-intro ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-previous-events a cov:Clause ;
+    cov:clauseNumber "previous-events" ;
+    cov:clauseTitle "1.1.1. Mouse and Wheel Events"@en ;
+    cov:parentClause uievents:Clause-ui-events-overview ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-ui-events-conformance a cov:Clause ;
+    cov:clauseNumber "ui-events-conformance" ;
+    cov:clauseTitle "1.2. Conformance"@en ;
+    cov:parentClause uievents:Clause-ui-events-intro ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-conf-interactive-ua a cov:Clause ;
+    cov:clauseNumber "conf-interactive-ua" ;
+    cov:clauseTitle "1.2.1. Web browsers and other dynamic or interactive user agents"@en ;
+    cov:parentClause uievents:Clause-ui-events-conformance ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-conf-author-tools a cov:Clause ;
+    cov:clauseNumber "conf-author-tools" ;
+    cov:clauseTitle "1.2.2. Authoring tools"@en ;
+    cov:parentClause uievents:Clause-ui-events-conformance ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-conf-authors a cov:Clause ;
+    cov:clauseNumber "conf-authors" ;
+    cov:clauseTitle "1.2.3. Content authors and content"@en ;
+    cov:parentClause uievents:Clause-ui-events-conformance ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-conf-specs a cov:Clause ;
+    cov:clauseNumber "conf-specs" ;
+    cov:clauseTitle "1.2.4. Specifications and host languages"@en ;
+    cov:parentClause uievents:Clause-ui-events-conformance ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-interfaces a cov:Clause ;
+    cov:clauseNumber "event-interfaces" ;
+    cov:clauseTitle "3. Basic Event Interfaces"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-types-list a cov:Clause ;
+    cov:clauseNumber "event-types-list" ;
+    cov:clauseTitle "3.1. List of Event Types"@en ;
+    cov:parentClause uievents:Clause-event-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-uievents a cov:Clause ;
+    cov:clauseNumber "events-uievents" ;
+    cov:clauseTitle "3.2. User Interface Events"@en ;
+    cov:parentClause uievents:Clause-event-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-interface-uievent a cov:Clause ;
+    cov:clauseNumber "interface-uievent" ;
+    cov:clauseTitle "3.2.1. Interface UIEvent"@en ;
+    cov:parentClause uievents:Clause-events-uievents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-uievent a cov:Clause ;
+    cov:clauseNumber "idl-uievent" ;
+    cov:clauseTitle "3.2.1.1. UIEvent"@en ;
+    cov:parentClause uievents:Clause-interface-uievent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-uieventinit a cov:Clause ;
+    cov:clauseNumber "idl-uieventinit" ;
+    cov:clauseTitle "3.2.1.2. UIEventInit"@en ;
+    cov:parentClause uievents:Clause-interface-uievent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-uievent-algorithms a cov:Clause ;
+    cov:clauseNumber "uievent-algorithms" ;
+    cov:clauseTitle "3.2.2. UIEvent Algorithms"@en ;
+    cov:parentClause uievents:Clause-events-uievents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-initialize-a-uievent-id a cov:Clause ;
+    cov:clauseNumber "initialize-a-uievent-id" ;
+    cov:clauseTitle "3.2.2.1. initialize a UIEvent"@en ;
+    cov:parentClause uievents:Clause-uievent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-uievent-types a cov:Clause ;
+    cov:clauseNumber "events-uievent-types" ;
+    cov:clauseTitle "3.2.3. UIEvent Types"@en ;
+    cov:parentClause uievents:Clause-events-uievents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-load a cov:Clause ;
+    cov:clauseNumber "event-type-load" ;
+    cov:clauseTitle "3.2.3.1. load"@en ;
+    cov:parentClause uievents:Clause-events-uievent-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-unload a cov:Clause ;
+    cov:clauseNumber "event-type-unload" ;
+    cov:clauseTitle "3.2.3.2. unload"@en ;
+    cov:parentClause uievents:Clause-events-uievent-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-abort a cov:Clause ;
+    cov:clauseNumber "event-type-abort" ;
+    cov:clauseTitle "3.2.3.3. abort"@en ;
+    cov:parentClause uievents:Clause-events-uievent-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-error a cov:Clause ;
+    cov:clauseNumber "event-type-error" ;
+    cov:clauseTitle "3.2.3.4. error"@en ;
+    cov:parentClause uievents:Clause-events-uievent-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-select a cov:Clause ;
+    cov:clauseNumber "event-type-select" ;
+    cov:clauseTitle "3.2.3.5. select"@en ;
+    cov:parentClause uievents:Clause-events-uievent-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-focusevent a cov:Clause ;
+    cov:clauseNumber "events-focusevent" ;
+    cov:clauseTitle "3.3. Focus Events"@en ;
+    cov:parentClause uievents:Clause-event-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-interface-focusevent a cov:Clause ;
+    cov:clauseNumber "interface-focusevent" ;
+    cov:clauseTitle "3.3.1. Interface FocusEvent"@en ;
+    cov:parentClause uievents:Clause-events-focusevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-focusevent a cov:Clause ;
+    cov:clauseNumber "idl-focusevent" ;
+    cov:clauseTitle "3.3.1.1. FocusEvent"@en ;
+    cov:parentClause uievents:Clause-interface-focusevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-focuseventinit a cov:Clause ;
+    cov:clauseNumber "idl-focuseventinit" ;
+    cov:clauseTitle "3.3.1.2. FocusEventInit"@en ;
+    cov:parentClause uievents:Clause-interface-focusevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-focusevent-event-order a cov:Clause ;
+    cov:clauseNumber "events-focusevent-event-order" ;
+    cov:clauseTitle "3.3.2. Focus Event Order"@en ;
+    cov:parentClause uievents:Clause-events-focusevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-focusevent-doc-focus a cov:Clause ;
+    cov:clauseNumber "events-focusevent-doc-focus" ;
+    cov:clauseTitle "3.3.3. Document Focus and Focus Context"@en ;
+    cov:parentClause uievents:Clause-events-focusevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-focus-types a cov:Clause ;
+    cov:clauseNumber "events-focus-types" ;
+    cov:clauseTitle "3.3.4. Focus Event Types"@en ;
+    cov:parentClause uievents:Clause-events-focusevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-blur a cov:Clause ;
+    cov:clauseNumber "event-type-blur" ;
+    cov:clauseTitle "3.3.4.1. blur"@en ;
+    cov:parentClause uievents:Clause-events-focus-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-focus a cov:Clause ;
+    cov:clauseNumber "event-type-focus" ;
+    cov:clauseTitle "3.3.4.2. focus"@en ;
+    cov:parentClause uievents:Clause-events-focus-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-focusin a cov:Clause ;
+    cov:clauseNumber "event-type-focusin" ;
+    cov:clauseTitle "3.3.4.3. focusin"@en ;
+    cov:parentClause uievents:Clause-events-focus-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-focusout a cov:Clause ;
+    cov:clauseNumber "event-type-focusout" ;
+    cov:clauseTitle "3.3.4.4. focusout"@en ;
+    cov:parentClause uievents:Clause-events-focus-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-inputevents a cov:Clause ;
+    cov:clauseNumber "events-inputevents" ;
+    cov:clauseTitle "3.4. Input Events"@en ;
+    cov:parentClause uievents:Clause-event-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-interface-inputevent a cov:Clause ;
+    cov:clauseNumber "interface-inputevent" ;
+    cov:clauseTitle "3.4.1. Interface InputEvent"@en ;
+    cov:parentClause uievents:Clause-events-inputevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-inputevent a cov:Clause ;
+    cov:clauseNumber "idl-inputevent" ;
+    cov:clauseTitle "3.4.1.1. InputEvent"@en ;
+    cov:parentClause uievents:Clause-interface-inputevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-inputeventinit a cov:Clause ;
+    cov:clauseNumber "idl-inputeventinit" ;
+    cov:clauseTitle "3.4.1.2. InputEventInit"@en ;
+    cov:parentClause uievents:Clause-interface-inputevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-inputevent-event-order a cov:Clause ;
+    cov:clauseNumber "events-inputevent-event-order" ;
+    cov:clauseTitle "3.4.2. Input Event Order"@en ;
+    cov:parentClause uievents:Clause-events-inputevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-input-types a cov:Clause ;
+    cov:clauseNumber "events-input-types" ;
+    cov:clauseTitle "3.4.3. Input Event Types"@en ;
+    cov:parentClause uievents:Clause-events-inputevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-beforeinput a cov:Clause ;
+    cov:clauseNumber "event-type-beforeinput" ;
+    cov:clauseTitle "3.4.3.1. beforeinput"@en ;
+    cov:parentClause uievents:Clause-events-input-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-input a cov:Clause ;
+    cov:clauseNumber "event-type-input" ;
+    cov:clauseTitle "3.4.3.2. input"@en ;
+    cov:parentClause uievents:Clause-events-input-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-keyboardevents a cov:Clause ;
+    cov:clauseNumber "events-keyboardevents" ;
+    cov:clauseTitle "3.5. Keyboard Events"@en ;
+    cov:parentClause uievents:Clause-event-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-interface-keyboardevent a cov:Clause ;
+    cov:clauseNumber "interface-keyboardevent" ;
+    cov:clauseTitle "3.5.1. Interface KeyboardEvent"@en ;
+    cov:parentClause uievents:Clause-events-keyboardevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-keyboardevent a cov:Clause ;
+    cov:clauseNumber "idl-keyboardevent" ;
+    cov:clauseTitle "3.5.1.1. KeyboardEvent"@en ;
+    cov:parentClause uievents:Clause-interface-keyboardevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-keyboardeventinit a cov:Clause ;
+    cov:clauseNumber "idl-keyboardeventinit" ;
+    cov:clauseTitle "3.5.1.2. KeyboardEventInit"@en ;
+    cov:parentClause uievents:Clause-interface-keyboardevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-keyboard-key-location a cov:Clause ;
+    cov:clauseNumber "events-keyboard-key-location" ;
+    cov:clauseTitle "3.5.2. Keyboard Event Key Location"@en ;
+    cov:parentClause uievents:Clause-events-keyboardevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-modifier-initializers a cov:Clause ;
+    cov:clauseNumber "event-modifier-initializers" ;
+    cov:clauseTitle "3.5.3. Event Modifier Initializers"@en ;
+    cov:parentClause uievents:Clause-events-keyboardevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keyboardevent-algorithms a cov:Clause ;
+    cov:clauseNumber "keyboardevent-algorithms" ;
+    cov:clauseTitle "3.5.4. KeyboardEvent Algorithms"@en ;
+    cov:parentClause uievents:Clause-events-keyboardevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-keyboardevent-global-state a cov:Clause ;
+    cov:clauseNumber "keyboardevent-global-state" ;
+    cov:clauseTitle "3.5.4.1. Global State for KeyboardEvent"@en ;
+    cov:parentClause uievents:Clause-keyboardevent-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-keyboardevent-global-ua a cov:Clause ;
+    cov:clauseNumber "keyboardevent-global-ua" ;
+    cov:clauseTitle "3.5.4.1.1. User Agent-Level State"@en ;
+    cov:parentClause uievents:Clause-keyboardevent-global-state ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-keyboard-event-order a cov:Clause ;
+    cov:clauseNumber "events-keyboard-event-order" ;
+    cov:clauseTitle "3.5.5. Keyboard Event Order"@en ;
+    cov:parentClause uievents:Clause-events-keyboardevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-keyboard-types a cov:Clause ;
+    cov:clauseNumber "events-keyboard-types" ;
+    cov:clauseTitle "3.5.6. Keyboard Event Types"@en ;
+    cov:parentClause uievents:Clause-events-keyboardevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-keydown a cov:Clause ;
+    cov:clauseNumber "event-type-keydown" ;
+    cov:clauseTitle "3.5.6.1. keydown"@en ;
+    cov:parentClause uievents:Clause-events-keyboard-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-keyup a cov:Clause ;
+    cov:clauseNumber "event-type-keyup" ;
+    cov:clauseTitle "3.5.6.2. keyup"@en ;
+    cov:parentClause uievents:Clause-events-keyboard-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-compositionevents a cov:Clause ;
+    cov:clauseNumber "events-compositionevents" ;
+    cov:clauseTitle "3.6. Composition Events"@en ;
+    cov:parentClause uievents:Clause-event-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-interface-compositionevent a cov:Clause ;
+    cov:clauseNumber "interface-compositionevent" ;
+    cov:clauseTitle "3.6.1. Interface CompositionEvent"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-compositionevent a cov:Clause ;
+    cov:clauseNumber "idl-compositionevent" ;
+    cov:clauseTitle "3.6.1.1. CompositionEvent"@en ;
+    cov:parentClause uievents:Clause-interface-compositionevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-compositioneventinit a cov:Clause ;
+    cov:clauseNumber "idl-compositioneventinit" ;
+    cov:clauseTitle "3.6.1.2. CompositionEventInit"@en ;
+    cov:parentClause uievents:Clause-interface-compositionevent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-composition-order a cov:Clause ;
+    cov:clauseNumber "events-composition-order" ;
+    cov:clauseTitle "3.6.2. Composition Event Order"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-composition-handwriting a cov:Clause ;
+    cov:clauseNumber "events-composition-handwriting" ;
+    cov:clauseTitle "3.6.3. Handwriting Recognition Systems"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-composition-canceling a cov:Clause ;
+    cov:clauseNumber "events-composition-canceling" ;
+    cov:clauseTitle "3.6.4. Canceling Composition Events"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-composition-key-events a cov:Clause ;
+    cov:clauseNumber "events-composition-key-events" ;
+    cov:clauseTitle "3.6.5. Key Events During Composition"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-composition-input-events a cov:Clause ;
+    cov:clauseNumber "events-composition-input-events" ;
+    cov:clauseTitle "3.6.6. Input Events During Composition"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-events-composition-types a cov:Clause ;
+    cov:clauseNumber "events-composition-types" ;
+    cov:clauseTitle "3.6.7. Composition Event Types"@en ;
+    cov:parentClause uievents:Clause-events-compositionevents ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-compositionstart a cov:Clause ;
+    cov:clauseNumber "event-type-compositionstart" ;
+    cov:clauseTitle "3.6.7.1. compositionstart"@en ;
+    cov:parentClause uievents:Clause-events-composition-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-compositionupdate a cov:Clause ;
+    cov:clauseNumber "event-type-compositionupdate" ;
+    cov:clauseTitle "3.6.7.2. compositionupdate"@en ;
+    cov:parentClause uievents:Clause-events-composition-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-compositionend a cov:Clause ;
+    cov:clauseNumber "event-type-compositionend" ;
+    cov:clauseTitle "3.6.7.3. compositionend"@en ;
+    cov:parentClause uievents:Clause-events-composition-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys a cov:Clause ;
+    cov:clauseNumber "keys" ;
+    cov:clauseTitle "4. Keyboard events and key values"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-keyboard-input a cov:Clause ;
+    cov:clauseNumber "keyboard-input" ;
+    cov:clauseTitle "4.1. Keyboard Input"@en ;
+    cov:parentClause uievents:Clause-keys ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-key-legends a cov:Clause ;
+    cov:clauseNumber "key-legends" ;
+    cov:clauseTitle "4.1.1. Key Legends"@en ;
+    cov:parentClause uievents:Clause-keyboard-input ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-codevalues a cov:Clause ;
+    cov:clauseNumber "keys-codevalues" ;
+    cov:clauseTitle "4.2. Key codes"@en ;
+    cov:parentClause uievents:Clause-keys ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-code-motivation a cov:Clause ;
+    cov:clauseNumber "code-motivation" ;
+    cov:clauseTitle "4.2.1. Motivation for the code Attribute"@en ;
+    cov:parentClause uievents:Clause-keys-codevalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-relationship-between-key-code a cov:Clause ;
+    cov:clauseNumber "relationship-between-key-code" ;
+    cov:clauseTitle "4.2.2. The Relationship Between key and code"@en ;
+    cov:parentClause uievents:Clause-keys-codevalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-code-examples a cov:Clause ;
+    cov:clauseNumber "code-examples" ;
+    cov:clauseTitle "4.2.3. code Examples"@en ;
+    cov:parentClause uievents:Clause-keys-codevalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-code-virtual-keyboards a cov:Clause ;
+    cov:clauseNumber "code-virtual-keyboards" ;
+    cov:clauseTitle "4.2.4. code and Virtual Keyboards"@en ;
+    cov:parentClause uievents:Clause-keys-codevalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-keyvalues a cov:Clause ;
+    cov:clauseNumber "keys-keyvalues" ;
+    cov:clauseTitle "4.3. Keyboard Event key Values"@en ;
+    cov:parentClause uievents:Clause-keys ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-modifiers a cov:Clause ;
+    cov:clauseNumber "keys-modifiers" ;
+    cov:clauseTitle "4.3.1. Modifier keys"@en ;
+    cov:parentClause uievents:Clause-keys-keyvalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-dead a cov:Clause ;
+    cov:clauseNumber "keys-dead" ;
+    cov:clauseTitle "4.3.2. Dead keys"@en ;
+    cov:parentClause uievents:Clause-keys-keyvalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-IME a cov:Clause ;
+    cov:clauseNumber "keys-IME" ;
+    cov:clauseTitle "4.3.3. Input Method Editors"@en ;
+    cov:parentClause uievents:Clause-keys-keyvalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-IME-keys a cov:Clause ;
+    cov:clauseNumber "keys-IME-keys" ;
+    cov:clauseTitle "4.3.3.1. Input Method Editor mode keys"@en ;
+    cov:parentClause uievents:Clause-keys-IME ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keys-cancelable-keys a cov:Clause ;
+    cov:clauseNumber "keys-cancelable-keys" ;
+    cov:clauseTitle "4.3.4. Default actions and cancelable keyboard events"@en ;
+    cov:parentClause uievents:Clause-keys-keyvalues ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-external-algorithms a cov:Clause ;
+    cov:clauseNumber "external-algorithms" ;
+    cov:clauseTitle "5. External Algorithms"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-external-dom-algorithms a cov:Clause ;
+    cov:clauseNumber "external-dom-algorithms" ;
+    cov:clauseTitle "5.1. Core DOM Algorithms"@en ;
+    cov:parentClause uievents:Clause-external-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-external-pointerlock-algorithms a cov:Clause ;
+    cov:clauseNumber "external-pointerlock-algorithms" ;
+    cov:clauseTitle "5.2. PointerLock Algorithms"@en ;
+    cov:parentClause uievents:Clause-external-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-pointer-lock-global-state a cov:Clause ;
+    cov:clauseNumber "pointer-lock-global-state" ;
+    cov:clauseTitle "5.2.1. Global State for PointerLock"@en ;
+    cov:parentClause uievents:Clause-external-pointerlock-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-pointer-lock-global-window a cov:Clause ;
+    cov:clauseNumber "pointer-lock-global-window" ;
+    cov:clauseTitle "5.2.1.1. Window-Level State"@en ;
+    cov:parentClause uievents:Clause-pointer-lock-global-state ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-initialize-pointerlock-attributes-for-mouseevent-id a cov:Clause ;
+    cov:clauseNumber "initialize-pointerlock-attributes-for-mouseevent-id" ;
+    cov:clauseTitle "5.2.2. initialize PointerLock attributes for MouseEvent"@en ;
+    cov:parentClause uievents:Clause-external-pointerlock-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-set-pointerlock-attributes-for-mousemove-id a cov:Clause ;
+    cov:clauseNumber "set-pointerlock-attributes-for-mousemove-id" ;
+    cov:clauseTitle "5.2.3. set PointerLock attributes for mousemove"@en ;
+    cov:parentClause uievents:Clause-external-pointerlock-algorithms ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-event-initializer-interfaces a cov:Clause ;
+    cov:clauseNumber "legacy-event-initializer-interfaces" ;
+    cov:clauseTitle "6.1. Legacy Event Initializer Interfaces"@en ;
+    cov:parentClause uievents:Clause-legacy-event-initializers ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-idl-interface-UIEvent-initializers a cov:Clause ;
+    cov:clauseNumber "idl-interface-UIEvent-initializers" ;
+    cov:clauseTitle "6.1.1. Initializers for interface UIEvent"@en ;
+    cov:parentClause uievents:Clause-legacy-event-initializer-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-interface-KeyboardEvent-initializers a cov:Clause ;
+    cov:clauseNumber "idl-interface-KeyboardEvent-initializers" ;
+    cov:clauseTitle "6.1.2. Initializers for interface KeyboardEvent"@en ;
+    cov:parentClause uievents:Clause-legacy-event-initializer-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-interface-CompositionEvent-initializers a cov:Clause ;
+    cov:clauseNumber "idl-interface-CompositionEvent-initializers" ;
+    cov:clauseTitle "6.1.3. Initializers for interface CompositionEvent"@en ;
+    cov:parentClause uievents:Clause-legacy-event-initializer-interfaces ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-key-attributes a cov:Clause ;
+    cov:clauseNumber "legacy-key-attributes" ;
+    cov:clauseTitle "7. Legacy Key & Mouse Event Attributes"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-UIEvent a cov:Clause ;
+    cov:clauseNumber "legacy-UIEvent" ;
+    cov:clauseTitle "7.1. Legacy UIEvent supplemental interface"@en ;
+    cov:parentClause uievents:Clause-legacy-key-attributes ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-interface-UIEvent a cov:Clause ;
+    cov:clauseNumber "legacy-interface-UIEvent" ;
+    cov:clauseTitle "7.1.1. Interface UIEvent (supplemental)"@en ;
+    cov:parentClause uievents:Clause-legacy-UIEvent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-dictionary-UIEventInit a cov:Clause ;
+    cov:clauseNumber "legacy-dictionary-UIEventInit" ;
+    cov:clauseTitle "7.1.2. Interface UIEventInit (supplemental)"@en ;
+    cov:parentClause uievents:Clause-legacy-UIEvent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-KeyboardEvent a cov:Clause ;
+    cov:clauseNumber "legacy-KeyboardEvent" ;
+    cov:clauseTitle "7.2. Legacy KeyboardEvent supplemental interface"@en ;
+    cov:parentClause uievents:Clause-legacy-key-attributes ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-interface-KeyboardEvent a cov:Clause ;
+    cov:clauseNumber "legacy-interface-KeyboardEvent" ;
+    cov:clauseTitle "7.2.1. Interface KeyboardEvent (supplemental)"@en ;
+    cov:parentClause uievents:Clause-legacy-KeyboardEvent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-dictionary-KeyboardEventInit a cov:Clause ;
+    cov:clauseNumber "legacy-dictionary-KeyboardEventInit" ;
+    cov:clauseTitle "7.2.2. Interface KeyboardEventInit (supplemental)"@en ;
+    cov:parentClause uievents:Clause-legacy-KeyboardEvent ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-key-models a cov:Clause ;
+    cov:clauseNumber "legacy-key-models" ;
+    cov:clauseTitle "7.3. Legacy key models"@en ;
+    cov:parentClause uievents:Clause-legacy-key-attributes ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-determine-keydown-keyup-keyCode a cov:Clause ;
+    cov:clauseNumber "determine-keydown-keyup-keyCode" ;
+    cov:clauseTitle "7.3.1. How to determine keyCode for keydown and keyup events"@en ;
+    cov:parentClause uievents:Clause-legacy-key-models ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-determine-keypress-keyCode a cov:Clause ;
+    cov:clauseNumber "determine-keypress-keyCode" ;
+    cov:clauseTitle "7.3.2. How to determine keyCode for keypress events"@en ;
+    cov:parentClause uievents:Clause-legacy-key-models ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-fixed-virtual-key-codes a cov:Clause ;
+    cov:clauseNumber "fixed-virtual-key-codes" ;
+    cov:clauseTitle "7.3.3. Fixed virtual key codes"@en ;
+    cov:parentClause uievents:Clause-legacy-key-models ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-optionally-fixed-virtual-key-codes a cov:Clause ;
+    cov:clauseNumber "optionally-fixed-virtual-key-codes" ;
+    cov:clauseTitle "7.3.4. Optionally fixed virtual key codes"@en ;
+    cov:parentClause uievents:Clause-legacy-key-models ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-event-types a cov:Clause ;
+    cov:clauseNumber "legacy-event-types" ;
+    cov:clauseTitle "8. Legacy Event Types"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-uievent-events a cov:Clause ;
+    cov:clauseNumber "legacy-uievent-events" ;
+    cov:clauseTitle "8.1. Legacy UIEvent events"@en ;
+    cov:parentClause uievents:Clause-legacy-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-uievent-event-types a cov:Clause ;
+    cov:clauseNumber "legacy-uievent-event-types" ;
+    cov:clauseTitle "8.1.1. Legacy UIEvent event types"@en ;
+    cov:parentClause uievents:Clause-legacy-uievent-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-DOMActivate a cov:Clause ;
+    cov:clauseNumber "event-type-DOMActivate" ;
+    cov:clauseTitle "8.1.1.1. DOMActivate"@en ;
+    cov:parentClause uievents:Clause-legacy-uievent-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-uievent-event-order a cov:Clause ;
+    cov:clauseNumber "legacy-uievent-event-order" ;
+    cov:clauseTitle "8.1.2. Activation event order"@en ;
+    cov:parentClause uievents:Clause-legacy-uievent-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-focusevent-events a cov:Clause ;
+    cov:clauseNumber "legacy-focusevent-events" ;
+    cov:clauseTitle "8.2. Legacy FocusEvent events"@en ;
+    cov:parentClause uievents:Clause-legacy-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-focusevent-event-types a cov:Clause ;
+    cov:clauseNumber "legacy-focusevent-event-types" ;
+    cov:clauseTitle "8.2.1. Legacy FocusEvent event types"@en ;
+    cov:parentClause uievents:Clause-legacy-focusevent-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-DOMFocusIn a cov:Clause ;
+    cov:clauseNumber "event-type-DOMFocusIn" ;
+    cov:clauseTitle "8.2.1.1. DOMFocusIn"@en ;
+    cov:parentClause uievents:Clause-legacy-focusevent-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-event-type-DOMFocusOut a cov:Clause ;
+    cov:clauseNumber "event-type-DOMFocusOut" ;
+    cov:clauseTitle "8.2.1.2. DOMFocusOut"@en ;
+    cov:parentClause uievents:Clause-legacy-focusevent-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-focusevent-event-order a cov:Clause ;
+    cov:clauseNumber "legacy-focusevent-event-order" ;
+    cov:clauseTitle "8.2.2. Legacy FocusEvent event order"@en ;
+    cov:parentClause uievents:Clause-legacy-focusevent-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-keyboardevent-events a cov:Clause ;
+    cov:clauseNumber "legacy-keyboardevent-events" ;
+    cov:clauseTitle "8.3. Legacy KeyboardEvent events"@en ;
+    cov:parentClause uievents:Clause-legacy-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-legacy-keyboardevent-event-types a cov:Clause ;
+    cov:clauseNumber "legacy-keyboardevent-event-types" ;
+    cov:clauseTitle "8.3.1. Legacy KeyboardEvent event types"@en ;
+    cov:parentClause uievents:Clause-legacy-keyboardevent-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-event-type-keypress a cov:Clause ;
+    cov:clauseNumber "event-type-keypress" ;
+    cov:clauseTitle "8.3.1.1. keypress"@en ;
+    cov:parentClause uievents:Clause-legacy-keyboardevent-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-keypress-event-order a cov:Clause ;
+    cov:clauseNumber "keypress-event-order" ;
+    cov:clauseTitle "8.3.2. keypress event order"@en ;
+    cov:parentClause uievents:Clause-legacy-keyboardevent-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-legacy-textevent-events a cov:Clause ;
+    cov:clauseNumber "legacy-textevent-events" ;
+    cov:clauseTitle "8.4. Legacy TextEvent events"@en ;
+    cov:parentClause uievents:Clause-legacy-event-types ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-extending-events a cov:Clause ;
+    cov:clauseNumber "extending-events" ;
+    cov:clauseTitle "9. Extending Events"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-extending-events-intro a cov:Clause ;
+    cov:clauseNumber "extending-events-intro" ;
+    cov:clauseTitle "9.1. Introduction"@en ;
+    cov:parentClause uievents:Clause-extending-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-extending-events-Custom_Events a cov:Clause ;
+    cov:clauseNumber "extending-events-Custom_Events" ;
+    cov:clauseTitle "9.2. Custom Events"@en ;
+    cov:parentClause uievents:Clause-extending-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-extending-events-Impl_Extensions a cov:Clause ;
+    cov:clauseNumber "extending-events-Impl_Extensions" ;
+    cov:clauseTitle "9.3. Implementation-Specific Extensions"@en ;
+    cov:parentClause uievents:Clause-extending-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf false .
+
+uievents:Clause-extending-events-prefixes a cov:Clause ;
+    cov:clauseNumber "extending-events-prefixes" ;
+    cov:clauseTitle "9.3.1. Known Implementation-Specific Prefixes"@en ;
+    cov:parentClause uievents:Clause-extending-events-Impl_Extensions ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-security-considerations a cov:Clause ;
+    cov:clauseNumber "security-considerations" ;
+    cov:clauseTitle "10. Security Considerations"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-glossary a cov:Clause ;
+    cov:clauseNumber "glossary" ;
+    cov:clauseTitle "12. Glossary"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative true ;
+    cov:isLeaf true .
+
+uievents:Clause-idl-index a cov:Clause ;
+    cov:clauseNumber "idl-index" ;
+    cov:clauseTitle "IDL Index"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+
+uievents:Clause-issues-index a cov:Clause ;
+    cov:clauseNumber "issues-index" ;
+    cov:clauseTitle "Issues Index"@en ;
+    cov:parentClause uievents:Clause-ui-events ;
+    cov:owningPhase "P1" ;
+    cov:isNormative false ;
+    cov:isLeaf true .
+

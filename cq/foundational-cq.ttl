@@ -1,0 +1,162 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix dom: <https://hiltonroscoe.com/ns/gufo/dom#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# The gate executes this file. A negative is cq:form inconsistency or disjoint.
+# A negative entailment, including an expected count of 0, fails the gate.
+<https://hiltonroscoe.com/ns/gufo/uievents#foundational-cq> a owl:Ontology ;
+    dc:title "gUFO-UI Events competency questions"@en ;
+    rdfs:comment "The spine imports gUFO and markup. A keyboard event is a UI event and not a mouse event. A pointer event is a mouse event. A wheel event is a mouse event and not a pointer event. The firing is not the interface object. A named key is not a Unicode key string. The working draft defines the UI Events language."@en .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-imports-gufo> a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/uievents#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-imports-markup> a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/uievents#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-defines> a cq:Question ;
+    cq:id "draft-defines-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { uievents:uiEventsWd20260221 markup:defines uievents:uiEventsRules .
+              uievents:uiEventsRules a uievents:UiEventsLanguage }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-keyboard-ui> a cq:Question ;
+    cq:id "keyboard-is-a-ui-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { uievents:sampleKeyboard a uievents:UiEvent , gufo:FunctionalComplex }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-pointer-mouse> a cq:Question ;
+    cq:id "pointer-is-a-mouse-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        ASK { uievents:samplePointer a uievents:MouseEvent , uievents:UiEvent }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-wheel-mouse> a cq:Question ;
+    cq:id "wheel-is-a-mouse-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        ASK { uievents:sampleWheel a uievents:MouseEvent }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-unidentified> a cq:Question ;
+    cq:id "unidentified-is-a-named-key" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        ASK { uievents:key-Unidentified a uievents:NamedKeyValue .
+              uievents:sampleKeyboard uievents:hasKeyValue uievents:key-Unidentified }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-keystring> a cq:Question ;
+    cq:id "key-string-is-unicode" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        ASK { uievents:sampleKeyString a uievents:UnicodeKeyValue , uievents:KeyAttributeValue }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-align> a cq:Question ;
+    cq:id "ui-event-aligns-with-dom-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX uievents: <https://hiltonroscoe.com/ns/gufo/uievents#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { uievents:UiEvent markup:alignsWith <https://hiltonroscoe.com/ns/gufo/dom#EventObject> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-keyboard-mouse> a cq:Question ;
+    cq:id "keyboard-disjoint-mouse" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left uievents:KeyboardEvent ;
+    cq:right uievents:MouseEvent .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-pointer-wheel> a cq:Question ;
+    cq:id "pointer-disjoint-wheel" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left uievents:PointerEvent ;
+    cq:right uievents:WheelEvent .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-firing> a cq:Question ;
+    cq:id "firing-disjoint-ui-event" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left uievents:EventFiring ;
+    cq:right uievents:UiEvent .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-key-forms> a cq:Question ;
+    cq:id "named-key-disjoint-unicode-key" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left uievents:NamedKeyValue ;
+    cq:right uievents:UnicodeKeyValue .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-lock-capture> a cq:Question ;
+    cq:id "lock-disjoint-capture" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left uievents:PointerLock ;
+    cq:right uievents:PointerCapture .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-both-events> a cq:Question ;
+    cq:id "keyboard-and-mouse-inconsistent" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+        uievents:keyboardAsMouse a uievents:KeyboardEvent , uievents:MouseEvent .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#cq-unidentified-unicode> a cq:Question ;
+    cq:id "unidentified-as-unicode-inconsistent" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+        uievents:key-Unidentified a uievents:UnicodeKeyValue .
+        """ .

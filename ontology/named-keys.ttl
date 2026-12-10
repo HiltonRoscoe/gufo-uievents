@@ -1,0 +1,874 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+dct:license a owl:AnnotationProperty .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#named-keys> a owl:Ontology ;
+    dc:title "gUFO-UI Events named key tokens"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "The named key tokens of the 22 April 2025 recommendation. The set is closed. Unicode key strings are a different class. Not a reasoned import of another specification."@en .
+
+uievents:key-Unidentified a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Unidentified"@en .
+
+uievents:key-Alt a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Alt"@en .
+
+uievents:key-AltGraph a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AltGraph"@en .
+
+uievents:key-CapsLock a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "CapsLock"@en .
+
+uievents:key-Control a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Control"@en .
+
+uievents:key-Fn a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Fn"@en .
+
+uievents:key-FnLock a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FnLock"@en .
+
+uievents:key-Meta a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Meta"@en .
+
+uievents:key-NumLock a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NumLock"@en .
+
+uievents:key-ScrollLock a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ScrollLock"@en .
+
+uievents:key-Shift a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Shift"@en .
+
+uievents:key-Symbol a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Symbol"@en .
+
+uievents:key-SymbolLock a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "SymbolLock"@en .
+
+uievents:key-Hyper a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Hyper"@en .
+
+uievents:key-Super a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Super"@en .
+
+uievents:key-Enter a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Enter"@en .
+
+uievents:key-Tab a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Tab"@en .
+
+uievents:key-ArrowDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ArrowDown"@en .
+
+uievents:key-ArrowLeft a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ArrowLeft"@en .
+
+uievents:key-ArrowRight a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ArrowRight"@en .
+
+uievents:key-ArrowUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ArrowUp"@en .
+
+uievents:key-End a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "End"@en .
+
+uievents:key-Home a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Home"@en .
+
+uievents:key-PageDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PageDown"@en .
+
+uievents:key-PageUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PageUp"@en .
+
+uievents:key-Backspace a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Backspace"@en .
+
+uievents:key-Clear a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Clear"@en .
+
+uievents:key-Copy a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Copy"@en .
+
+uievents:key-CrSel a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "CrSel"@en .
+
+uievents:key-Cut a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Cut"@en .
+
+uievents:key-Delete a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Delete"@en .
+
+uievents:key-EraseEof a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "EraseEof"@en .
+
+uievents:key-ExSel a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ExSel"@en .
+
+uievents:key-Insert a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Insert"@en .
+
+uievents:key-Paste a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Paste"@en .
+
+uievents:key-Redo a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Redo"@en .
+
+uievents:key-Undo a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Undo"@en .
+
+uievents:key-Accept a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Accept"@en .
+
+uievents:key-Again a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Again"@en .
+
+uievents:key-Attn a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Attn"@en .
+
+uievents:key-Cancel a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Cancel"@en .
+
+uievents:key-ContextMenu a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ContextMenu"@en .
+
+uievents:key-Escape a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Escape"@en .
+
+uievents:key-Execute a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Execute"@en .
+
+uievents:key-Find a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Find"@en .
+
+uievents:key-Help a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Help"@en .
+
+uievents:key-Pause a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Pause"@en .
+
+uievents:key-Play a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Play"@en .
+
+uievents:key-Props a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Props"@en .
+
+uievents:key-Select a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Select"@en .
+
+uievents:key-ZoomIn a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ZoomIn"@en .
+
+uievents:key-ZoomOut a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ZoomOut"@en .
+
+uievents:key-BrightnessDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrightnessDown"@en .
+
+uievents:key-BrightnessUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrightnessUp"@en .
+
+uievents:key-Eject a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Eject"@en .
+
+uievents:key-LogOff a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LogOff"@en .
+
+uievents:key-Power a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Power"@en .
+
+uievents:key-PowerOff a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PowerOff"@en .
+
+uievents:key-PrintScreen a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PrintScreen"@en .
+
+uievents:key-Hibernate a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Hibernate"@en .
+
+uievents:key-Standby a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Standby"@en .
+
+uievents:key-WakeUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "WakeUp"@en .
+
+uievents:key-AllCandidates a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AllCandidates"@en .
+
+uievents:key-Alphanumeric a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Alphanumeric"@en .
+
+uievents:key-CodeInput a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "CodeInput"@en .
+
+uievents:key-Compose a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Compose"@en .
+
+uievents:key-Convert a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Convert"@en .
+
+uievents:key-Dead a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Dead"@en .
+
+uievents:key-FinalMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FinalMode"@en .
+
+uievents:key-GroupFirst a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GroupFirst"@en .
+
+uievents:key-GroupLast a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GroupLast"@en .
+
+uievents:key-GroupNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GroupNext"@en .
+
+uievents:key-GroupPrevious a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GroupPrevious"@en .
+
+uievents:key-ModeChange a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ModeChange"@en .
+
+uievents:key-NextCandidate a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NextCandidate"@en .
+
+uievents:key-NonConvert a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NonConvert"@en .
+
+uievents:key-PreviousCandidate a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PreviousCandidate"@en .
+
+uievents:key-Process a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Process"@en .
+
+uievents:key-SingleCandidate a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "SingleCandidate"@en .
+
+uievents:key-HangulMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "HangulMode"@en .
+
+uievents:key-HanjaMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "HanjaMode"@en .
+
+uievents:key-JunjaMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "JunjaMode"@en .
+
+uievents:key-Eisu a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Eisu"@en .
+
+uievents:key-Hankaku a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Hankaku"@en .
+
+uievents:key-Hiragana a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Hiragana"@en .
+
+uievents:key-HiraganaKatakana a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "HiraganaKatakana"@en .
+
+uievents:key-KanaMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "KanaMode"@en .
+
+uievents:key-KanjiMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "KanjiMode"@en .
+
+uievents:key-Katakana a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Katakana"@en .
+
+uievents:key-Romaji a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Romaji"@en .
+
+uievents:key-Zenkaku a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Zenkaku"@en .
+
+uievents:key-ZenkakuHankaku a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ZenkakuHankaku"@en .
+
+uievents:key-F1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F1"@en .
+
+uievents:key-F2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F2"@en .
+
+uievents:key-F3 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F3"@en .
+
+uievents:key-F4 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F4"@en .
+
+uievents:key-F5 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F5"@en .
+
+uievents:key-F6 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F6"@en .
+
+uievents:key-F7 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F7"@en .
+
+uievents:key-F8 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F8"@en .
+
+uievents:key-F9 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F9"@en .
+
+uievents:key-F10 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F10"@en .
+
+uievents:key-F11 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F11"@en .
+
+uievents:key-F12 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "F12"@en .
+
+uievents:key-Soft1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Soft1"@en .
+
+uievents:key-Soft2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Soft2"@en .
+
+uievents:key-Soft3 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Soft3"@en .
+
+uievents:key-Soft4 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Soft4"@en .
+
+uievents:key-ChannelDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ChannelDown"@en .
+
+uievents:key-ChannelUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ChannelUp"@en .
+
+uievents:key-Close a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Close"@en .
+
+uievents:key-MailForward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MailForward"@en .
+
+uievents:key-MailReply a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MailReply"@en .
+
+uievents:key-MailSend a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MailSend"@en .
+
+uievents:key-MediaClose a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaClose"@en .
+
+uievents:key-MediaFastForward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaFastForward"@en .
+
+uievents:key-MediaPause a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaPause"@en .
+
+uievents:key-MediaPlay a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaPlay"@en .
+
+uievents:key-MediaPlayPause a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaPlayPause"@en .
+
+uievents:key-MediaRecord a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaRecord"@en .
+
+uievents:key-MediaRewind a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaRewind"@en .
+
+uievents:key-MediaStop a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaStop"@en .
+
+uievents:key-MediaTrackNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaTrackNext"@en .
+
+uievents:key-MediaTrackPrevious a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaTrackPrevious"@en .
+
+uievents:key-New a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "New"@en .
+
+uievents:key-Open a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Open"@en .
+
+uievents:key-Print a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Print"@en .
+
+uievents:key-Save a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Save"@en .
+
+uievents:key-SpellCheck a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "SpellCheck"@en .
+
+uievents:key-Key11 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Key11"@en .
+
+uievents:key-Key12 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Key12"@en .
+
+uievents:key-AudioBalanceLeft a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioBalanceLeft"@en .
+
+uievents:key-AudioBalanceRight a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioBalanceRight"@en .
+
+uievents:key-AudioBassBoostDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioBassBoostDown"@en .
+
+uievents:key-AudioBassBoostToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioBassBoostToggle"@en .
+
+uievents:key-AudioBassBoostUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioBassBoostUp"@en .
+
+uievents:key-AudioFaderFront a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioFaderFront"@en .
+
+uievents:key-AudioFaderRear a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioFaderRear"@en .
+
+uievents:key-AudioSurroundModeNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioSurroundModeNext"@en .
+
+uievents:key-AudioTrebleDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioTrebleDown"@en .
+
+uievents:key-AudioTrebleUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioTrebleUp"@en .
+
+uievents:key-AudioVolumeDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioVolumeDown"@en .
+
+uievents:key-AudioVolumeUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioVolumeUp"@en .
+
+uievents:key-AudioVolumeMute a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AudioVolumeMute"@en .
+
+uievents:key-MicrophoneToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MicrophoneToggle"@en .
+
+uievents:key-MicrophoneVolumeDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MicrophoneVolumeDown"@en .
+
+uievents:key-MicrophoneVolumeUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MicrophoneVolumeUp"@en .
+
+uievents:key-MicrophoneVolumeMute a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MicrophoneVolumeMute"@en .
+
+uievents:key-SpeechCorrectionList a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "SpeechCorrectionList"@en .
+
+uievents:key-SpeechInputToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "SpeechInputToggle"@en .
+
+uievents:key-LaunchApplication1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchApplication1"@en .
+
+uievents:key-LaunchApplication2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchApplication2"@en .
+
+uievents:key-LaunchCalendar a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchCalendar"@en .
+
+uievents:key-LaunchContacts a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchContacts"@en .
+
+uievents:key-LaunchMail a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchMail"@en .
+
+uievents:key-LaunchMediaPlayer a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchMediaPlayer"@en .
+
+uievents:key-LaunchMusicPlayer a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchMusicPlayer"@en .
+
+uievents:key-LaunchPhone a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchPhone"@en .
+
+uievents:key-LaunchScreenSaver a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchScreenSaver"@en .
+
+uievents:key-LaunchSpreadsheet a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchSpreadsheet"@en .
+
+uievents:key-LaunchWebBrowser a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchWebBrowser"@en .
+
+uievents:key-LaunchWebCam a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchWebCam"@en .
+
+uievents:key-LaunchWordProcessor a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LaunchWordProcessor"@en .
+
+uievents:key-BrowserBack a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserBack"@en .
+
+uievents:key-BrowserFavorites a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserFavorites"@en .
+
+uievents:key-BrowserForward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserForward"@en .
+
+uievents:key-BrowserHome a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserHome"@en .
+
+uievents:key-BrowserRefresh a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserRefresh"@en .
+
+uievents:key-BrowserSearch a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserSearch"@en .
+
+uievents:key-BrowserStop a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "BrowserStop"@en .
+
+uievents:key-AppSwitch a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AppSwitch"@en .
+
+uievents:key-Call a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Call"@en .
+
+uievents:key-Camera a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Camera"@en .
+
+uievents:key-CameraFocus a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "CameraFocus"@en .
+
+uievents:key-EndCall a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "EndCall"@en .
+
+uievents:key-GoBack a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GoBack"@en .
+
+uievents:key-GoHome a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GoHome"@en .
+
+uievents:key-HeadsetHook a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "HeadsetHook"@en .
+
+uievents:key-LastNumberRedial a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LastNumberRedial"@en .
+
+uievents:key-Notification a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Notification"@en .
+
+uievents:key-MannerMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MannerMode"@en .
+
+uievents:key-VoiceDial a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "VoiceDial"@en .
+
+uievents:key-TV a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TV"@en .
+
+uievents:key-TV3DMode a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TV3DMode"@en .
+
+uievents:key-TVAntennaCable a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVAntennaCable"@en .
+
+uievents:key-TVAudioDescription a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVAudioDescription"@en .
+
+uievents:key-TVAudioDescriptionMixDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVAudioDescriptionMixDown"@en .
+
+uievents:key-TVAudioDescriptionMixUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVAudioDescriptionMixUp"@en .
+
+uievents:key-TVContentsMenu a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVContentsMenu"@en .
+
+uievents:key-TVDataService a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVDataService"@en .
+
+uievents:key-TVInput a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInput"@en .
+
+uievents:key-TVInputComponent1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputComponent1"@en .
+
+uievents:key-TVInputComponent2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputComponent2"@en .
+
+uievents:key-TVInputComposite1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputComposite1"@en .
+
+uievents:key-TVInputComposite2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputComposite2"@en .
+
+uievents:key-TVInputHDMI1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputHDMI1"@en .
+
+uievents:key-TVInputHDMI2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputHDMI2"@en .
+
+uievents:key-TVInputHDMI3 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputHDMI3"@en .
+
+uievents:key-TVInputHDMI4 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputHDMI4"@en .
+
+uievents:key-TVInputVGA1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVInputVGA1"@en .
+
+uievents:key-TVMediaContext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVMediaContext"@en .
+
+uievents:key-TVNetwork a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVNetwork"@en .
+
+uievents:key-TVNumberEntry a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVNumberEntry"@en .
+
+uievents:key-TVPower a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVPower"@en .
+
+uievents:key-TVRadioService a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVRadioService"@en .
+
+uievents:key-TVSatellite a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVSatellite"@en .
+
+uievents:key-TVSatelliteBS a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVSatelliteBS"@en .
+
+uievents:key-TVSatelliteCS a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVSatelliteCS"@en .
+
+uievents:key-TVSatelliteToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVSatelliteToggle"@en .
+
+uievents:key-TVTerrestrialAnalog a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVTerrestrialAnalog"@en .
+
+uievents:key-TVTerrestrialDigital a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVTerrestrialDigital"@en .
+
+uievents:key-TVTimer a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "TVTimer"@en .
+
+uievents:key-AVRInput a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AVRInput"@en .
+
+uievents:key-AVRPower a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "AVRPower"@en .
+
+uievents:key-ColorF0Red a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ColorF0Red"@en .
+
+uievents:key-ColorF1Green a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ColorF1Green"@en .
+
+uievents:key-ColorF2Yellow a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ColorF2Yellow"@en .
+
+uievents:key-ColorF3Blue a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ColorF3Blue"@en .
+
+uievents:key-ColorF4Grey a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ColorF4Grey"@en .
+
+uievents:key-ColorF5Brown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ColorF5Brown"@en .
+
+uievents:key-ClosedCaptionToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ClosedCaptionToggle"@en .
+
+uievents:key-Dimmer a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Dimmer"@en .
+
+uievents:key-DisplaySwap a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "DisplaySwap"@en .
+
+uievents:key-DVR a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "DVR"@en .
+
+uievents:key-Exit a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Exit"@en .
+
+uievents:key-FavoriteClear0 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteClear0"@en .
+
+uievents:key-FavoriteClear1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteClear1"@en .
+
+uievents:key-FavoriteClear2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteClear2"@en .
+
+uievents:key-FavoriteClear3 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteClear3"@en .
+
+uievents:key-FavoriteRecall0 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteRecall0"@en .
+
+uievents:key-FavoriteRecall1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteRecall1"@en .
+
+uievents:key-FavoriteRecall2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteRecall2"@en .
+
+uievents:key-FavoriteRecall3 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteRecall3"@en .
+
+uievents:key-FavoriteStore0 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteStore0"@en .
+
+uievents:key-FavoriteStore1 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteStore1"@en .
+
+uievents:key-FavoriteStore2 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteStore2"@en .
+
+uievents:key-FavoriteStore3 a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "FavoriteStore3"@en .
+
+uievents:key-Guide a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Guide"@en .
+
+uievents:key-GuideNextDay a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GuideNextDay"@en .
+
+uievents:key-GuidePreviousDay a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "GuidePreviousDay"@en .
+
+uievents:key-Info a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Info"@en .
+
+uievents:key-InstantReplay a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "InstantReplay"@en .
+
+uievents:key-Link a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Link"@en .
+
+uievents:key-ListProgram a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ListProgram"@en .
+
+uievents:key-LiveContent a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "LiveContent"@en .
+
+uievents:key-Lock a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Lock"@en .
+
+uievents:key-MediaApps a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaApps"@en .
+
+uievents:key-MediaAudioTrack a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaAudioTrack"@en .
+
+uievents:key-MediaLast a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaLast"@en .
+
+uievents:key-MediaSkipBackward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaSkipBackward"@en .
+
+uievents:key-MediaSkipForward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaSkipForward"@en .
+
+uievents:key-MediaStepBackward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaStepBackward"@en .
+
+uievents:key-MediaStepForward a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaStepForward"@en .
+
+uievents:key-MediaTopMenu a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "MediaTopMenu"@en .
+
+uievents:key-NavigateIn a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NavigateIn"@en .
+
+uievents:key-NavigateNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NavigateNext"@en .
+
+uievents:key-NavigateOut a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NavigateOut"@en .
+
+uievents:key-NavigatePrevious a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NavigatePrevious"@en .
+
+uievents:key-NextFavoriteChannel a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NextFavoriteChannel"@en .
+
+uievents:key-NextUserProfile a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "NextUserProfile"@en .
+
+uievents:key-OnDemand a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "OnDemand"@en .
+
+uievents:key-Pairing a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Pairing"@en .
+
+uievents:key-PinPDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PinPDown"@en .
+
+uievents:key-PinPMove a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PinPMove"@en .
+
+uievents:key-PinPToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PinPToggle"@en .
+
+uievents:key-PinPUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PinPUp"@en .
+
+uievents:key-PlaySpeedDown a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PlaySpeedDown"@en .
+
+uievents:key-PlaySpeedReset a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PlaySpeedReset"@en .
+
+uievents:key-PlaySpeedUp a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "PlaySpeedUp"@en .
+
+uievents:key-RandomToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "RandomToggle"@en .
+
+uievents:key-RcLowBattery a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "RcLowBattery"@en .
+
+uievents:key-RecordSpeedNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "RecordSpeedNext"@en .
+
+uievents:key-RfBypass a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "RfBypass"@en .
+
+uievents:key-ScanChannelsToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ScanChannelsToggle"@en .
+
+uievents:key-ScreenModeNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ScreenModeNext"@en .
+
+uievents:key-Settings a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Settings"@en .
+
+uievents:key-SplitScreenToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "SplitScreenToggle"@en .
+
+uievents:key-STBInput a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "STBInput"@en .
+
+uievents:key-STBPower a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "STBPower"@en .
+
+uievents:key-Subtitle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Subtitle"@en .
+
+uievents:key-Teletext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Teletext"@en .
+
+uievents:key-VideoModeNext a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "VideoModeNext"@en .
+
+uievents:key-Wink a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "Wink"@en .
+
+uievents:key-ZoomToggle a uievents:NamedKeyValue , gufo:AbstractIndividual ;
+    rdfs:label "ZoomToggle"@en .
+
+uievents:NamedKeyValue owl:equivalentClass [
+    a owl:Class ;
+    owl:oneOf ( uievents:key-Unidentified uievents:key-Alt uievents:key-AltGraph uievents:key-CapsLock uievents:key-Control uievents:key-Fn uievents:key-FnLock uievents:key-Meta uievents:key-NumLock uievents:key-ScrollLock uievents:key-Shift uievents:key-Symbol uievents:key-SymbolLock uievents:key-Hyper uievents:key-Super uievents:key-Enter uievents:key-Tab uievents:key-ArrowDown uievents:key-ArrowLeft uievents:key-ArrowRight uievents:key-ArrowUp uievents:key-End uievents:key-Home uievents:key-PageDown uievents:key-PageUp uievents:key-Backspace uievents:key-Clear uievents:key-Copy uievents:key-CrSel uievents:key-Cut uievents:key-Delete uievents:key-EraseEof uievents:key-ExSel uievents:key-Insert uievents:key-Paste uievents:key-Redo uievents:key-Undo uievents:key-Accept uievents:key-Again uievents:key-Attn uievents:key-Cancel uievents:key-ContextMenu uievents:key-Escape uievents:key-Execute uievents:key-Find uievents:key-Help uievents:key-Pause uievents:key-Play uievents:key-Props uievents:key-Select uievents:key-ZoomIn uievents:key-ZoomOut uievents:key-BrightnessDown uievents:key-BrightnessUp uievents:key-Eject uievents:key-LogOff uievents:key-Power uievents:key-PowerOff uievents:key-PrintScreen uievents:key-Hibernate uievents:key-Standby uievents:key-WakeUp uievents:key-AllCandidates uievents:key-Alphanumeric uievents:key-CodeInput uievents:key-Compose uievents:key-Convert uievents:key-Dead uievents:key-FinalMode uievents:key-GroupFirst uievents:key-GroupLast uievents:key-GroupNext uievents:key-GroupPrevious uievents:key-ModeChange uievents:key-NextCandidate uievents:key-NonConvert uievents:key-PreviousCandidate uievents:key-Process uievents:key-SingleCandidate uievents:key-HangulMode uievents:key-HanjaMode uievents:key-JunjaMode uievents:key-Eisu uievents:key-Hankaku uievents:key-Hiragana uievents:key-HiraganaKatakana uievents:key-KanaMode uievents:key-KanjiMode uievents:key-Katakana uievents:key-Romaji uievents:key-Zenkaku uievents:key-ZenkakuHankaku uievents:key-F1 uievents:key-F2 uievents:key-F3 uievents:key-F4 uievents:key-F5 uievents:key-F6 uievents:key-F7 uievents:key-F8 uievents:key-F9 uievents:key-F10 uievents:key-F11 uievents:key-F12 uievents:key-Soft1 uievents:key-Soft2 uievents:key-Soft3 uievents:key-Soft4 uievents:key-ChannelDown uievents:key-ChannelUp uievents:key-Close uievents:key-MailForward uievents:key-MailReply uievents:key-MailSend uievents:key-MediaClose uievents:key-MediaFastForward uievents:key-MediaPause uievents:key-MediaPlay uievents:key-MediaPlayPause uievents:key-MediaRecord uievents:key-MediaRewind uievents:key-MediaStop uievents:key-MediaTrackNext uievents:key-MediaTrackPrevious uievents:key-New uievents:key-Open uievents:key-Print uievents:key-Save uievents:key-SpellCheck uievents:key-Key11 uievents:key-Key12 uievents:key-AudioBalanceLeft uievents:key-AudioBalanceRight uievents:key-AudioBassBoostDown uievents:key-AudioBassBoostToggle uievents:key-AudioBassBoostUp uievents:key-AudioFaderFront uievents:key-AudioFaderRear uievents:key-AudioSurroundModeNext uievents:key-AudioTrebleDown uievents:key-AudioTrebleUp uievents:key-AudioVolumeDown uievents:key-AudioVolumeUp uievents:key-AudioVolumeMute uievents:key-MicrophoneToggle uievents:key-MicrophoneVolumeDown uievents:key-MicrophoneVolumeUp uievents:key-MicrophoneVolumeMute uievents:key-SpeechCorrectionList uievents:key-SpeechInputToggle uievents:key-LaunchApplication1 uievents:key-LaunchApplication2 uievents:key-LaunchCalendar uievents:key-LaunchContacts uievents:key-LaunchMail uievents:key-LaunchMediaPlayer uievents:key-LaunchMusicPlayer uievents:key-LaunchPhone uievents:key-LaunchScreenSaver uievents:key-LaunchSpreadsheet uievents:key-LaunchWebBrowser uievents:key-LaunchWebCam uievents:key-LaunchWordProcessor uievents:key-BrowserBack uievents:key-BrowserFavorites uievents:key-BrowserForward uievents:key-BrowserHome uievents:key-BrowserRefresh uievents:key-BrowserSearch uievents:key-BrowserStop uievents:key-AppSwitch uievents:key-Call uievents:key-Camera uievents:key-CameraFocus uievents:key-EndCall uievents:key-GoBack uievents:key-GoHome uievents:key-HeadsetHook uievents:key-LastNumberRedial uievents:key-Notification uievents:key-MannerMode uievents:key-VoiceDial uievents:key-TV uievents:key-TV3DMode uievents:key-TVAntennaCable uievents:key-TVAudioDescription uievents:key-TVAudioDescriptionMixDown uievents:key-TVAudioDescriptionMixUp uievents:key-TVContentsMenu uievents:key-TVDataService uievents:key-TVInput uievents:key-TVInputComponent1 uievents:key-TVInputComponent2 uievents:key-TVInputComposite1 uievents:key-TVInputComposite2 uievents:key-TVInputHDMI1 uievents:key-TVInputHDMI2 uievents:key-TVInputHDMI3 uievents:key-TVInputHDMI4 uievents:key-TVInputVGA1 uievents:key-TVMediaContext uievents:key-TVNetwork uievents:key-TVNumberEntry uievents:key-TVPower uievents:key-TVRadioService uievents:key-TVSatellite uievents:key-TVSatelliteBS uievents:key-TVSatelliteCS uievents:key-TVSatelliteToggle uievents:key-TVTerrestrialAnalog uievents:key-TVTerrestrialDigital uievents:key-TVTimer uievents:key-AVRInput uievents:key-AVRPower uievents:key-ColorF0Red uievents:key-ColorF1Green uievents:key-ColorF2Yellow uievents:key-ColorF3Blue uievents:key-ColorF4Grey uievents:key-ColorF5Brown uievents:key-ClosedCaptionToggle uievents:key-Dimmer uievents:key-DisplaySwap uievents:key-DVR uievents:key-Exit uievents:key-FavoriteClear0 uievents:key-FavoriteClear1 uievents:key-FavoriteClear2 uievents:key-FavoriteClear3 uievents:key-FavoriteRecall0 uievents:key-FavoriteRecall1 uievents:key-FavoriteRecall2 uievents:key-FavoriteRecall3 uievents:key-FavoriteStore0 uievents:key-FavoriteStore1 uievents:key-FavoriteStore2 uievents:key-FavoriteStore3 uievents:key-Guide uievents:key-GuideNextDay uievents:key-GuidePreviousDay uievents:key-Info uievents:key-InstantReplay uievents:key-Link uievents:key-ListProgram uievents:key-LiveContent uievents:key-Lock uievents:key-MediaApps uievents:key-MediaAudioTrack uievents:key-MediaLast uievents:key-MediaSkipBackward uievents:key-MediaSkipForward uievents:key-MediaStepBackward uievents:key-MediaStepForward uievents:key-MediaTopMenu uievents:key-NavigateIn uievents:key-NavigateNext uievents:key-NavigateOut uievents:key-NavigatePrevious uievents:key-NextFavoriteChannel uievents:key-NextUserProfile uievents:key-OnDemand uievents:key-Pairing uievents:key-PinPDown uievents:key-PinPMove uievents:key-PinPToggle uievents:key-PinPUp uievents:key-PlaySpeedDown uievents:key-PlaySpeedReset uievents:key-PlaySpeedUp uievents:key-RandomToggle uievents:key-RcLowBattery uievents:key-RecordSpeedNext uievents:key-RfBypass uievents:key-ScanChannelsToggle uievents:key-ScreenModeNext uievents:key-Settings uievents:key-SplitScreenToggle uievents:key-STBInput uievents:key-STBPower uievents:key-Subtitle uievents:key-Teletext uievents:key-VideoModeNext uievents:key-Wink uievents:key-ZoomToggle )
+] .
+
+[] a owl:AllDifferent ;
+    owl:members ( uievents:key-Unidentified uievents:key-Alt uievents:key-AltGraph uievents:key-CapsLock uievents:key-Control uievents:key-Fn uievents:key-FnLock uievents:key-Meta uievents:key-NumLock uievents:key-ScrollLock uievents:key-Shift uievents:key-Symbol uievents:key-SymbolLock uievents:key-Hyper uievents:key-Super uievents:key-Enter uievents:key-Tab uievents:key-ArrowDown uievents:key-ArrowLeft uievents:key-ArrowRight uievents:key-ArrowUp uievents:key-End uievents:key-Home uievents:key-PageDown uievents:key-PageUp uievents:key-Backspace uievents:key-Clear uievents:key-Copy uievents:key-CrSel uievents:key-Cut uievents:key-Delete uievents:key-EraseEof uievents:key-ExSel uievents:key-Insert uievents:key-Paste uievents:key-Redo uievents:key-Undo uievents:key-Accept uievents:key-Again uievents:key-Attn uievents:key-Cancel uievents:key-ContextMenu uievents:key-Escape uievents:key-Execute uievents:key-Find uievents:key-Help uievents:key-Pause uievents:key-Play uievents:key-Props uievents:key-Select uievents:key-ZoomIn uievents:key-ZoomOut uievents:key-BrightnessDown uievents:key-BrightnessUp uievents:key-Eject uievents:key-LogOff uievents:key-Power uievents:key-PowerOff uievents:key-PrintScreen uievents:key-Hibernate uievents:key-Standby uievents:key-WakeUp uievents:key-AllCandidates uievents:key-Alphanumeric uievents:key-CodeInput uievents:key-Compose uievents:key-Convert uievents:key-Dead uievents:key-FinalMode uievents:key-GroupFirst uievents:key-GroupLast uievents:key-GroupNext uievents:key-GroupPrevious uievents:key-ModeChange uievents:key-NextCandidate uievents:key-NonConvert uievents:key-PreviousCandidate uievents:key-Process uievents:key-SingleCandidate uievents:key-HangulMode uievents:key-HanjaMode uievents:key-JunjaMode uievents:key-Eisu uievents:key-Hankaku uievents:key-Hiragana uievents:key-HiraganaKatakana uievents:key-KanaMode uievents:key-KanjiMode uievents:key-Katakana uievents:key-Romaji uievents:key-Zenkaku uievents:key-ZenkakuHankaku uievents:key-F1 uievents:key-F2 uievents:key-F3 uievents:key-F4 uievents:key-F5 uievents:key-F6 uievents:key-F7 uievents:key-F8 uievents:key-F9 uievents:key-F10 uievents:key-F11 uievents:key-F12 uievents:key-Soft1 uievents:key-Soft2 uievents:key-Soft3 uievents:key-Soft4 uievents:key-ChannelDown uievents:key-ChannelUp uievents:key-Close uievents:key-MailForward uievents:key-MailReply uievents:key-MailSend uievents:key-MediaClose uievents:key-MediaFastForward uievents:key-MediaPause uievents:key-MediaPlay uievents:key-MediaPlayPause uievents:key-MediaRecord uievents:key-MediaRewind uievents:key-MediaStop uievents:key-MediaTrackNext uievents:key-MediaTrackPrevious uievents:key-New uievents:key-Open uievents:key-Print uievents:key-Save uievents:key-SpellCheck uievents:key-Key11 uievents:key-Key12 uievents:key-AudioBalanceLeft uievents:key-AudioBalanceRight uievents:key-AudioBassBoostDown uievents:key-AudioBassBoostToggle uievents:key-AudioBassBoostUp uievents:key-AudioFaderFront uievents:key-AudioFaderRear uievents:key-AudioSurroundModeNext uievents:key-AudioTrebleDown uievents:key-AudioTrebleUp uievents:key-AudioVolumeDown uievents:key-AudioVolumeUp uievents:key-AudioVolumeMute uievents:key-MicrophoneToggle uievents:key-MicrophoneVolumeDown uievents:key-MicrophoneVolumeUp uievents:key-MicrophoneVolumeMute uievents:key-SpeechCorrectionList uievents:key-SpeechInputToggle uievents:key-LaunchApplication1 uievents:key-LaunchApplication2 uievents:key-LaunchCalendar uievents:key-LaunchContacts uievents:key-LaunchMail uievents:key-LaunchMediaPlayer uievents:key-LaunchMusicPlayer uievents:key-LaunchPhone uievents:key-LaunchScreenSaver uievents:key-LaunchSpreadsheet uievents:key-LaunchWebBrowser uievents:key-LaunchWebCam uievents:key-LaunchWordProcessor uievents:key-BrowserBack uievents:key-BrowserFavorites uievents:key-BrowserForward uievents:key-BrowserHome uievents:key-BrowserRefresh uievents:key-BrowserSearch uievents:key-BrowserStop uievents:key-AppSwitch uievents:key-Call uievents:key-Camera uievents:key-CameraFocus uievents:key-EndCall uievents:key-GoBack uievents:key-GoHome uievents:key-HeadsetHook uievents:key-LastNumberRedial uievents:key-Notification uievents:key-MannerMode uievents:key-VoiceDial uievents:key-TV uievents:key-TV3DMode uievents:key-TVAntennaCable uievents:key-TVAudioDescription uievents:key-TVAudioDescriptionMixDown uievents:key-TVAudioDescriptionMixUp uievents:key-TVContentsMenu uievents:key-TVDataService uievents:key-TVInput uievents:key-TVInputComponent1 uievents:key-TVInputComponent2 uievents:key-TVInputComposite1 uievents:key-TVInputComposite2 uievents:key-TVInputHDMI1 uievents:key-TVInputHDMI2 uievents:key-TVInputHDMI3 uievents:key-TVInputHDMI4 uievents:key-TVInputVGA1 uievents:key-TVMediaContext uievents:key-TVNetwork uievents:key-TVNumberEntry uievents:key-TVPower uievents:key-TVRadioService uievents:key-TVSatellite uievents:key-TVSatelliteBS uievents:key-TVSatelliteCS uievents:key-TVSatelliteToggle uievents:key-TVTerrestrialAnalog uievents:key-TVTerrestrialDigital uievents:key-TVTimer uievents:key-AVRInput uievents:key-AVRPower uievents:key-ColorF0Red uievents:key-ColorF1Green uievents:key-ColorF2Yellow uievents:key-ColorF3Blue uievents:key-ColorF4Grey uievents:key-ColorF5Brown uievents:key-ClosedCaptionToggle uievents:key-Dimmer uievents:key-DisplaySwap uievents:key-DVR uievents:key-Exit uievents:key-FavoriteClear0 uievents:key-FavoriteClear1 uievents:key-FavoriteClear2 uievents:key-FavoriteClear3 uievents:key-FavoriteRecall0 uievents:key-FavoriteRecall1 uievents:key-FavoriteRecall2 uievents:key-FavoriteRecall3 uievents:key-FavoriteStore0 uievents:key-FavoriteStore1 uievents:key-FavoriteStore2 uievents:key-FavoriteStore3 uievents:key-Guide uievents:key-GuideNextDay uievents:key-GuidePreviousDay uievents:key-Info uievents:key-InstantReplay uievents:key-Link uievents:key-ListProgram uievents:key-LiveContent uievents:key-Lock uievents:key-MediaApps uievents:key-MediaAudioTrack uievents:key-MediaLast uievents:key-MediaSkipBackward uievents:key-MediaSkipForward uievents:key-MediaStepBackward uievents:key-MediaStepForward uievents:key-MediaTopMenu uievents:key-NavigateIn uievents:key-NavigateNext uievents:key-NavigateOut uievents:key-NavigatePrevious uievents:key-NextFavoriteChannel uievents:key-NextUserProfile uievents:key-OnDemand uievents:key-Pairing uievents:key-PinPDown uievents:key-PinPMove uievents:key-PinPToggle uievents:key-PinPUp uievents:key-PlaySpeedDown uievents:key-PlaySpeedReset uievents:key-PlaySpeedUp uievents:key-RandomToggle uievents:key-RcLowBattery uievents:key-RecordSpeedNext uievents:key-RfBypass uievents:key-ScanChannelsToggle uievents:key-ScreenModeNext uievents:key-Settings uievents:key-SplitScreenToggle uievents:key-STBInput uievents:key-STBPower uievents:key-Subtitle uievents:key-Teletext uievents:key-VideoModeNext uievents:key-Wink uievents:key-ZoomToggle ) .
+

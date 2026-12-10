@@ -1,0 +1,149 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+dct:license a owl:AnnotationProperty .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#event-types> a owl:Ontology ;
+    dc:title "gUFO-UI Events event type names"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Event type names defined by the pinned editions. The class is not closed, because a host may add names."@en .
+
+uievents:eventType-DOMActivate a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "DOMActivate"@en .
+
+uievents:eventType-DOMFocusIn a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "DOMFocusIn"@en .
+
+uievents:eventType-DOMFocusOut a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "DOMFocusOut"@en .
+
+uievents:eventType-abort a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "abort"@en .
+
+uievents:eventType-auxclick a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "auxclick"@en .
+
+uievents:eventType-beforeinput a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "beforeinput"@en .
+
+uievents:eventType-blur a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "blur"@en .
+
+uievents:eventType-click a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "click"@en .
+
+uievents:eventType-compositionend a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "compositionend"@en .
+
+uievents:eventType-compositionstart a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "compositionstart"@en .
+
+uievents:eventType-compositionupdate a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "compositionupdate"@en .
+
+uievents:eventType-contextmenu a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "contextmenu"@en .
+
+uievents:eventType-dblclick a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "dblclick"@en .
+
+uievents:eventType-error a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "error"@en .
+
+uievents:eventType-focus a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "focus"@en .
+
+uievents:eventType-focusin a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "focusin"@en .
+
+uievents:eventType-focusout a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "focusout"@en .
+
+uievents:eventType-gotpointercapture a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "gotpointercapture"@en .
+
+uievents:eventType-input a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "input"@en .
+
+uievents:eventType-keydown a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "keydown"@en .
+
+uievents:eventType-keypress a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "keypress"@en .
+
+uievents:eventType-keyup a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "keyup"@en .
+
+uievents:eventType-load a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "load"@en .
+
+uievents:eventType-lostpointercapture a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "lostpointercapture"@en .
+
+uievents:eventType-mousedown a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mousedown"@en .
+
+uievents:eventType-mouseenter a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mouseenter"@en .
+
+uievents:eventType-mouseleave a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mouseleave"@en .
+
+uievents:eventType-mousemove a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mousemove"@en .
+
+uievents:eventType-mouseout a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mouseout"@en .
+
+uievents:eventType-mouseover a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mouseover"@en .
+
+uievents:eventType-mouseup a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "mouseup"@en .
+
+uievents:eventType-pointercancel a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointercancel"@en .
+
+uievents:eventType-pointerdown a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerdown"@en .
+
+uievents:eventType-pointerenter a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerenter"@en .
+
+uievents:eventType-pointerleave a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerleave"@en .
+
+uievents:eventType-pointerlockchange a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerlockchange"@en .
+
+uievents:eventType-pointerlockerror a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerlockerror"@en .
+
+uievents:eventType-pointermove a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointermove"@en .
+
+uievents:eventType-pointerout a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerout"@en .
+
+uievents:eventType-pointerover a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerover"@en .
+
+uievents:eventType-pointerrawupdate a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerrawupdate"@en .
+
+uievents:eventType-pointerup a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "pointerup"@en .
+
+uievents:eventType-select a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "select"@en .
+
+uievents:eventType-unload a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "unload"@en .
+
+uievents:eventType-wheel a uievents:EventTypeName , gufo:AbstractIndividual ;
+    rdfs:label "wheel"@en .
+

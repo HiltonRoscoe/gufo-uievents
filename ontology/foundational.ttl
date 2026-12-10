@@ -1,0 +1,66 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+dct:license a owl:AnnotationProperty .
+
+# Reference rows, before any domain axiom. This spine declares no domain class.
+# Citation records are ontology/references.ttl. Alignment is ontology/alignment.ttl.
+# Domain classes are ontology/model.ttl.
+#
+# Pinned editions, modeled by this ontology:
+#   UI Events, W3C Working Draft, 21 February 2026.
+#   UI Events KeyboardEvent key Values, W3C Recommendation, 22 April 2025.
+#   Pointer Events Level 4, W3C Working Draft, 8 October 2026.
+#   Pointer Lock 2.0, W3C Working Draft, 25 February 2026.
+#
+# Dates inside the family that are not those pins. T2. Not an import.
+#   UI Events, W3C Working Draft, 7 September 2024, cited by the key-values recommendation.
+#   Pointer Events, W3C Working Draft, 11 February 2026, cited by UI Events and by Pointer Lock.
+#   Pointer Lock 2.0, W3C Working Draft, 29 September 2025, cited by UI Events.
+#
+# DOM Standard, Living Standard. T2. gufo-dom models "DOM Standard Review Draft, 15 June 2020".
+#   Not an import. Not a subclass of dom:EventObject. The interface object and the firing
+#   align with that ontology.
+# HTML Standard, Living Standard, and HTML 4.01 as dated 27 March 2018 in Pointer Events.
+#   T2 against "HTML5, W3C Recommendation, 28 October 2014". No Window class. Not an import.
+# UAX #15, 14 August 2024, revision 56. T2 against "UAX #15 revision 58, 2026-08-12, Unicode 18.0.0".
+#   Not an import. A key string is not the NFC individual.
+# CSS 2.1 of 7 June 2011. T2 against the css-core edition that also carries the in-place edits
+#   of 12 April 2016 and 07 December 2021. No CSS property class. touch-action is not CSS 2.1.
+# CSS Color Module Level 3, 18 January 2022. The css-core spine names that recommendation.
+#   This ontology declares no color class. T4. Not an import.
+# CSSOM View of 16 September 2025, CSS Overflow 3 of 7 October 2025, CSS Positioned Layout 3
+#   of 7 October 2025, DOM Level 3 Core as dated 28 September 2021, Web IDL, Infra, ECMAScript,
+#   Fullscreen, Touch Events of 10 October 2013, RFC 2119, RFC 8174, WebDriver BiDi of
+#   8 October 2026, KeyboardEvent code Values (recommendation of 22 April 2025 and candidate
+#   recommendation of 30 May 2023), and the undated latest Unicode Standard. T4. No ontology
+#   of the cited edition, or no construct of the same idea. Not an import.
+# Grove, XDM, the function library, and serialization are not cited. T1 does not apply.
+#   They are not imported.
+
+<https://hiltonroscoe.com/ns/gufo/uievents#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-UI Events spine"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Spine for the four pinned editions named above. gUFO and markup are imported.
+        No other ontology is imported. No domain class is declared on this document.
+        Classes are in ontology/model.ttl. Examples are in ontology/model-abox.ttl.
+        Do not paste specification text.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        uievents:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+    """@en .
+
+uievents:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .

@@ -1,0 +1,362 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix dom: <https://hiltonroscoe.com/ns/gufo/dom#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+skos:definition a owl:AnnotationProperty .
+dct:license a owl:AnnotationProperty .
+
+# Reference rows, before the axioms. The edition strings and the tests are
+# the spine comment and docs/clause-map.md.
+#
+# DOM Standard, Living Standard. T2. Modeled edition "DOM Standard Review
+# Draft, 15 June 2020". Not an import. Not a subclass of dom:EventObject.
+# The event interface object and the firing align with that ontology.
+# HTML Standard, Living Standard, and HTML 4.01 as dated in Pointer Events.
+# T2 against HTML5, W3C Recommendation, 28 October 2014. No Window class.
+# UAX #15, 14 August 2024 (revision 56). T2 against revision 58, 2026-08-12.
+# Not an import. A key string is not the NFC individual.
+# CSS 2.1 of 7 June 2011. T2 against the css-core edition that also carries
+# the later in-place edits. No CSS property class is declared here.
+# CSS Color 3 of 18 January 2022 is named by that spine and is not a color
+# class here. T4. Web IDL, Infra, and the other undated or unmodeled
+# entries are T4. Grove, XDM, the function library, and serialization are
+# not cited and are not imported.
+#
+# Inside this family, a cited date that is not the pinned date is T2
+# against the module that pins the later text. Pointer Events of
+# 11 February 2026, Pointer Lock of 29 September 2025, and UI Events of
+# 7 September 2024 are those rows. They are not a second import.
+
+<https://hiltonroscoe.com/ns/gufo/uievents#model> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uievents#> ;
+    dc:title "gUFO-UI Events interfaces, keys, and pointer model"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Domain module for the four pinned editions. The spine imports gUFO and markup only."@en .
+
+# ---------------------------------------------------------------------------
+# Languages
+# ---------------------------------------------------------------------------
+
+uievents:UiEventsLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "UI Events language"@en ;
+    skos:definition "The rule-set for user-interface event interfaces and event types in the working draft of 21 February 2026. The publication that states the rules is an object."@en ;
+    cov:clauseNumber "abstract" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The language is not the working draft."@en .
+
+uievents:KeyValueLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    owl:disjointWith uievents:UiEventsLanguage ;
+    rdfs:label "key-value language"@en ;
+    skos:definition "The rule-set for KeyboardEvent key attribute values in the recommendation of 22 April 2025."@en ;
+    cov:clauseNumber "key-attr-values" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:PointerEventsLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    owl:disjointWith uievents:UiEventsLanguage , uievents:KeyValueLanguage ;
+    rdfs:label "pointer events language"@en ;
+    skos:definition "The rule-set for pointer, mouse, and wheel event interfaces in the working draft of 8 October 2026."@en ;
+    cov:clauseNumber "x3-1-pointerevent-interface" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:PointerLockLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    owl:disjointWith uievents:UiEventsLanguage , uievents:KeyValueLanguage , uievents:PointerEventsLanguage ;
+    rdfs:label "pointer lock language"@en ;
+    skos:definition "The rule-set for pointer lock in the working draft of 25 February 2026."@en ;
+    cov:clauseNumber "x2-1-the-pointer-lock-state-definition" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+# ---------------------------------------------------------------------------
+# Event interface objects. The firing is a separate happening.
+# UIEvent, FocusEvent, InputEvent, KeyboardEvent, and CompositionEvent are
+# the interfaces of the 21 February 2026 working draft. MouseEvent,
+# PointerEvent, and WheelEvent are the interfaces of the 8 October 2026
+# pointer-events draft. The IDL of that draft extends MouseEvent from
+# UIEvent, PointerEvent from MouseEvent, and WheelEvent from MouseEvent.
+# No owner axiom of MouseEvent is false of PointerEvent or of WheelEvent:
+# a pointer event and a wheel event are mouse events with further fields.
+# ---------------------------------------------------------------------------
+
+uievents:UiEvent a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    owl:disjointWith uievents:EventFiring ;
+    rdfs:label "UI event"@en ;
+    skos:definition "The interface object for a user-interface event. It is the object that carries the event fields. The dispatch of that object is a separate happening."@en ;
+    cov:clauseNumber "idl-uievent" ;
+    cov:clauseNumber "interface-uievent" ;
+    cov:clauseNumber "event-interfaces" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:Kind. Not a subclass of dom:EventObject. The cited DOM edition is the living standard, and gufo-dom models the review draft of 15 June 2020."@en .
+
+uievents:FocusEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:UiEvent ;
+    rdfs:label "focus event"@en ;
+    skos:definition "A UI event object that carries focus movement between targets."@en ;
+    cov:clauseNumber "idl-focusevent" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind."@en .
+
+uievents:InputEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:UiEvent ;
+    rdfs:label "input event"@en ;
+    skos:definition "A UI event object that carries a change to editable content."@en ;
+    cov:clauseNumber "idl-inputevent" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind."@en .
+
+uievents:KeyboardEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:UiEvent ;
+    rdfs:label "keyboard event"@en ;
+    skos:definition "A UI event object that carries a key value and a key location."@en ;
+    cov:clauseNumber "idl-keyboardevent" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind."@en .
+
+uievents:CompositionEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:UiEvent ;
+    rdfs:label "composition event"@en ;
+    skos:definition "A UI event object that carries text produced by an input method."@en ;
+    cov:clauseNumber "idl-compositionevent" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind."@en .
+
+uievents:MouseEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:UiEvent ;
+    rdfs:label "mouse event"@en ;
+    skos:definition "A UI event object that carries a pointing-device activation, including events that a pointer or a wheel also are."@en ;
+    cov:clauseNumber "x11-1-mouseevent-interface" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind. Defined by the pointer-events draft, extending UIEvent."@en .
+
+uievents:PointerEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:MouseEvent ;
+    rdfs:label "pointer event"@en ;
+    skos:definition "A mouse event object that also carries a pointer identity, a device type, and contact geometry."@en ;
+    cov:clauseNumber "x3-1-pointerevent-interface" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind. No owner axiom of MouseEvent is false of this class."@en .
+
+uievents:WheelEvent a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf uievents:MouseEvent ;
+    owl:disjointWith uievents:PointerEvent ;
+    rdfs:label "wheel event"@en ;
+    skos:definition "A mouse event object that carries wheel movement and is not a pointer event."@en ;
+    cov:clauseNumber "interface-wheelevent" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:SubKind. No owner axiom of MouseEvent is false of this class. A wheel event is not a pointer event."@en .
+
+[ a owl:AllDisjointClasses ;
+  owl:members ( uievents:FocusEvent uievents:InputEvent uievents:KeyboardEvent
+                uievents:CompositionEvent uievents:MouseEvent ) ] .
+
+uievents:EventFiring a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    owl:disjointWith uievents:UiEvent ;
+    rdfs:label "event firing"@en ;
+    skos:definition "A happening in which an event interface object is dispatched to a target."@en ;
+    cov:clauseNumber "x3-1-3-firing-events-using-the-pointerevent-interface" ;
+    rdfs:comment "Particular: event. Stereotype: gufo:EventType. The interface object is not this happening."@en .
+
+uievents:hasEventType a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has event type"@en ;
+    skos:definition "Relates an event interface object to the one event-type name it carries."@en ;
+    rdfs:domain uievents:UiEvent ;
+    rdfs:range uievents:EventTypeName ;
+    cov:clauseNumber "event-types-list" .
+
+uievents:EventTypeName a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "event type name"@en ;
+    skos:definition "The name of an event type these editions define, such as keydown or pointerdown. A host may define further names, so the set is not closed."@en ;
+    cov:clauseNumber "event-types-list" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not an enumeration, because the extending-events section allows further names."@en .
+
+# ---------------------------------------------------------------------------
+# Key values. Named tokens are a finite registry. Unicode key strings are not.
+# ---------------------------------------------------------------------------
+
+uievents:KeyAttributeValue a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "key attribute value"@en ;
+    skos:definition "A value stored in the key field of a keyboard event. It is either a named token or a Unicode key string."@en ;
+    cov:clauseNumber "key-attr-values" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:NamedKeyValue a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf uievents:KeyAttributeValue ;
+    rdfs:label "named key value"@en ;
+    skos:definition "A key attribute value whose token is one of the named keys in the recommendation of 22 April 2025."@en ;
+    cov:clauseNumber "named-key-attribute-values" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The individuals and the closed set are in ontology/named-keys.ttl."@en .
+
+uievents:UnicodeKeyValue a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf uievents:KeyAttributeValue ;
+    owl:disjointWith uievents:NamedKeyValue ;
+    rdfs:label "Unicode key value"@en ;
+    skos:definition "A key attribute value that is a Unicode string rather than a named token."@en ;
+    cov:clauseNumber "keys-unicode" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:KeyString a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf uievents:UnicodeKeyValue ;
+    rdfs:label "key string"@en ;
+    skos:definition "A Unicode key value of at most one non-control base character followed by combining marks, in canonical composition. Control characters are not key strings."@en ;
+    cov:clauseNumber "keys-unicode" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The NFC form is the UAX 15 individual of revision 58. The cited annex is revision 56, so this class is not that individual and the annex is not imported."@en .
+
+uievents:NfcKeyStringConstraint a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "NFC key-string constraint"@en ;
+    skos:definition "The rule that a key string is in canonical composition and is not a control character."@en ;
+    cov:clauseNumber "keys-unicode" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:UnidentifiedKeyConstraint a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    owl:disjointWith uievents:NfcKeyStringConstraint ;
+    rdfs:label "unidentified-key constraint"@en ;
+    skos:definition "The rule that a keyboard event uses the Unidentified token when the implementation cannot identify another key value, and that using only that token for every key is not conformance."@en ;
+    cov:clauseNumber "keys-special" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:hasKeyValue a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has key value"@en ;
+    skos:definition "Relates a keyboard event to its one key attribute value."@en ;
+    rdfs:domain uievents:KeyboardEvent ;
+    rdfs:range uievents:KeyAttributeValue ;
+    cov:clauseNumber "idl-keyboardevent" .
+
+uievents:KeyLocation a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "key location"@en ;
+    skos:definition "The location of the physical key that produced a keyboard event. The working draft allows four locations and no fifth: standard, left, right, and numpad."@en ;
+    cov:clauseNumber "events-keyboard-key-location" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. The set is closed."@en ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:oneOf ( uievents:keyLocationStandard uievents:keyLocationLeft
+                    uievents:keyLocationRight uievents:keyLocationNumpad )
+    ] .
+
+uievents:keyLocationStandard a uievents:KeyLocation , gufo:AbstractIndividual ;
+    rdfs:label "standard key location"@en .
+
+uievents:keyLocationLeft a uievents:KeyLocation , gufo:AbstractIndividual ;
+    rdfs:label "left key location"@en .
+
+uievents:keyLocationRight a uievents:KeyLocation , gufo:AbstractIndividual ;
+    rdfs:label "right key location"@en .
+
+uievents:keyLocationNumpad a uievents:KeyLocation , gufo:AbstractIndividual ;
+    rdfs:label "numpad key location"@en .
+
+[] a owl:AllDifferent ;
+    owl:members ( uievents:keyLocationStandard uievents:keyLocationLeft
+                  uievents:keyLocationRight uievents:keyLocationNumpad ) .
+
+uievents:hasKeyLocation a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has key location"@en ;
+    skos:definition "Relates a keyboard event to the location of the key that produced it."@en ;
+    rdfs:domain uievents:KeyboardEvent ;
+    rdfs:range uievents:KeyLocation ;
+    cov:clauseNumber "events-keyboard-key-location" .
+
+# ---------------------------------------------------------------------------
+# Pointer device type. The table lists mouse, pen, and touch. An undetected
+# device uses the empty value. Other devices use a vendor-prefixed value,
+# so the class is not a closed enumeration.
+# ---------------------------------------------------------------------------
+
+uievents:PointerDeviceType a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "pointer device type"@en ;
+    skos:definition "The device kind that produced a pointer event. The table names mouse, pen, and touch. An undetected device has the empty value. A further device uses a vendor-prefixed value."@en ;
+    cov:clauseNumber "x3-1-pointerevent-interface" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. Not closed, because a vendor prefix is still a value."@en .
+
+uievents:pointerTypeMouse a uievents:PointerDeviceType , gufo:AbstractIndividual ;
+    rdfs:label "mouse pointer type"@en .
+
+uievents:pointerTypePen a uievents:PointerDeviceType , gufo:AbstractIndividual ;
+    rdfs:label "pen pointer type"@en .
+
+uievents:pointerTypeTouch a uievents:PointerDeviceType , gufo:AbstractIndividual ;
+    rdfs:label "touch pointer type"@en .
+
+uievents:pointerTypeUndetected a uievents:PointerDeviceType , gufo:AbstractIndividual ;
+    rdfs:label "undetected pointer type"@en .
+
+[] a owl:AllDifferent ;
+    owl:members ( uievents:pointerTypeMouse uievents:pointerTypePen
+                  uievents:pointerTypeTouch uievents:pointerTypeUndetected ) .
+
+uievents:hasPointerType a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has pointer type"@en ;
+    skos:definition "Relates a pointer event to the device type that produced it."@en ;
+    rdfs:domain uievents:PointerEvent ;
+    rdfs:range uievents:PointerDeviceType ;
+    cov:clauseNumber "x3-1-pointerevent-interface" .
+
+uievents:CoalescedPointerEvents a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Collection ;
+    rdfs:label "coalesced pointer events"@en ;
+    skos:definition "A collection of pointer events that a user agent folded into one delivered pointer event."@en ;
+    cov:clauseNumber "x9-1-coalesced-events" ;
+    rdfs:comment "Particular: collection. Stereotype: gufo:Kind."@en .
+
+uievents:PredictedPointerEvents a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Collection ;
+    owl:disjointWith uievents:CoalescedPointerEvents ;
+    rdfs:label "predicted pointer events"@en ;
+    skos:definition "A collection of pointer events that a user agent predicts ahead of the delivered pointer event."@en ;
+    cov:clauseNumber "x9-2-predicted-events" ;
+    rdfs:comment "Particular: collection. Stereotype: gufo:Kind."@en .
+
+uievents:PointerCapture a owl:Class , gufo:SituationType ;
+    rdfs:subClassOf gufo:Situation ;
+    rdfs:label "pointer capture"@en ;
+    skos:definition "A situation in which one element is the target that receives later events for one pointer."@en ;
+    cov:clauseNumber "x8-pointer-capture" ;
+    rdfs:comment "Particular: situation. Stereotype: gufo:SituationType. The element is not redeclared; the DOM living standard owns it."@en .
+
+uievents:PointerLock a owl:Class , gufo:SituationType ;
+    rdfs:subClassOf gufo:Situation ;
+    owl:disjointWith uievents:PointerCapture ;
+    rdfs:label "pointer lock"@en ;
+    skos:definition "A situation in which pointer lock holds, so later mouse movement is reported as a delta rather than as a cursor position."@en ;
+    cov:clauseNumber "x2-1-the-pointer-lock-state-definition" ;
+    rdfs:comment "Particular: situation. Stereotype: gufo:SituationType."@en .
+
+# ---------------------------------------------------------------------------
+# Who conforms. These are the parties the conformance section names.
+# ---------------------------------------------------------------------------
+
+uievents:ConformanceConstraint a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "conformance constraint"@en ;
+    skos:definition "A rule about which party conforms to one of the pinned editions."@en ;
+    cov:clauseNumber "ui-events-conformance" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType."@en .
+
+uievents:InteractiveUserAgent a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "interactive user agent"@en ;
+    skos:definition "A user agent that presents interactive content and implements the event interfaces."@en ;
+    cov:clauseNumber "conf-interactive-ua" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:Kind."@en .
+
+uievents:AuthoringTool a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    owl:disjointWith uievents:InteractiveUserAgent ;
+    rdfs:label "authoring tool"@en ;
+    skos:definition "A tool that produces content which listens for these events."@en ;
+    cov:clauseNumber "conf-author-tools" ;
+    rdfs:comment "Particular: functional complex. Stereotype: gufo:Kind."@en .
+
+uievents:HostLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "host language"@en ;
+    skos:definition "A language that incorporates this event model and states how its own constructs use the events."@en ;
+    cov:clauseNumber "conf-specs" ;
+    rdfs:comment "Particular: abstract individual. Stereotype: gufo:AbstractIndividualType. HTML is not imported. This class is not a subclass of an HTML class."@en .

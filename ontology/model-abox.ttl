@@ -1,0 +1,74 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+dct:license a owl:AnnotationProperty .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#model-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uievents#model> ;
+    dc:title "gUFO-UI Events examples"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Small A-box. The individuals make the competency questions non-vacuous. No specification text is copied."@en .
+
+uievents:uiEventsWd20260221 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "UI Events, W3C Working Draft, 21 February 2026"@en ;
+    rdfs:comment "The pinned working draft. It is not a W3C Recommendation, so it is not typed as markup:Recommendation."@en ;
+    markup:defines uievents:uiEventsRules .
+
+uievents:uiEventsRules a uievents:UiEventsLanguage ;
+    rdfs:label "UI Events rules of 21 February 2026"@en .
+
+uievents:keyValuesRec20250422 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "UI Events KeyboardEvent key Values, W3C Recommendation, 22 April 2025"@en ;
+    rdfs:comment "The pinned recommendation. It defines the key-value rules."@en ;
+    markup:defines uievents:keyValueRules .
+
+uievents:keyValueRules a uievents:KeyValueLanguage ;
+    rdfs:label "key-value rules of 22 April 2025"@en .
+
+uievents:pointerEventsWd20261008 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "Pointer Events Level 4, W3C Working Draft, 8 October 2026"@en ;
+    rdfs:comment "The pinned pointer-events working draft. It is not a W3C Recommendation."@en ;
+    markup:defines uievents:pointerEventsRules .
+
+uievents:pointerEventsRules a uievents:PointerEventsLanguage ;
+    rdfs:label "pointer-event rules of 8 October 2026"@en .
+
+uievents:pointerLockWd20260225 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "Pointer Lock 2.0, W3C Working Draft, 25 February 2026"@en ;
+    rdfs:comment "The pinned pointer-lock working draft. It is not a W3C Recommendation."@en ;
+    markup:defines uievents:pointerLockRules .
+
+uievents:pointerLockRules a uievents:PointerLockLanguage ;
+    rdfs:label "pointer-lock rules of 25 February 2026"@en .
+
+uievents:sampleKeyboard a uievents:KeyboardEvent ;
+    rdfs:label "sample keyboard event"@en ;
+    uievents:hasEventType uievents:eventType-keydown ;
+    uievents:hasKeyValue uievents:key-Unidentified ;
+    uievents:hasKeyLocation uievents:keyLocationStandard .
+
+uievents:samplePointer a uievents:PointerEvent ;
+    rdfs:label "sample pointer event"@en ;
+    uievents:hasEventType uievents:eventType-pointerdown ;
+    uievents:hasPointerType uievents:pointerTypeMouse .
+
+uievents:sampleWheel a uievents:WheelEvent ;
+    rdfs:label "sample wheel event"@en ;
+    uievents:hasEventType uievents:eventType-wheel .
+
+uievents:sampleFiring a uievents:EventFiring ;
+    rdfs:label "sample firing"@en .
+
+uievents:sampleKeyString a uievents:KeyString ;
+    rdfs:label "sample key string"@en .
+
+uievents:sampleCapture a uievents:PointerCapture ;
+    rdfs:label "sample pointer capture"@en .
+
+uievents:sampleLock a uievents:PointerLock ;
+    rdfs:label "sample pointer lock"@en .

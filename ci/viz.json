@@ -1,0 +1,8 @@
+{
+  "title": "UI Events",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "model": "model.ttl",
+    "alignment": "alignment.ttl"
+  }
+}

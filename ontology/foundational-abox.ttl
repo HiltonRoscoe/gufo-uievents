@@ -1,0 +1,8 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/uievents#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/uievents#> , <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-UI Events spine examples"@en ;
+    rdfs:comment "Spine A-box. Examples of the domain classes are in ontology/model-abox.ttl. This document stays empty of domain individuals."@en .

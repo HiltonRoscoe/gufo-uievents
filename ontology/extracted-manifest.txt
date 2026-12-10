@@ -1,0 +1,737 @@
+FILE references/pointerevents4-wd-2026-10-08.html
+SECTIONS
+title		Pointer Events
+subtitle	title	Level 4
+abstract	title	Abstract
+sotd	title	Status of This Document
+table-of-contents	title	Table of Contents
+x1-introduction	title	 1.  Introduction
+x2-conformance	title	 2.  Conformance
+x3-pointer-events-and-interfaces	title	 3.  Pointer Events and interfaces
+x3-1-pointerevent-interface	x3-pointer-events-and-interfaces	 3.1   PointerEvent  interface
+x3-1-1-button-states	x3-1-pointerevent-interface	 3.1.1  Button states
+x3-1-1-1-chorded-button-interactions	x3-1-1-button-states	 3.1.1.1   Chorded button interactions 
+x3-1-1-2-the-button-property	x3-1-1-button-states	 3.1.1.2  The  button  property
+x3-1-1-3-the-buttons-property	x3-1-1-button-states	 3.1.1.3  The  buttons  property
+x3-1-2-the-primary-pointer	x3-1-pointerevent-interface	 3.1.2  The  primary pointer 
+x3-1-3-firing-events-using-the-pointerevent-interface	x3-1-pointerevent-interface	 3.1.3  Firing events using the  PointerEvent  interface
+x3-1-3-1-attributes-and-default-actions	x3-1-3-firing-events-using-the-pointerevent-interface	 3.1.3.1   Attributes and default actions 
+x3-1-3-2-process-pending-pointer-capture	x3-1-3-firing-events-using-the-pointerevent-interface	 3.1.3.2   Process pending pointer capture 
+x3-1-3-3-suppressing-a-pointer-event-stream	x3-1-3-firing-events-using-the-pointerevent-interface	 3.1.3.3  Suppressing a pointer event stream
+x3-1-4-boundary-events-caused-by-layout-changes	x3-1-pointerevent-interface	 3.1.4   Boundary events caused by layout changes 
+x3-1-5-converting-between-tiltx-tilty-and-altitudeangle-azimuthangle	x3-1-pointerevent-interface	 3.1.5  Converting between  tiltX  /  tiltY  and  altitudeAngle  /  azimuthAngle 
+x3-2-pointerevent-algorithms	x3-pointer-events-and-interfaces	 3.2  PointerEvent Algorithms
+x3-2-1-initialize-a-pointerevent	x3-2-pointerevent-algorithms	 3.2.1  initialize a   PointerEvent  
+x3-2-2-create-a-pointerevent	x3-2-pointerevent-algorithms	 3.2.2  create a   PointerEvent  
+x3-2-3-create-pointerevent-from-mouseevent	x3-2-pointerevent-algorithms	 3.2.3   create  PointerEvent  from  MouseEvent  
+x3-3-pointer-event-types	x3-pointer-events-and-interfaces	 3.3   Pointer Event types 
+x3-3-1-pointerover	x3-3-pointer-event-types	 3.3.1   pointerover 
+x3-3-2-pointerenter	x3-3-pointer-event-types	 3.3.2   pointerenter 
+x3-3-3-pointerdown	x3-3-pointer-event-types	 3.3.3   pointerdown 
+x3-3-4-pointermove	x3-3-pointer-event-types	 3.3.4   pointermove 
+x3-3-5-pointerrawupdate	x3-3-pointer-event-types	 3.3.5   pointerrawupdate 
+x3-3-6-pointerup	x3-3-pointer-event-types	 3.3.6   pointerup 
+x3-3-7-pointercancel	x3-3-pointer-event-types	 3.3.7   pointercancel 
+x3-3-8-pointerout	x3-3-pointer-event-types	 3.3.8   pointerout 
+x3-3-9-pointerleave	x3-3-pointer-event-types	 3.3.9   pointerleave 
+x3-3-10-gotpointercapture	x3-3-pointer-event-types	 3.3.10   gotpointercapture 
+x3-3-11-lostpointercapture	x3-3-pointer-event-types	 3.3.11   lostpointercapture 
+x3-3-12-click-auxclick-and-contextmenu	x3-3-pointer-event-types	 3.3.12    click ,  auxclick , and  contextmenu  
+x3-3-12-1-event-attributes	x3-3-12-click-auxclick-and-contextmenu	 3.3.12.1  Event attributes
+x3-3-12-2-event-coordinates	x3-3-12-click-auxclick-and-contextmenu	 3.3.12.2  Event coordinates
+x3-3-12-3-event-dispatch	x3-3-12-click-auxclick-and-contextmenu	 3.3.12.3  Event dispatch
+x4-extensions-to-the-element-interface	title	 4.  Extensions to the  Element  interface
+x5-extensions-to-the-globaleventhandlers-mixin	title	 5.  Extensions to the  GlobalEventHandlers  mixin
+x6-extensions-to-the-navigator-interface	title	 6.  Extensions to the  Navigator  interface
+x7-declaring-direct-manipulation-behavior	title	 7.   Declaring direct manipulation behavior 
+x7-1-the-touch-action-css-property	x7-declaring-direct-manipulation-behavior	 7.1  The   touch-action   CSS property
+x7-2-determining-supported-direct-manipulation-behavior	x7-declaring-direct-manipulation-behavior	 7.2  Determining supported direct manipulation behavior
+x7-3-details-of-touch-action-values	x7-declaring-direct-manipulation-behavior	 7.3   Details of  touch-action  values 
+x8-pointer-capture	title	 8.   Pointer capture 
+x8-1-introduction	x8-pointer-capture	 8.1  Introduction
+x8-2-setting-pointer-capture	x8-pointer-capture	 8.2   Setting pointer capture 
+x8-3-releasing-pointer-capture	x8-pointer-capture	 8.3   Releasing pointer capture 
+x8-4-implicit-pointer-capture	x8-pointer-capture	 8.4   Implicit pointer capture 
+x8-5-implicit-release-of-pointer-capture	x8-pointer-capture	 8.5   Implicit release of pointer capture 
+x9-coalesced-and-predicted-events	title	 9.  Coalesced and predicted events
+x9-1-coalesced-events	x9-coalesced-and-predicted-events	 9.1   Coalesced events 
+x9-2-predicted-events	x9-coalesced-and-predicted-events	 9.2   Predicted events 
+x9-3-populating-and-maintaining-the-coalesced-and-predicted-events-lists	x9-coalesced-and-predicted-events	 9.3  Populating and maintaining the coalesced and predicted events lists
+x10-compatibility-mapping-with-mouse-events	title	 10.   Compatibility mapping with mouse events 
+x10-1-tracking-the-effective-position-of-the-legacy-mouse-pointer	x10-compatibility-mapping-with-mouse-events	 10.1   Tracking the effective position of the legacy mouse pointer 
+x10-2-mapping-for-devices-that-support-hover	x10-compatibility-mapping-with-mouse-events	 10.2  Mapping for devices that support hover
+x10-3-mapping-for-devices-that-do-not-support-hover	x10-compatibility-mapping-with-mouse-events	 10.3  Mapping for devices that do not support hover
+x11-mouse-events-and-interfaces	title	 11.  Mouse Events and Interfaces
+x11-1-mouseevent-interface	x11-mouse-events-and-interfaces	 11.1   MouseEvent  interface
+x11-2-mouseevent-algorithms	x11-mouse-events-and-interfaces	 11.2  MouseEvent Algorithms
+x11-2-1-native-os-requirements	x11-2-mouseevent-algorithms	 11.2.1  Native OS Requirements
+x11-2-2-constructing-mouse-events	x11-2-mouseevent-algorithms	 11.2.2  Constructing Mouse Events
+x11-2-3-global-state-for-mouseevent	x11-2-mouseevent-algorithms	 11.2.3  Global State for MouseEvent
+x11-2-3-1-user-agent-level-state	x11-2-3-global-state-for-mouseevent	 11.2.3.1  User Agent-Level State
+x11-2-3-2-window-level-state	x11-2-3-global-state-for-mouseevent	 11.2.3.2  Window-Level State
+x11-2-4-internal-state-for-mouseevent	x11-2-mouseevent-algorithms	 11.2.4  Internal State for MouseEvent
+x11-2-5-hit-test	x11-2-mouseevent-algorithms	 11.2.5   hit test 
+x11-2-6-initialize-a-mouseevent	x11-2-mouseevent-algorithms	 11.2.6  initialize a   MouseEvent  
+x11-2-7-set-mouse-event-modifiers	x11-2-mouseevent-algorithms	 11.2.7   set mouse event modifiers 
+x11-2-8-create-a-cancelable-mouseevent	x11-2-mouseevent-algorithms	 11.2.8   create a cancelable MouseEvent 
+x11-2-9-create-a-non-cancelable-mouseevent	x11-2-mouseevent-algorithms	 11.2.9   create a non-cancelable MouseEvent 
+x11-2-10-calculate-mouseevent-button-attribute	x11-2-mouseevent-algorithms	 11.2.10   calculate MouseEvent button attribute 
+x11-2-11-set-mouseevent-attributes-from-native	x11-2-mouseevent-algorithms	 11.2.11   set MouseEvent attributes from native 
+x11-2-12-handle-native-mouse-down	x11-2-mouseevent-algorithms	 11.2.12   handle native mouse down 
+x11-2-13-handle-native-mouse-up	x11-2-mouseevent-algorithms	 11.2.13   handle native mouse up 
+x11-2-14-handle-native-mouse-click	x11-2-mouseevent-algorithms	 11.2.14   handle native mouse click 
+x11-2-15-send-click-event	x11-2-mouseevent-algorithms	 11.2.15   send click event 
+x11-2-16-handle-native-mouse-double-click	x11-2-mouseevent-algorithms	 11.2.16   handle native mouse double click 
+x11-2-17-handle-native-mouse-move	x11-2-mouseevent-algorithms	 11.2.17   handle native mouse move 
+x11-2-18-maybe-show-context-menu	x11-2-mouseevent-algorithms	 11.2.18   maybe show context menu 
+x11-3-mouse-event-order	x11-mouse-events-and-interfaces	 11.3  Mouse Event Order
+x11-4-mouse-event-types	x11-mouse-events-and-interfaces	 11.4  Mouse Event Types
+x11-4-1-auxclick	x11-4-mouse-event-types	 11.4.1   auxclick 
+x11-4-2-click	x11-4-mouse-event-types	 11.4.2   click 
+x11-4-3-contextmenu	x11-4-mouse-event-types	 11.4.3   contextmenu 
+x11-4-4-dblclick	x11-4-mouse-event-types	 11.4.4   dblclick 
+x11-4-5-mousedown	x11-4-mouse-event-types	 11.4.5   mousedown 
+x11-4-6-mouseenter	x11-4-mouse-event-types	 11.4.6   mouseenter 
+x11-4-7-mouseleave	x11-4-mouse-event-types	 11.4.7   mouseleave 
+x11-4-8-mousemove	x11-4-mouse-event-types	 11.4.8   mousemove 
+x11-4-9-mouseout	x11-4-mouse-event-types	 11.4.9   mouseout 
+x11-4-10-mouseover	x11-4-mouse-event-types	 11.4.10   mouseover 
+x11-4-11-mouseup	x11-4-mouse-event-types	 11.4.11   mouseup 
+events-wheelevents	title	 12.  Wheel Events and interfaces
+interface-wheelevent	events-wheelevents	 12.1   WheelEvent  interface
+events-wheel-types	events-wheelevents	 12.2  Wheel Event Types
+x12-3-wheel	events-wheelevents	 12.3   wheel 
+cancelability-of-wheel-events	x12-3-wheel	 12.3.1  cancelability of wheel events
+x13-examples	title	 13.  Examples
+x14-security-and-privacy-considerations	title	 14.  Security and privacy considerations
+x15-glossary	title	 15.  Glossary
+legacy-event-initializers	title	 16.  Legacy Event Initializers
+idl-interface-MouseEvent-initializers	legacy-event-initializers	 16.1  Initializers for interface MouseEvent
+a-acknowledgments	title	 A.  Acknowledgments
+b-revision-history	title	 B.  Revision history
+c-idl-index	title	 C.  IDL Index
+d-references	title	 D.  References
+d-1-normative-references	d-references	 D.1  Normative references
+d-2-informative-references	d-references	 D.2  Informative references
+PRODUCTIONS
+PROVISIONS
+x2-conformance	MAY	The key words MAY , MUST , MUST NOT , OPTIONAL , and SHOULD in this document are to be interpreted as described in BCP 14 [ RFC2119 ] [ RFC8174 ] when, and only when, they appear in all capitals, as shown here.
+x3-1-pointerevent-interface	MAY	user agents MAY reserve a generic pointerId value of 0 or 1 for the primary mouse pointer.
+x3-1-pointerevent-interface	MUST	The pointerId value of -1 MUST be reserved and used to indicate events that were generated by something other than a pointing device.
+x3-1-pointerevent-interface	MUST NOT	However, all active pointers in the top-level browsing context (as defined by [ HTML ]) must be unique, and the identifier MUST NOT be influenced by any other top-level browsing context (i.e.
+x3-1-pointerevent-interface	MAY	The user agent MAY recycle previously retired values for pointerId from previous active pointers, or it MAY always reuse the same pointerId for a particular pointing device (for instance, to uniquely identify particular pen/stylus inputs from a specific user in a multi-user collaborative application).
+x3-1-pointerevent-interface	MUST	However, in the latter case, to minimize the chance of fingerprinting and tracking across different pages or domains, the pointerId MUST only be associated explicitly with that particular pointing device for the lifetime of the page / session, and a new randomized pointerId MUST be chosen the next time that particular pointing device is used again in a new session.
+x3-1-pointerevent-interface	MAY	This value MAY be updated on each event for a given pointer.
+x3-1-pointerevent-interface	MUST	For inputs that typically lack contact geometry (such as a traditional mouse), and in cases where the actual geometry of the input is not detected by the hardware, the user agent MUST return a default value of 1 .
+x3-1-pointerevent-interface	MAY	This value MAY be updated on each event for a given pointer.
+x3-1-pointerevent-interface	MUST	For inputs that typically lack contact geometry (such as a traditional mouse), and in cases where the actual geometry of the input is not detected by the hardware, the user agent MUST return a default value of 1 .
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not support pressure, the value MUST be 0.5 when in the active buttons state and 0 otherwise.
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not support tangential pressure, the value MUST be 0 .
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not report tilt or angle, the value MUST be 0 .
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not report tilt or angle, the value MUST be 0 .
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not report twist, the value MUST be 0 .
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not report tilt or angle, the value MUST be π/2 .
+x3-1-pointerevent-interface	MUST	When the transducer is perfectly perpendicular to the surface ( altitudeAngle of π/2 ), the value MUST be 0 .
+x3-1-pointerevent-interface	MUST	For hardware and platforms that do not report tilt or angle, the value MUST be 0 .
+x3-1-pointerevent-interface	MUST	If the user agent is to fire a pointer event for a mouse, pen/stylus, or touch input device, then the value of pointerType MUST be according to the following table: Pointer Device Type pointerType Value Mouse mouse Pen / stylus pen Touch contact touch If the device type cannot be detected by the user agent, then the value MUST be an empty string.
+x3-1-pointerevent-interface	SHOULD	If the user agent supports pointer device types other than those listed above, the value of pointerType SHOULD be vendor prefixed to avoid conflicting names for different types of devices.
+x3-1-pointerevent-interface	MAY	Future specifications MAY provide additional normative values for other device types.
+x3-1-pointerevent-interface	MUST	If the hardware supports multiple pointers, pointer events generated from pointing devices MUST only get a persistentDeviceId if those pointers are uniquely identifiable over the session.
+x3-1-pointerevent-interface	MUST	The persistentDeviceId value of 0 MUST be reserved and used to indicate events whose generating device could not be identified.
+x3-1-pointerevent-interface	MUST	Like pointerId , to minimize the chance of fingerprinting and tracking across different pages or domains, the persistentDeviceId MUST only be associated explicitly with that particular pointing device for the lifetime of the page / session, and a new randomized persistentDeviceId MUST be chosen the next time that particular pointing device is used again in a new session.
+x3-1-1-1-chorded-button-interactions	MUST	However for click , auxclick and contextmenu the value of button and buttons MUST follow the Mouse Event model, as is the case for compatibility mouse events .
+x3-1-2-the-primary-pointer	MAY	Also on platforms where the primary pointer is determined using all active pointers of the same type on the device (including those targeted at an application other than the user agent), if the first (primary) pointer is outside of the user agent and other (non-primary) pointers targeted inside the user agent, then the user agent MAY fire pointer events for the other pointers with a value of false for isPrimary .
+x3-1-3-firing-events-using-the-pointerevent-interface	SHOULD	Before firing this event, the user agent SHOULD treat the target as if the pointing device has moved over it from the previousTarget for the purpose of ensuring event ordering .
+x3-1-3-1-attributes-and-default-actions	SHOULD	For pointerenter and pointerleave events, the composed [ DOM ] attribute SHOULD be false ; for all other pointer events in the table above, the attribute SHOULD be true .
+x3-1-3-1-attributes-and-default-actions	SHOULD	For all pointer events in the table above, the detail attribute SHOULD be 0.
+x3-1-3-2-process-pending-pointer-capture	MUST	The user agent MUST run the following steps when implicitly releasing pointer capture as well as when firing Pointer Events that are not gotpointercapture or lostpointercapture .
+x3-1-3-3-suppressing-a-pointer-event-stream	MUST	The user agent MUST suppress a pointer event stream when it detects that the web page is unlikely to continue to receive pointer events with a specific pointerId .
+x3-1-3-3-suppressing-a-pointer-event-stream	MAY	Any of the following scenarios satisfy this condition (there MAY be additional scenarios): The user agent has opened a modal dialog or menu.
+x3-1-3-3-suppressing-a-pointer-event-stream	MAY	Note Other scenarios in which the user agent MAY suppress a pointer event stream include: A device's screen orientation is changed while a pointer is active.
+x3-1-3-3-suppressing-a-pointer-event-stream	MUST	The user agent MUST run the following steps to suppress a pointer event stream : Fire a pointercancel event.
+x3-1-4-boundary-events-caused-by-layout-changes	MUST	For a stationary pointing device (that neither moved relative to the screen surface nor underwent any change in any properties), the user agent MUST fire certain boundary events after a layout change that affected the hit test target for the pointer, see pointerover , pointerenter , pointerout and pointerleave for details.
+x3-1-4-boundary-events-caused-by-layout-changes	MAY	The user agent MAY delay the firing of these boundary events because of performance reasons (e.g.
+x3-1-5-converting-between-tiltx-tilty-and-altitudeangle-azimuthangle	MUST	User agents MUST use the following algorithm for converting these values.
+x3-1-5-converting-between-tiltx-tilty-and-altitudeangle-azimuthangle	SHOULD	When the user agent calculates tiltX / tiltY from azimuthAngle / altitudeAngle it SHOULD round the final integer values using Math.round [ ECMASCRIPT ] rules.
+x3-3-1-pointerover	MUST	The user agent MUST fire a pointer event named pointerover when any of the following occurs: The step to determine the target of a pointer detects that the pointer has moved into an element.
+x3-3-2-pointerenter	MUST	The user agent MUST fire a pointer event named pointerenter when any of the following occurs: The step to determine the target of a pointer detects that the pointer has moved into an element or one of its descendants.
+x3-3-3-pointerdown	MUST	target : topmost event target The user agent MUST fire a pointer event named pointerdown when a pointer enters the active buttons state .
+x3-3-3-pointerdown	MUST	For input devices that do not support hover , the user agent MUST also fire a pointer event named pointerover followed by a pointer event named pointerenter prior to dispatching the pointerdown event.
+x3-3-4-pointermove	MUST	target : topmost event target The user agent MUST fire a pointer event named pointermove when a pointer changes any properties that don't fire pointerdown or pointerup events.
+x3-3-4-pointermove	MAY	User agents MAY delay dispatch of the pointermove event (for instance, for performance reasons).
+x3-3-5-pointerrawupdate	MUST	target : topmost event target The user agent MUST fire a pointer event named pointerrawupdate , and only do so within a secure context , when a pointer changes any properties that don't fire pointerdown or pointerup events.
+x3-3-5-pointerrawupdate	SHOULD	In contrast with pointermove , user agents SHOULD dispatch pointerrawupdate events as soon as possible and as frequently as the JavaScript can handle the events.
+x3-3-5-pointerrawupdate	MAY	Note that if there is already another pointerrawupdate with the same pointerId that hasn't been dispatched in the event loop , the user agent MAY coalesce the new pointerrawupdate with that event instead of creating a new task .
+x3-3-5-pointerrawupdate	MUST	In terms of ordering of pointerrawupdate and pointermove , if the user agent received an update from the platform that causes both pointerrawupdate and pointermove events, then the user agent MUST dispatch the pointerrawupdate event before the corresponding pointermove .
+x3-3-5-pointerrawupdate	MUST	The attributes of pointerrawupdate are mostly the same as pointermove , with the exception of cancelable which MUST be false for pointerrawupdate .
+x3-3-5-pointerrawupdate	SHOULD	User agents SHOULD not fire compatibility mouse events for pointerrawupdate .
+x3-3-6-pointerup	MUST	target : topmost event target The user agent MUST fire a pointer event named pointerup when a pointer leaves the active buttons state .
+x3-3-6-pointerup	MUST	For input devices that do not support hover , the user agent MUST also fire a pointer event named pointerout followed by a pointer event named pointerleave after dispatching the pointerup event.
+x3-3-6-pointerup	MUST	The user agent MUST also implicitly release the pointer capture if the pointer is currently captured.
+x3-3-7-pointercancel	MUST	target : topmost event target The user agent MUST fire a pointer event named pointercancel when it detects a scenario to suppress a pointer event stream .
+x3-3-7-pointercancel	MUST	The values of the following properties of the pointercancel event MUST match the values of the last dispatched pointer event with the same pointerId : width , height , pressure , tangentialPressure , tiltX , tiltY , twist , altitudeAngle , azimuthAngle , pointerType , isPrimary , and the coordinates inherited from Mouse Events.
+x3-3-7-pointercancel	MUST	The coalescedEvents and predictedEvents lists in the pointercancel event MUST be empty, and the event's cancelable attribute MUST be false.
+x3-3-8-pointerout	MUST	The user agent MUST fire a pointer event named pointerout when any of the following occurs: The step to determine the target of a pointer detects that the pointer has moved out of an element.
+x3-3-9-pointerleave	MUST	The user agent MUST fire a pointer event named pointerleave when any of the following occurs: The step to determine the target of a pointer detects that the pointer has moved out of an element and all of its descendants.
+x3-3-10-gotpointercapture	MUST	target : topmost event target The user agent MUST fire a pointer event named gotpointercapture when an element receives pointer capture.
+x3-3-11-lostpointercapture	MUST	target : topmost event target The user agent MUST fire a pointer event named lostpointercapture after pointer capture is released for a pointer.
+x3-3-11-lostpointercapture	MUST	This event MUST be fired prior to any subsequent events for the pointer after capture was released.
+x3-3-12-click-auxclick-and-contextmenu	MUST	These events MUST be of type PointerEvent , and are subject to the additional requirements mentioned in the rest of this section.
+x3-3-12-1-event-attributes	MUST	For these events, all PointerEvent specific attributes (defined in this spec) other than pointerId and pointerType MUST have their default values.
+x3-3-12-1-event-attributes	MUST	In addition: If the events are generated by a pointing device, their pointerId and pointerType MUST be the same as the PointerEvents that caused these events.
+x3-3-12-1-event-attributes	MUST	If the events are generated by a non-pointing device (such as voice recognition software or a keyboard interaction), pointerId MUST be -1 and pointerType MUST be an empty string.
+x3-3-12-2-event-coordinates	MUST	For this reason, user agents that have implemented the proposed change in CSSOM View Module only for PointerEvent MUST convert the various coordinate properties for the click , auxclick , and contextmenu to long values (as defined in the original Mouse Events) using Math.floor [ ECMASCRIPT ].
+x3-3-12-3-event-dispatch	MUST	A click , auxclick or contextmenu event MUST follow the standard dispatch process, except that the event target is overridden using the algorithm below: Let event be the click , auxclick or contextmenu event being dispatched, and userEvent be the user interaction event that caused the firing of event .
+x4-extensions-to-the-element-interface	MUST	For subsequent events of the pointer, the capturing target will substitute the normal hit testing result as if the pointer is always over the capturing target, and they MUST always be targeted at this element until capture is released.
+x4-extensions-to-the-element-interface	MUST	The pointer MUST be in its active buttons state for this method to be effective, otherwise it fails silently.
+x6-extensions-to-the-navigator-interface	MUST	multiple touchscreens), the value MUST be the maximum of the set of maximum supported contacts by each individual digitizer.
+x7-1-the-touch-action-css-property	MAY	Name: touch-action Value: auto | none | [ [ pan-x | pan-left | pan-right ] || [ pan-y | pan-up | pan-down ] ] | manipulation Initial: auto Applies to: all elements except: non-replaced inline elements, table rows, row groups, table columns, and column groups Inherited: no Percentages: N/A Media: visual Computed value: same as specified value Canonical order: per grammar Animation type: not animatable The touch-action CSS property determines whether direct manipulation interactions (which are not limited to touch, despite the property's name) MAY trigger the user agent's panning and zooming behavior.
+x7-1-the-touch-action-css-property	MUST	Right before starting to pan or zoom, the user agent MUST suppress a pointer event stream if all of the following conditions are true: The user agent has determined (via methods out of scope for this specification) that a direct manipulation interaction is to be consumed for panning or zooming, a pointerdown event has been sent for the pointer, and a pointerup or pointercancel event (following the above mentioned pointerdown ) has not yet been sent for the pointer.
+x7-2-determining-supported-direct-manipulation-behavior	SHOULD	Similarly, in the case of the various touch-action values of pan-* , once the user agent has determined whether to handle a gesture directly or not at the start of the gesture, a subsequent change in the direction of the same gesture SHOULD be ignored by the user agent for as long as that pointer is active.
+x7-3-details-of-touch-action-values	MUST NOT	Any additional user agent behaviors, such as text selection/highlighting, or activating links and form controls, MUST NOT be affected by this CSS property.
+x7-3-details-of-touch-action-values	MAY	auto The user agent MAY consider any permitted direct manipulation behaviors related to panning and zooming of the viewport that begin on the element.
+x7-3-details-of-touch-action-values	MUST NOT	none Direct manipulation interactions that begin on the element MUST NOT trigger behaviors related to viewport panning and zooming.
+x7-3-details-of-touch-action-values	MAY	pan-x pan-left pan-right pan-y pan-up pan-down The user agent MAY consider direct manipulation interactions that begin on the element only for the purposes of panning that starts in any of the directions specified by all of the listed values.
+x7-3-details-of-touch-action-values	MAY	manipulation The user agent MAY consider direct manipulation interactions that begin on the element only for the purposes of panning and continuous zooming (such as pinch-zoom), but MUST NOT trigger other related behaviors that rely on multiple activations that must happen within a set period of time (such as double-tap to zoom, or double-tap and hold for single-finger zoom).
+x7-3-details-of-touch-action-values	MAY	</ div > < div > Direct manipulation interactions on this element MAY be consumed for manipulating the parent.
+x8-2-setting-pointer-capture	MUST	When this method is invoked, the user agent MUST run the following steps: If the pointerId provided as the method's argument does not match any of the active pointers , then throw a " NotFoundError " DOMException .
+x8-3-releasing-pointer-capture	MUST	When this method is called, the user agent MUST run the following steps: If the pointerId provided as the method's argument does not match any of the active pointers and these steps are not being invoked as a result of the implicit release of pointer capture , then throw a " NotFoundError " DOMException .
+x8-4-implicit-pointer-capture	SHOULD	Inputs that implement direct manipulation interactions for panning and zooming (such as touch or stylus on a touchscreen) SHOULD behave exactly as if setPointerCapture was called on the target element just before the invocation of any pointerdown listeners.
+x8-5-implicit-release-of-pointer-capture	MUST	Immediately after firing the pointerup or pointercancel events, the user agent MUST clear the pending pointer capture target override for the pointerId of the pointerup or pointercancel event that was just dispatched, and then run process pending pointer capture steps to fire lostpointercapture if necessary.
+x8-5-implicit-release-of-pointer-capture	MUST	After running process pending pointer capture steps, if the pointer supports hover, user agent MUST also send corresponding boundary events necessary to reflect the current position of the pointer with no capture.
+x8-5-implicit-release-of-pointer-capture	SHOULD	When the pointer capture target override is no longer connected [ DOM ], the pointer capture target override SHOULD be set to the document.
+x8-5-implicit-release-of-pointer-capture	SHOULD	When the pending pointer capture target override is no longer connected [ DOM ], the pending pointer capture target override node SHOULD be cleared.
+x8-5-implicit-release-of-pointer-capture	MUST	When a pointer lock [ PointerLock ] is successfully applied on an element, the user agent MUST run the steps as if the releasePointerCapture method has been called if any element is set to be captured or pending to be captured.
+x9-1-coalesced-events	MUST	While this approach helps in reducing the amount of event handling the user agent MUST perform, it will naturally reduce the granularity and fidelity when tracking a pointer position, particularly for fast and large movements.
+x9-1-coalesced-events	MUST	The coalesced events list MUST be chronologically sorted by timeStamp , so the first event will have the smallest timeStamp .
+x9-1-coalesced-events	MUST	The order of all these dispatched events MUST match the actual order of the original events.
+x9-1-coalesced-events	MUST	For example if a pointerdown event causes the dispatch for the coalesced pointermove events the user agent MUST first dispatch one pointermove event with all those coalesced events of a pointerId followed by the pointerdown event.
+x9-2-predicted-events	MUST	The predicted events list MUST be chronologically sorted by timeStamp , so the first event will have the smallest timeStamp .
+x9-3-populating-and-maintaining-the-coalesced-and-predicted-events-lists	SHOULD	When a trusted PointerEvent is created, user agents SHOULD run the following steps for each event in the coalesced events list and predicted events list : Set the event's pointerId , pointerType , isPrimary and isTrusted to match the respective properties of the "parent" pointer event.
+x9-3-populating-and-maintaining-the-coalesced-and-predicted-events-lists	SHOULD	When a trusted PointerEvent 's target is changed, user agents SHOULD , for each event in the coalesced events list and predicted events list : Set the event's target to match the target of the "parent" pointer event.
+x10-compatibility-mapping-with-mouse-events	MAY	The following describes an algorithm for how the user agent MAY map generic pointer input to mouse events for compatibility with this content.
+x10-compatibility-mapping-with-mouse-events	OPTIONAL	The compatibility mapping with mouse events is an OPTIONAL feature of this specification.
+x10-compatibility-mapping-with-mouse-events	MAY	However, this specific order is not mandatory, and user agents that implement compatibility mouse events MAY decide to delay or group the dispatch of mouse events, as long as their relative order is consistent.
+x10-compatibility-mapping-with-mouse-events	MAY	Particularly in the case of touchscreen inputs, user agents MAY apply additional heuristics for gesture recognition (unless explicitly suppressed by authors through touch-action ).
+x10-compatibility-mapping-with-mouse-events	MUST	Regardless of their support for compatibility mouse events, the user agents MUST always support the click , auxclick and contextmenu events because these events are of type PointerEvent and are therefore not compatibility mouse events .
+x10-compatibility-mapping-with-mouse-events	MUST NOT	Calling preventDefault during a pointer event MUST NOT have an effect on whether click , auxclick , or contextmenu are fired or not.
+x10-compatibility-mapping-with-mouse-events	SHOULD	Unless otherwise noted, the target of any mapped mouse event SHOULD be the same target as the respective pointer event unless the target is no longer participating in its ownerDocument 's tree.
+x10-1-tracking-the-effective-position-of-the-legacy-mouse-pointer	SHOULD	For compatibility with scripts relying on MouseEvents, the mouse transition events ( mouseover , mouseout , mouseenter and mouseleave ) SHOULD simulate the movement of a single legacy mouse input.
+x10-1-tracking-the-effective-position-of-the-legacy-mouse-pointer	SHOULD	User agents SHOULD guarantee this by maintaining the effective position of the legacy mouse pointer in the document as follows.
+x10-1-tracking-the-effective-position-of-the-legacy-mouse-pointer	SHOULD	Right before firing a pointerdown , pointerup or pointermove event, or a pointerleave event at the window , the user agent SHOULD run the following steps: Let T be the target of the pointerdown , pointerup or pointermove event being dispatched.
+x10-2-mapping-for-devices-that-support-hover	SHOULD	Whenever the user agent is to dispatch a pointer event for a device that supports hover, it SHOULD run the following steps: If the isPrimary property for the pointer event to be dispatched is false then dispatch the pointer event and terminate these steps.
+x10-3-mapping-for-devices-that-do-not-support-hover	SHOULD	Whenever the user agent is to dispatch a pointer event for a device that does not support hover , it SHOULD run the following steps: If the isPrimary property for the pointer event to be dispatched is false then dispatch the pointer event and terminate these steps.
+x10-3-mapping-for-devices-that-do-not-support-hover	MUST NOT	If the user agent supports both Touch Events (as defined in [ TOUCH-EVENTS ]) and Pointer Events, the user agent MUST NOT generate both the compatibility mouse events as described in this section, and the fallback mouse events outlined in [ TOUCH-EVENTS ].
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be false .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be false .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be false .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be false .
+x11-1-mouseevent-interface	MUST	button During mouse events caused by the depression or release of a mouse button, button MUST be used to indicate which pointer device button changed state.
+x11-1-mouseevent-interface	MUST	The value of the button attribute MUST be as follows: 0 MUST indicate the primary button of the device (in general, the left button or the only button on single-button devices, used to activate a user interface control or select text) or the un-initialized value.
+x11-1-mouseevent-interface	MUST	1 MUST indicate the auxiliary button (in general, the middle button, often combined with a mouse wheel).
+x11-1-mouseevent-interface	MUST	2 MUST indicate the secondary button (in general, the right button, often used to display a context menu).
+x11-1-mouseevent-interface	MUST	3 MUST indicate the X1 (back) button.
+x11-1-mouseevent-interface	MUST	4 MUST indicate the X2 (forward) button.
+x11-1-mouseevent-interface	MAY	Some pointing devices provide or simulate more button states, and values higher than 2 or lower than 0 MAY be used to represent such buttons.
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	buttons During any mouse events, buttons MUST be used to indicate which combination of mouse buttons are currently being pressed, expressed as a bitmask.
+x11-1-mouseevent-interface	MUST	The value of the buttons attribute MUST be as follows: 0 MUST indicate no button is currently active.
+x11-1-mouseevent-interface	MUST	1 MUST indicate the primary button of the device (in general, the left button or the only button on single-button devices, used to activate a user interface control or select text).
+x11-1-mouseevent-interface	MUST	2 MUST indicate the secondary button (in general, the right button, often used to display a context menu), if present.
+x11-1-mouseevent-interface	MUST	4 MUST indicate the auxiliary button (in general, the middle button, often combined with a mouse wheel).
+x11-1-mouseevent-interface	MUST	To represent such buttons, the value MUST be doubled for each successive button (in the binary series 8 , 16 , 32 , ...
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be 0 .
+x11-1-mouseevent-interface	MUST	The un-initialized value of this attribute MUST be null .
+x11-1-mouseevent-interface	MUST	Implementations MUST maintain the current click count when generating mouse events.
+x11-1-mouseevent-interface	MUST	This MUST be a non-negative integer indicating the number of consecutive clicks of a pointing device button within a specific time.
+x11-3-mouse-event-order	MUST	Certain mouse events defined in this specification MUST occur in a set order relative to one another.
+x11-3-mouse-event-order	MUST	The following shows the event sequence that MUST occur when a pointing device's cursor is moved over an element: # Event Type Element Notes 1 mousemove Pointing device is moved into element A...
+x11-3-mouse-event-order	MUST	5 mouseout A 6 mouseleave A When a pointing device is moved into an element A , and then into a nested element B and then back out again, the following sequence of events MUST occur: Event Type Element Notes 1 mousemove Pointing device is moved into element A...
+x11-3-mouse-event-order	MUST	When the pointing device is moved from outside the element stack to the element labeled C and then moved out again, the following series of events MUST occur: Event Type Element Notes 1 mousemove Pointing device is moved into element C, the topmost element in the stack 2 mouseover C 3 mouseenter A 4 mouseenter B 5 mouseenter C 6 mousemove C Multiple mousemove events Pointing device is moved out of element C...
+x11-3-mouse-event-order	OPTIONAL	The following is the typical sequence of events when a button associated with a pointing device (e.g., a mouse button or trackpad) is pressed and released over an element: Event Type Notes 1 mousedown 2 mousemove OPTIONAL , multiple events, some limits 3 mouseup 4 click 5 mousemove OPTIONAL , multiple events, some limits 6 mousedown 7 mousemove OPTIONAL , multiple events, some limits 8 mouseup 9 click 10 dblclick Note The lag time, degree, distance, and number of mousemove events allowed between the mousedown and mouseup events while still firing a click or dblclick event will be implementation-, device-, and platform-specific.
+x11-3-mouse-event-order	SHOULD	Each implementation will determine the appropriate hysteresis tolerance, but in general SHOULD fire click and dblclick events when the event target of the associated mousedown and mouseup events is the same element with no mouseout or mouseleave events intervening, and SHOULD fire click and dblclick events on the nearest common inclusive ancestor when the associated mousedown and mouseup event targets are different.
+x11-3-mouse-event-order	MUST NOT	the target element) is removed from the DOM during the mouse events sequence, the remaining events of the sequence MUST NOT be fired on that element.
+x11-4-mouse-event-types	MAY	Ancestors of the targeted element MAY use bubbling to obtain notification of mouse events which occur within its descendent elements.
+x11-4-1-auxclick	MUST	detail : indicates the current click count ; the attribute value MUST be 1 when the user begins this action and increments by 1 for each click.
+x11-4-1-auxclick	MUST	The auxclick event type MUST be dispatched on the topmost event target indicated by the pointer, when the user presses down and releases the non-primary pointer button, or otherwise activates the pointer in a manner that simulates such an action.
+x11-4-1-auxclick	MAY	The actuation method of the mouse button depends upon the pointer device and the environment configuration, e.g., it MAY depend on the screen location or the delay between the press and release of the pointing device button.
+x11-4-1-auxclick	MUST NOT	The primary button (like the left button on a standard mouse) MUST NOT fire auxclick events.
+x11-4-1-auxclick	MAY	The auxclick event MAY be preceded by the mousedown and mouseup events on the same element, disregarding changes between other node types (e.g., text nodes).
+x11-4-1-auxclick	MAY	Depending upon the environment configuration, the auxclick event MAY be dispatched if one or more of the event types mouseover , mousemove , and mouseout occur between the press and release of the pointing device button.
+x11-4-1-auxclick	MUST	Typical default actions of the auxclick event type are as follows: If the target has associated activation behavior, the default action MUST be to execute that activation behavior.
+x11-4-2-click	MUST	detail : indicates the current click count ; the attribute value MUST be 1 when the user begins this action and increments by 1 for each click.
+x11-4-2-click	MUST	The click event type MUST be dispatched on the topmost event target indicated by the pointer, when the user presses down and releases the primary pointer button, or otherwise activates the pointer in a manner that simulates such an action.
+x11-4-2-click	MAY	The actuation method of the mouse button depends upon the pointer device and the environment configuration, e.g., it MAY depend on the screen location or the delay between the press and release of the pointing device button.
+x11-4-2-click	MUST NOT	Secondary buttons (like the middle or right button on a standard mouse) MUST NOT fire click events.
+x11-4-2-click	MAY	The click event MAY be preceded by the mousedown and mouseup events on the same element, disregarding changes between other node types (e.g., text nodes).
+x11-4-2-click	MAY	Depending upon the environment configuration, the click event MAY be dispatched if one or more of the event types mouseover , mousemove , and mouseout occur between the press and release of the pointing device button.
+x11-4-2-click	MAY	The click event MAY also be followed by the dblclick event.
+x11-4-2-click	MUST	In addition to being associated with pointer devices, the click event type MUST be dispatched as part of an element activation.
+x11-4-2-click	MUST	Typical default actions of the click event type are as follows: If the target has associated activation behavior, the default action MUST be to execute that activation behavior.
+x11-4-2-click	MUST	If the target is focusable, the default action MUST be to give that element document focus.
+x11-4-3-contextmenu	MUST	detail : 0 A user agent MUST dispatch this event before invoking a context menu.
+x11-4-3-contextmenu	MUST	When the contextmenu event is triggered by right mouse button, the contextmenu event MUST be dispatched after the mousedown event.
+x11-4-4-dblclick	MUST	detail : indicates the current click count A user agent MUST dispatch this event when the primary button of a pointing device is clicked twice over an element.
+x11-4-4-dblclick	MUST	The definition of a double click depends on the environment configuration, except that the event target MUST be the same between mousedown , mouseup , and dblclick .
+x11-4-4-dblclick	MUST	This event type MUST be dispatched after the event type click if a click and double click occur simultaneously, and after the event type mouseup otherwise.
+x11-4-4-dblclick	MUST NOT	Secondary buttons MUST NOT fire dblclick events.
+x11-4-5-mousedown	MUST	For example, if no click happened before the mousedown , detail will contain the value 1 A user agent MUST dispatch this event when a pointing device button is pressed over an element.
+x11-4-6-mouseenter	MUST	A user agent MUST dispatch this event when a pointing device is moved onto the boundaries of an element or one of its descendent elements.
+x11-4-6-mouseenter	MUST	A user agent MUST also dispatch this event when the element or one of its descendants moves to be underneath the primary pointing device.
+x11-4-6-mouseenter	MUST NOT	This event type is similar to mouseover , but differs in that it does not bubble, and MUST NOT be dispatched when the pointer device moves from an element onto the boundaries of one of its descendent elements.
+x11-4-7-mouseleave	MUST	A user agent MUST dispatch this event when a pointing device is moved off of the boundaries of an element and all of its descendent elements.
+x11-4-7-mouseleave	MUST	A user agent MUST also dispatch this event when the element or one of its descendants moves to be no longer underneath the primary pointing device.
+x11-4-7-mouseleave	MUST NOT	This event type is similar to mouseout , but differs in that does not bubble, and that it MUST NOT be dispatched until the pointing device has left the boundaries of the element and the boundaries of all of its children.
+x11-4-8-mousemove	MUST	target : topmost event target A user agent MUST dispatch this event when a pointing device is moved while it is over an element.
+x11-4-8-mousemove	SHOULD	The frequency rate of events while the pointing device is moved is implementation-, device-, and platform-specific, but multiple consecutive mousemove events SHOULD be fired for sustained pointer-device movement, rather than a single event for each instance of mouse movement.
+x11-4-9-mouseout	MUST	A user agent MUST dispatch this event when a pointing device is moved off of the boundaries of an element or when the element is moved to be no longer underneath the primary pointing device.
+x11-4-9-mouseout	MUST	This event type is similar to mouseleave , but differs in that does bubble, and that it MUST be dispatched when the pointer device moves from an element onto the boundaries of one of its descendent elements.
+x11-4-10-mouseover	MUST	A user agent MUST dispatch this event when a pointing device is moved onto the boundaries of an element or when the element is moved to be underneath the primary pointing device.
+x11-4-10-mouseover	MUST	This event type is similar to mouseenter , but differs in that it bubbles, and that it MUST be dispatched when the pointer device moves onto the boundaries of an element whose ancestor element is the target for the same event listener instance.
+x11-4-11-mouseup	MUST	A user agent MUST dispatch this event when a pointing device button is released over an element.
+events-wheelevents	MUST	The sign (positive or negative) of the values of the deltaX, deltaY, and deltaZ attributes MUST be consistent between multiple dispatches of the wheel event while the motion of the actual wheel device is rotating/moving in the same direction.
+events-wheelevents	SHOULD	If a user agent scrolls as the default action of the wheel event then the sign of the delta SHOULD be given by a right-hand coordinate system where positive X, Y, and Z axes are directed towards the right-most edge, bottom-most edge, and farthest depth (away from the user) of the document, respectively.
+events-wheelevents	MUST	A user agent MUST create a wheel event transaction when the first wheel event is fired, so that all subsequent wheel events within a implementation-specific amount of time can be targetted at the same element.
+events-wheelevents	MUST	The wheel event transaction MUST have an associated event target that is the topmost event target at the time the first wheel event occurs in the group.
+interface-wheelevent	MUST	WebIDL dictionary WheelEventInit : MouseEventInit { double deltaX = 0.0; double deltaY = 0.0; double deltaZ = 0.0; unsigned long deltaMode = 0; boolean momentum = false; }; [ Exposed =Window ] interface WheelEvent : MouseEvent { constructor ( DOMString type , optional WheelEventInit eventInitDict = {}); // DeltaModeCode const unsigned long DOM_DELTA_PIXEL = 0x00; const unsigned long DOM_DELTA_LINE = 0x01; const unsigned long DOM_DELTA_PAGE = 0x02; readonly attribute double deltaX ; readonly attribute double deltaY ; readonly attribute double deltaZ ; readonly attribute unsigned long deltaMode ; readonly attribute boolean momentum ; }; DOM_DELTA_PIXEL The units of measurement for the delta MUST be pixels.
+interface-wheelevent	MUST	DOM_DELTA_LINE The units of measurement for the delta MUST be individual lines of text.
+interface-wheelevent	MUST	DOM_DELTA_PAGE The units of measurement for the delta MUST be pages, either defined as a single screen or as a demarcated page.
+interface-wheelevent	MUST	deltaX In user agents where the default action of the wheel event is to scroll, the value MUST be the measurement along the x-axis (in pixels, lines, or pages) to be scrolled in the case where the event is not cancelled.
+interface-wheelevent	MUST	The un-initialized value of this attribute MUST be 0.0 .
+interface-wheelevent	MUST	deltaY In user agents where the default action of the wheel event is to scroll, the value MUST be the measurement along the y-axis (in pixels, lines, or pages) to be scrolled in the case where the event is not cancelled.
+interface-wheelevent	MUST	The un-initialized value of this attribute MUST be 0.0 .
+interface-wheelevent	MUST	deltaZ In user agents where the default action of the wheel event is to scroll, the value MUST be the measurement along the z-axis (in pixels, lines, or pages) to be scrolled in the case where the event is not cancelled.
+interface-wheelevent	MUST	The un-initialized value of this attribute MUST be 0.0 .
+interface-wheelevent	MUST	This attribute MUST be set to one of the DOM_DELTA constants to indicate the units of measurement for the delta values.
+interface-wheelevent	MUST	The un-initialized value of this attribute MUST be 0 .
+interface-wheelevent	MUST	The un-initialized value of this attribute MUST be false .
+x12-3-wheel	MUST	A user agent MUST dispatch this event when a mouse wheel has been rotated around any axis, or when an equivalent input device (such as a mouse-ball, certain tablets or touchpads, etc.) has emulated such an action.
+x12-3-wheel	MAY	Depending on the platform and input device, diagonal wheel deltas MAY be delivered either as a single wheel event with multiple non-zero axes or as separate wheel events for each non-zero axis.
+x12-3-wheel	MUST NOT	If this event is canceled, the implementation MUST NOT scroll or zoom the document (or perform whatever other implementation-specific default action is associated with this event type).
+x15-glossary	MAY	On some devices this MAY be a literal rotation of a wheel, while on others, it MAY be movement along a flat surface, or pressure on a particular button.
+x15-glossary	MUST	topmost event target The topmost event target MUST be the element highest in the rendering order which is capable of being a target .
+idl-interface-MouseEvent-initializers	MAY	This value MAY be null .
+idl-interface-MouseEvent-initializers	MAY	This value MAY be null .
+FILE references/pointerlock-2-wd-2026-02-25.html
+SECTIONS
+title		Pointer Lock 2.0
+abstract	title	Abstract
+sotd	title	Status of This Document
+table-of-contents	title	Table of Contents
+x1-introduction	title	 1.           Introduction       
+x2-pointer-lock-and-interfaces	title	 2.           Pointer Lock and Interfaces       
+x2-1-the-pointer-lock-state-definition	x2-pointer-lock-and-interfaces	 2.1             The  pointer lock state  definition         
+x2-2-pointerlockoptions-dictionary	x2-pointer-lock-and-interfaces	 2.2              PointerLockOptions  dictionary         
+x2-3-pointerlockchange-and-pointerlockerror-events	x2-pointer-lock-and-interfaces	 2.3              pointerlockchange  and  pointerlockerror  Events         
+x2-4-exit-pointer-lock	x2-pointer-lock-and-interfaces	 2.4              Exit Pointer Lock          
+x3-extensions-to-the-element-interface	title	 3.           Extensions to the  Element  Interface       
+x4-extensions-to-the-document-interface	title	 4.           Extensions to the  Document  Interface       
+x5-extensions-to-the-documentorshadowroot-mixin	title	 5.           Extensions to the  DocumentOrShadowRoot  Mixin       
+x6-extensions-to-the-mouseevent-interface	title	 6.           Extensions to the  MouseEvent  Interface       
+x7-extensions-to-the-mouseeventinit-dictionary	title	 7.           Extensions to the  MouseEventInit  Dictionary       
+x8-requirements	title	 8.           Requirements       
+x9-use-cases	title	 9.           Use Cases       
+x9-1-relative-view-port-rotation-of-free-moving-virtual-actors	x9-use-cases	 9.1             Relative view-port rotation of free moving virtual actors         
+x9-2-free-rotation-of-3d-models-or-panning-of-2d-layers	x9-use-cases	 9.2             Free rotation of 3D models or panning of 2D layers         
+x9-3-relative-movement-of-actors	x9-use-cases	 9.3             Relative movement of actors         
+x9-4-jog-movement-over-spinner-controls	x9-use-cases	 9.4             Jog movement over spinner controls         
+x9-5-synthetic-cursor-interaction-with-html-dom-ui	x9-use-cases	 9.5             Synthetic cursor interaction with HTML DOM UI         
+x9-6-view-port-panning-by-moving-a-mouse-cursor-against-the-bounds-of-a-view-port	x9-use-cases	 9.6             View-port panning by moving a mouse cursor against the bounds of a           view-port.         
+x9-7-game-lobby-timer-based-pointer-lock	x9-use-cases	 9.7             Game Lobby, timer based pointer lock         
+x9-8-game-portal	x9-use-cases	 9.8             Game Portal         
+x10-security	title	 10.           Security       
+x11-frequently-asked-questions	title	 11.           Frequently Asked Questions       
+x11-1-why-not-merge-with-mouse-capture-setcapture	x11-frequently-asked-questions	 11.1             Why not merge with Mouse Capture: setCapture()?         
+x11-2-why-not-repurpose-mouseevent-s-clientx-y-screenx-y	x11-frequently-asked-questions	 11.2             Why not repurpose MouseEvent's .clientX/Y .screenX/Y?         
+x11-3-why-use-movementx-y-instead-of-deltax-y	x11-frequently-asked-questions	 11.3             Why use .movementX/Y instead of .deltaX/Y?         
+x11-4-why-bundle-all-functionality-hiding-cursor-providing-mouse-deltas-instead-of-using-css-to-hide-the-cursor-always-providing-delta-values-and-offering-an-api-to-restrict-the-cursor-movement-to-a-portion-of-the-web-page	x11-frequently-asked-questions	 11.4             Why bundle all functionality (hiding cursor, providing mouse deltas)           instead of using CSS to hide the cursor, always providing delta           values, and offering an API to restrict the cursor movement to a           portion of the web page?         
+x11-5-high-resolution-deltas-high-frequency-updates	x11-frequently-asked-questions	 11.5             High resolution deltas / High frequency updates?         
+x11-6-why-modify-mouseevent-and-reuse-existing-mouse-events-instead-of-creating-a-mouse-delta-event	x11-frequently-asked-questions	 11.6             Why modify MouseEvent and reuse existing mouse events instead of           creating a mouse delta event?         
+x11-7-why-separate-targets-for-mouse-events-under-pointer-lock-and-keyboard-input-focus	x11-frequently-asked-questions	 11.7             Why separate targets for mouse events under pointer lock and keyboard           input focus?         
+x12-conformance	title	 12.  Conformance
+a-acknowledgments	title	 A.           Acknowledgments       
+b-references	title	 B.  References
+b-1-normative-references	b-references	 B.1  Normative references
+b-2-informative-references	b-references	 B.2  Informative references
+PRODUCTIONS
+PROVISIONS
+FILE references/uievents-key-rec-2025-04-22.html
+SECTIONS
+ui-events-keyboardevent-key-values		UI Events KeyboardEvent key Values
+abstract	ui-events-keyboardevent-key-values	 Abstract 
+sotd	ui-events-keyboardevent-key-values	Status of This Document
+contents	ui-events-keyboardevent-key-values	Table of Contents
+introduction	ui-events-keyboardevent-key-values	 1.   Introduction   
+style-conventions	introduction	 1.1.   Stylistic Conventions   
+key-attr-values	ui-events-keyboardevent-key-values	 2.   Keyboard Event   key   Attribute Values   
+keys-unicode	key-attr-values	 2.1.   Unicode Values   
+control	keys-unicode	 2.1.1.   Control Characters   
+selecting-key-attribute-values	key-attr-values	 2.2.   Selecting   key   Attribute Values   
+h-clipboard-read	selecting-key-attribute-values	 2.2.1.    select an appropriate key attribute value    
+named-key-attribute-values	ui-events-keyboardevent-key-values	 3.   Named   key   Attribute Values   
+keys-special	named-key-attribute-values	 3.1.   Special Keys   
+keys-modifier	named-key-attribute-values	 3.2.   Modifier Keys   
+keys-whitespace	named-key-attribute-values	 3.3.   Whitespace Keys   
+keys-navigation	named-key-attribute-values	 3.4.   Navigation Keys   
+keys-editing	named-key-attribute-values	 3.5.   Editing Keys   
+keys-ui	named-key-attribute-values	 3.6.   UI Keys   
+keys-device	named-key-attribute-values	 3.7.   Device Keys   
+keys-composition	named-key-attribute-values	 3.8.   IME and Composition Keys   
+keys-function	named-key-attribute-values	 3.9.   General-Purpose Function Keys   
+keys-multimedia	named-key-attribute-values	 3.10.   Multimedia Keys   
+keys-multimedia-numpad	named-key-attribute-values	 3.11.   Multimedia Numpad Keys   
+keys-audio	named-key-attribute-values	 3.12.   Audio Keys   
+keys-speech	named-key-attribute-values	 3.13.   Speech Keys   
+keys-apps	named-key-attribute-values	 3.14.   Application Keys   
+keys-browser	named-key-attribute-values	 3.15.   Browser Keys   
+keys-mobile	named-key-attribute-values	 3.16.   Mobile Phone Keys   
+keys-tv	named-key-attribute-values	 3.17.   TV Keys   
+keys-media-controller	named-key-attribute-values	 3.18.   Media Controller Keys   
+accessibility	ui-events-keyboardevent-key-values	 4.   Accessibility   
+i18n	ui-events-keyboardevent-key-values	 5.   I18n   
+security	ui-events-keyboardevent-key-values	 6.   Security Considerations   
+privacy	ui-events-keyboardevent-key-values	 7.   Privacy Considerations   
+acknowledgements-contributors	ui-events-keyboardevent-key-values	 8.   Acknowledgements   
+w3c-conformance	ui-events-keyboardevent-key-values	 Conformance   
+w3c-conventions	w3c-conformance	 Document conventions   
+w3c-conformant-algorithms	w3c-conformance	 Conformant Algorithms   
+index	ui-events-keyboardevent-key-values	 Index   
+index-defined-here	index	 Terms defined by this specification   
+index-defined-elsewhere	index	 Terms defined by reference   
+references	ui-events-keyboardevent-key-values	 References   
+normative	references	 Normative References   
+informative	references	 Informative References   
+PRODUCTIONS
+PROVISIONS
+introduction	MUST	This document specifies the set of valid key attribute values that MUST be used in the KeyboardEvent 's key attribute to encode the key’s meaning.
+key-attr-values	MUST	A key attribute value MUST always contain a value that falls into one of these two categories (even if the value is " Unidentified " ).
+keys-unicode	MUST NOT	Almost every Unicode character can be used as a valid key attribute value , but there is a small set of Unicode characters which MUST NOT be used.
+keys-unicode	MUST	The string MUST be in Normalized Form C (NFC) as described in [UAX15] .
+named-key-attribute-values	MUST	A conforming implementation of the KeyboardEvent interface MUST support this set of values for use in the key attributes, although not all values may be available on all platforms or devices.
+named-key-attribute-values	SHOULD	Rather than allowing user agents to define their own named key attribute values (which are unlikely to be consistent across multiple user agents), bugs SHOULD be filed so that this specification can be updated.
+keys-special	MUST	Implementations that are unable to identify a key MUST use " Unidentified " as the key attribute value .
+keys-special	MUST	Conforming implementations MUST only use " Unidentified " as a key value when there is no way for the implementation to detect the key value.
+keys-special	MUST NOT	Exposing only this value for all keyboard events MUST NOT indicate a conforming implementation.
+keys-multimedia-numpad	MUST	Note: If supported, the 10 or 10 /0 key MUST be assigned a key value of "0" .
+keys-media-controller	MUST	These following table summarizes the key values that MUST be used if these keys are supported: key attribute value Required Typical Usage (Non-normative) "AudioVolumeDown" No Decrease audio volume.
+w3c-conventions	MUST	The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” in the normative parts of this document are to be interpreted as described in RFC 2119.
+FILE references/uievents-wd-2026-02-21.html
+SECTIONS
+ui-events		UI Events
+abstract	ui-events	 Abstract 
+sotd	ui-events	 Status of this document 
+contents	ui-events	Table of Contents
+ui-events-intro	ui-events	 1.   Introduction   
+ui-events-overview	ui-events-intro	 1.1.   Overview   
+previous-events	ui-events-overview	 1.1.1.   Mouse and Wheel Events   
+ui-events-conformance	ui-events-intro	 1.2.   Conformance   
+conf-interactive-ua	ui-events-conformance	 1.2.1.   Web browsers and other dynamic or interactive  user agents    
+conf-author-tools	ui-events-conformance	 1.2.2.   Authoring tools   
+conf-authors	ui-events-conformance	 1.2.3.   Content authors and content   
+conf-specs	ui-events-conformance	 1.2.4.   Specifications and host languages   
+style-conventions	ui-events	 2.   Stylistic Conventions   
+event-interfaces	ui-events	 3.   Basic Event Interfaces   
+event-types-list	event-interfaces	 3.1.   List of Event Types   
+events-uievents	event-interfaces	 3.2.   User Interface Events   
+interface-uievent	events-uievents	 3.2.1.   Interface UIEvent   
+idl-uievent	interface-uievent	 3.2.1.1.   UIEvent   
+idl-uieventinit	interface-uievent	 3.2.1.2.   UIEventInit   
+uievent-algorithms	events-uievents	 3.2.2.   UIEvent Algorithms   
+initialize-a-uievent-id	uievent-algorithms	 3.2.2.1.    initialize a UIEvent    
+events-uievent-types	events-uievents	 3.2.3.   UIEvent Types   
+event-type-load	events-uievent-types	 3.2.3.1.    load    
+event-type-unload	events-uievent-types	 3.2.3.2.    unload    
+event-type-abort	events-uievent-types	 3.2.3.3.    abort    
+event-type-error	events-uievent-types	 3.2.3.4.    error    
+event-type-select	events-uievent-types	 3.2.3.5.    select    
+events-focusevent	event-interfaces	 3.3.   Focus Events   
+interface-focusevent	events-focusevent	 3.3.1.   Interface FocusEvent   
+idl-focusevent	interface-focusevent	 3.3.1.1.   FocusEvent   
+idl-focuseventinit	interface-focusevent	 3.3.1.2.   FocusEventInit   
+events-focusevent-event-order	events-focusevent	 3.3.2.   Focus Event Order   
+events-focusevent-doc-focus	events-focusevent	 3.3.3.   Document Focus and Focus Context   
+events-focus-types	events-focusevent	 3.3.4.   Focus Event Types   
+event-type-blur	events-focus-types	 3.3.4.1.    blur    
+event-type-focus	events-focus-types	 3.3.4.2.    focus    
+event-type-focusin	events-focus-types	 3.3.4.3.    focusin    
+event-type-focusout	events-focus-types	 3.3.4.4.    focusout    
+events-inputevents	event-interfaces	 3.4.   Input Events   
+interface-inputevent	events-inputevents	 3.4.1.   Interface InputEvent   
+idl-inputevent	interface-inputevent	 3.4.1.1.   InputEvent   
+idl-inputeventinit	interface-inputevent	 3.4.1.2.   InputEventInit   
+events-inputevent-event-order	events-inputevents	 3.4.2.   Input Event Order   
+events-input-types	events-inputevents	 3.4.3.   Input Event Types   
+event-type-beforeinput	events-input-types	 3.4.3.1.    beforeinput    
+event-type-input	events-input-types	 3.4.3.2.    input    
+events-keyboardevents	event-interfaces	 3.5.   Keyboard Events   
+interface-keyboardevent	events-keyboardevents	 3.5.1.   Interface KeyboardEvent   
+idl-keyboardevent	interface-keyboardevent	 3.5.1.1.   KeyboardEvent   
+idl-keyboardeventinit	interface-keyboardevent	 3.5.1.2.   KeyboardEventInit   
+events-keyboard-key-location	events-keyboardevents	 3.5.2.   Keyboard Event Key Location   
+event-modifier-initializers	events-keyboardevents	 3.5.3.   Event Modifier Initializers   
+keyboardevent-algorithms	events-keyboardevents	 3.5.4.   KeyboardEvent Algorithms   
+keyboardevent-global-state	keyboardevent-algorithms	 3.5.4.1.   Global State for KeyboardEvent   
+keyboardevent-global-ua	keyboardevent-global-state	 3.5.4.1.1.   User Agent-Level State   
+events-keyboard-event-order	events-keyboardevents	 3.5.5.   Keyboard Event Order   
+events-keyboard-types	events-keyboardevents	 3.5.6.   Keyboard Event Types   
+event-type-keydown	events-keyboard-types	 3.5.6.1.    keydown    
+event-type-keyup	events-keyboard-types	 3.5.6.2.    keyup    
+events-compositionevents	event-interfaces	 3.6.    Composition Events    
+interface-compositionevent	events-compositionevents	 3.6.1.   Interface CompositionEvent   
+idl-compositionevent	interface-compositionevent	 3.6.1.1.   CompositionEvent   
+idl-compositioneventinit	interface-compositionevent	 3.6.1.2.   CompositionEventInit   
+events-composition-order	events-compositionevents	 3.6.2.   Composition Event Order   
+events-composition-handwriting	events-compositionevents	 3.6.3.   Handwriting Recognition Systems   
+events-composition-canceling	events-compositionevents	 3.6.4.   Canceling Composition Events   
+events-composition-key-events	events-compositionevents	 3.6.5.   Key Events During Composition   
+events-composition-input-events	events-compositionevents	 3.6.6.   Input Events During Composition   
+events-composition-types	events-compositionevents	 3.6.7.   Composition Event Types   
+event-type-compositionstart	events-composition-types	 3.6.7.1.    compositionstart    
+event-type-compositionupdate	events-composition-types	 3.6.7.2.    compositionupdate    
+event-type-compositionend	events-composition-types	 3.6.7.3.    compositionend    
+keys	ui-events	 4.   Keyboard events and key values   
+keyboard-input	keys	 4.1.   Keyboard Input   
+key-legends	keyboard-input	 4.1.1.   Key Legends   
+keys-codevalues	keys	 4.2.   Key codes   
+code-motivation	keys-codevalues	 4.2.1.   Motivation for the   code   Attribute   
+relationship-between-key-code	keys-codevalues	 4.2.2.   The Relationship Between   key   and   code     
+code-examples	keys-codevalues	 4.2.3.    code  Examples   
+code-virtual-keyboards	keys-codevalues	 4.2.4.     code   and Virtual Keyboards   
+keys-keyvalues	keys	 4.3.   Keyboard Event  key  Values   
+keys-modifiers	keys-keyvalues	 4.3.1.   Modifier keys   
+keys-dead	keys-keyvalues	 4.3.2.   Dead keys   
+keys-IME	keys-keyvalues	 4.3.3.   Input Method Editors   
+keys-IME-keys	keys-IME	 4.3.3.1.   Input Method Editor mode keys   
+keys-cancelable-keys	keys-keyvalues	 4.3.4.   Default actions and cancelable keyboard events   
+external-algorithms	ui-events	 5.   External Algorithms   
+external-dom-algorithms	external-algorithms	 5.1.   Core DOM Algorithms   
+external-pointerlock-algorithms	external-algorithms	 5.2.   PointerLock Algorithms   
+pointer-lock-global-state	external-pointerlock-algorithms	 5.2.1.   Global State for PointerLock   
+pointer-lock-global-window	pointer-lock-global-state	 5.2.1.1.   Window-Level State   
+initialize-pointerlock-attributes-for-mouseevent-id	external-pointerlock-algorithms	 5.2.2.    initialize PointerLock attributes for MouseEvent    
+set-pointerlock-attributes-for-mousemove-id	external-pointerlock-algorithms	 5.2.3.    set PointerLock attributes for mousemove    
+legacy-event-initializers	ui-events	 6.   Legacy Event Initializers   
+legacy-event-initializer-interfaces	legacy-event-initializers	 6.1.   Legacy Event Initializer Interfaces   
+idl-interface-UIEvent-initializers	legacy-event-initializer-interfaces	 6.1.1.   Initializers for interface UIEvent   
+idl-interface-KeyboardEvent-initializers	legacy-event-initializer-interfaces	 6.1.2.   Initializers for interface KeyboardEvent   
+idl-interface-CompositionEvent-initializers	legacy-event-initializer-interfaces	 6.1.3.   Initializers for interface CompositionEvent   
+legacy-key-attributes	ui-events	 7.   Legacy Key & Mouse Event Attributes   
+legacy-UIEvent	legacy-key-attributes	 7.1.   Legacy   UIEvent   supplemental interface   
+legacy-interface-UIEvent	legacy-UIEvent	 7.1.1.   Interface UIEvent (supplemental)   
+legacy-dictionary-UIEventInit	legacy-UIEvent	 7.1.2.   Interface UIEventInit (supplemental)   
+legacy-KeyboardEvent	legacy-key-attributes	 7.2.   Legacy   KeyboardEvent   supplemental interface   
+legacy-interface-KeyboardEvent	legacy-KeyboardEvent	 7.2.1.   Interface KeyboardEvent (supplemental)   
+legacy-dictionary-KeyboardEventInit	legacy-KeyboardEvent	 7.2.2.   Interface KeyboardEventInit (supplemental)   
+legacy-key-models	legacy-key-attributes	 7.3.   Legacy key models   
+determine-keydown-keyup-keyCode	legacy-key-models	 7.3.1.   How to determine   keyCode   for   keydown   and   keyup   events   
+determine-keypress-keyCode	legacy-key-models	 7.3.2.   How to determine   keyCode   for   keypress   events   
+fixed-virtual-key-codes	legacy-key-models	 7.3.3.   Fixed virtual key codes   
+optionally-fixed-virtual-key-codes	legacy-key-models	 7.3.4.   Optionally fixed virtual key codes   
+legacy-event-types	ui-events	 8.   Legacy Event Types   
+legacy-uievent-events	legacy-event-types	 8.1.   Legacy   UIEvent   events   
+legacy-uievent-event-types	legacy-uievent-events	 8.1.1.   Legacy   UIEvent   event types   
+event-type-DOMActivate	legacy-uievent-event-types	 8.1.1.1.    DOMActivate    
+legacy-uievent-event-order	legacy-uievent-events	 8.1.2.   Activation event order   
+legacy-focusevent-events	legacy-event-types	 8.2.   Legacy   FocusEvent   events   
+legacy-focusevent-event-types	legacy-focusevent-events	 8.2.1.   Legacy   FocusEvent   event types   
+event-type-DOMFocusIn	legacy-focusevent-event-types	 8.2.1.1.    DOMFocusIn    
+event-type-DOMFocusOut	legacy-focusevent-event-types	 8.2.1.2.    DOMFocusOut    
+legacy-focusevent-event-order	legacy-focusevent-events	 8.2.2.   Legacy FocusEvent event order   
+legacy-keyboardevent-events	legacy-event-types	 8.3.   Legacy   KeyboardEvent   events   
+legacy-keyboardevent-event-types	legacy-keyboardevent-events	 8.3.1.   Legacy   KeyboardEvent   event types   
+event-type-keypress	legacy-keyboardevent-event-types	 8.3.1.1.    keypress    
+keypress-event-order	legacy-keyboardevent-events	 8.3.2.     keypress   event order   
+legacy-textevent-events	legacy-event-types	 8.4.   Legacy   TextEvent   events   
+extending-events	ui-events	 9.   Extending Events   
+extending-events-intro	extending-events	 9.1.   Introduction   
+extending-events-Custom_Events	extending-events	 9.2.   Custom Events   
+extending-events-Impl_Extensions	extending-events	 9.3.   Implementation-Specific Extensions   
+extending-events-prefixes	extending-events-Impl_Extensions	 9.3.1.   Known Implementation-Specific Prefixes   
+security-considerations	ui-events	 10.   Security Considerations   
+acknowledgements-contributors	ui-events	 11.   Acknowledgements   
+glossary	ui-events	 12.   Glossary   
+w3c-conformance	ui-events	 Conformance   
+w3c-conventions	w3c-conformance	 Document conventions   
+w3c-conformant-algorithms	w3c-conformance	 Conformant Algorithms   
+index	ui-events	 Index   
+index-defined-here	index	 Terms defined by this specification   
+index-defined-elsewhere	index	 Terms defined by reference   
+references	ui-events	 References   
+normative	references	 Normative References   
+informative	references	 Informative References   
+idl-index	ui-events	 IDL Index   
+issues-index	ui-events	 Issues Index   
+PRODUCTIONS
+PROVISIONS
+ui-events-conformance	MUST	Within this specification, the key words MUST , MUST NOT , REQUIRED , SHALL , SHALL NOT , SHOULD , SHOULD NOT , RECOMMENDED , MAY , and OPTIONAL are to be interpreted as described in [RFC2119] .
+ui-events-conformance	MUST	A user agent is not required to conform to the entirety of another specification in order to conform to this specification, but it MUST conform to the specific parts of any other specification which are called out in this specification (e.g., a conforming UI Events user agent MUST support the DOMString data type as defined in [WebIDL] , but need not support every method or data type defined in [WebIDL] in order to conform to UI Events).
+conf-interactive-ua	MAY	A dynamic or interactive user agent , referred to here as a browser (be it a Web browser, AT (Accessibility Technology) application, or other similar program), conforms to UI Events if it supports: the Core module defined in [DOM-Level-3-Core] all the interfaces and events with their associated methods, attributes, and semantics defined in this specification with the exception of those marked as deprecated (a conforming user agent MAY implement the deprecated interfaces, events, or APIs for backwards compatibility, but is not required to do so in order to be conforming) the complete set of key and code values defined in [UIEvents-Key] and [UIEvents-Code] (subject to platform availability), and all other normative requirements defined in this specification.
+conf-interactive-ua	MUST	A conforming browser MUST dispatch events appropriate to the given EventTarget when the conditions defined for that event type have been met.
+conf-interactive-ua	MUST	A conforming browser MUST support scripting, declarative interactivity, or some other means of detecting and dispatching events in the manner described by this specification, and MUST support the APIs specified for that event type .
+conf-interactive-ua	MAY	In addition to meeting all other conformance criteria, a conforming browser MAY implement features of this specification marked as deprecated , for backwards compatibility with existing content, but such implementation is discouraged.
+conf-interactive-ua	MAY	A conforming browser MAY also support features not found in this specification, but which use the interfaces, events, or other features defined in this specification, and MAY implement additional interfaces and event types appropriate to that implementation.
+conf-interactive-ua	MUST NOT	A browser which does not conform to all required portions of this specification MUST NOT claim conformance to UI Events.
+conf-interactive-ua	MAY	Such an implementation which does conform to portions of this specification MAY claim conformance to those specific portions.
+conf-interactive-ua	MUST	A conforming browser MUST also be a conforming implementation of the IDL fragments in this specification, as described in the Web IDL specification [WebIDL] .
+conf-author-tools	MUST NOT	A content authoring tool MUST NOT claim conformance to UI Events for content it produces which uses features of this specification marked as deprecated in this specification.
+conf-author-tools	SHOULD	A conforming content authoring tool SHOULD provide to the content author a means to use all event types and interfaces appropriate to all host languages in the content document being produced.
+conf-authors	SHOULD NOT	A content author SHOULD NOT use features of this specification marked as deprecated , but SHOULD rely instead upon replacement mechanisms defined in this specification and elsewhere.
+conf-authors	MUST	Conforming content MUST use the semantics of the interfaces and event types as described in this specification.
+conf-specs	MAY	A conforming specification MAY define additional interfaces and event types appropriate to that specification, or MAY extend the UI Events interfaces and event types in a manner that does not contradict or conflict with the definitions of those interfaces and event types in this specification.
+conf-specs	SHOULD NOT	Specifications or host languages which reference UI Events SHOULD NOT use or recommend features of this specification marked as deprecated , but SHOULD use or recommend the indicated replacement for that the feature (if available).
+event-interfaces	MUST	These basic event interfaces MUST always be supported by the implementation: The Event interface and its following constants, methods and attributes: NONE constant CAPTURING_PHASE constant AT_TARGET constant BUBBLING_PHASE constant type attribute target attribute currentTarget attribute eventPhase attribute bubbles attribute cancelable attribute composed attribute timeStamp attribute defaultPrevented attribute isTrusted attribute stopPropagation() method stopImmediatePropagation() method preventDefault() method initEvent() method The CustomEvent interface and its following method and attribute: initCustomEvent() method detail attribute The EventTarget interface and its following methods: addEventListener() method removeEventListener() method dispatchEvent() method The EventListener interface and its handleEvent() method The Document interface’s createEvent() method The event types defined in this specification derive from these basic interfaces, and MUST inherit all of the attributes, methods, and constants of the interfaces they derive from.
+event-types-list	MUST	Each event MUST be associated with a type, called event type and available as the type attribute on the event object.
+event-types-list	MUST	The event type MUST be of type DOMString .
+event-types-list	MAY	When used with an [XML] or [HTML5] application, the specifications of those languages MAY restrict the semantics and scope (in particular the possible event targets ) associated with an event type.
+idl-uievent	MUST	The un-initialized value of this attribute MUST be null .
+idl-uievent	MUST	The un-initialized value of this attribute MUST be 0 .
+event-type-load	MUST	detail : 0 A user agent MUST dispatch this event when the DOM implementation finishes loading the resource (such as the document) and any dependent resources (such as images, style sheets, or scripts).
+event-type-load	MUST NOT	Dependent resources that fail to load MUST NOT prevent this event from firing if the resource that loaded them is still accessible via the DOM.
+event-type-load	REQUIRED	If this event type is dispatched, implementations are REQUIRED to dispatch this event at least on the Document node.
+event-type-unload	MUST	detail : 0 A user agent MUST dispatch this event when the DOM Implementation removes from the environment the resource (such as the document) or any dependent resources (such as images, style sheets, scripts).
+event-type-unload	MUST	The document MUST be unloaded after the dispatch of this event type.
+event-type-unload	REQUIRED	If this event type is dispatched, implementations are REQUIRED to dispatch this event at least on the Document node.
+event-type-abort	MUST	detail : 0 A user agent MUST dispatch this event when the loading of a resource has been aborted, such as by a user canceling the load while it is still in progress.
+event-type-error	MUST	detail : 0 A user agent MUST dispatch this event when a resource failed to load, or has been loaded but cannot be interpreted according to its semantics, such as an invalid image, a script execution error, or non-well-formed XML.
+event-type-select	MUST	detail : 0 A user agent MUST dispatch this event when a user selects some text.
+event-type-select	SHOULD	Where applicable, a host language SHOULD define rules for how a user MAY select content (with consideration for international language conventions), at what point the select event is dispatched, and how a content author MAY access the user-selected content.
+idl-focusevent	SHOULD	For security reasons with nested browsing contexts, when tabbing into or out of a nested context, the relevant EventTarget SHOULD be null .
+idl-focusevent	MUST	The un-initialized value of this attribute MUST be null .
+events-focusevent-doc-focus	MAY	There are three distinct focus contexts that are relevant to this discussion: The operating system focus context which MAY be on one of many different applications currently running on the computer.
+events-focusevent-doc-focus	MUST	The event types defined in this specification deal exclusively with document focus, and the event target identified in the event details MUST only be part of the document or documents in the window, never a part of the browser or operating system, even when switching from one focus context to another.
+events-focusevent-doc-focus	MAY	A host language MAY define specific elements which might receive focus, the conditions under which an element MAY receive focus, the means by which focus MAY be changed, and the order in which the focus changes.
+events-focusevent-doc-focus	MAY	Documents MAY contain multiple focus rings.
+events-focusevent-doc-focus	MAY	Other specifications MAY define a more complex focus model than is described in this specification, including allowing multiple elements to have the current focus.
+event-type-blur	MUST	A user agent MUST dispatch this event when an event target loses focus.
+event-type-blur	MUST	The focus MUST be taken from the element before the dispatch of this event type.
+event-type-focus	MUST	A user agent MUST dispatch this event when an event target receives focus.
+event-type-focus	MUST	The focus MUST be given to the element before the dispatch of this event type.
+event-type-focusin	MUST	A user agent MUST dispatch this event when an event target receives focus.
+event-type-focusin	MUST	The event target MUST be the element which received focus.
+event-type-focusin	MUST	The focus event MUST fire before the dispatch of this event type.
+event-type-focusout	MUST	A user agent MUST dispatch this event when an event target loses focus.
+event-type-focusout	MUST	The event target MUST be the element which lost focus.
+event-type-focusout	MUST	The blur event MUST fire before the dispatch of this event type.
+idl-inputevent	MAY	This MAY be a single Unicode character or a non-empty sequence of Unicode characters [Unicode] .
+idl-inputevent	SHOULD	Characters SHOULD be normalized as defined by the Unicode normalization form NFC , defined in [UAX15] .
+idl-inputevent	MAY	This attribute MAY contain the empty string .
+idl-inputevent	MUST	The un-initialized value of this attribute MUST be null .
+idl-inputevent	MUST	The un-initialized value of this attribute MUST be false .
+idl-inputevent	MUST	The un-initialized value of this attribute MUST be the empty string "" .
+events-inputevent-event-order	MUST	The input events defined in this specification MUST occur in a set order relative to one another.
+event-type-beforeinput	MAY	data : the string containing the data that will be added to the element, which MAY be null if the content will be deleted InputEvent .
+event-type-beforeinput	MUST	A user agent MUST dispatch this event when the DOM is about to be updated.
+event-type-input	MAY	data : the string containing the data that has been added to the element, which MAY be the empty string if the content has been deleted InputEvent .
+event-type-input	MUST	A user agent MUST dispatch this event immediately after the DOM has been updated.
+idl-keyboardevent	MUST NOT	[ Exposed = Window ] interface KeyboardEvent : UIEvent { constructor ( DOMString type , optional KeyboardEventInit eventInitDict = {}); // KeyLocationCode const unsigned long DOM_KEY_LOCATION_STANDARD = 0x00; const unsigned long DOM_KEY_LOCATION_LEFT = 0x01; const unsigned long DOM_KEY_LOCATION_RIGHT = 0x02; const unsigned long DOM_KEY_LOCATION_NUMPAD = 0x03; readonly attribute DOMString key ; readonly attribute DOMString code ; readonly attribute unsigned long location ; readonly attribute boolean ctrlKey ; readonly attribute boolean shiftKey ; readonly attribute boolean altKey ; readonly attribute boolean metaKey ; readonly attribute boolean repeat ; readonly attribute boolean isComposing ; boolean getModifierState ( DOMString keyArg ); }; DOM_KEY_LOCATION_STANDARD The key activation MUST NOT be distinguished as the left or right version of the key, and (other than the NumLock key) did not originate from the numeric keypad (or did not originate with a virtual key corresponding to the numeric keypad).
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be "" (the empty string).
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be "" (the empty string).
+idl-keyboardevent	MUST	This attribute MUST be set to one of the DOM_KEY_LOCATION constants to indicate the location of a key on the device.
+idl-keyboardevent	MUST	If a user agent allows keys to be remapped, then the location value for a remapped key MUST be set to a value which is appropriate for the new key.
+idl-keyboardevent	MUST	For example, if the " ControlLeft " key is mapped to the " KeyQ " key, then the location attribute MUST be set to DOM_KEY_LOCATION_STANDARD .
+idl-keyboardevent	MUST	Conversely, if the " KeyQ " key is remapped to one of the Control keys, then the location attribute MUST be set to either DOM_KEY_LOCATION_LEFT or DOM_KEY_LOCATION_RIGHT .
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be 0 .
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be false .
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be false .
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be false .
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be false .
+idl-keyboardevent	MUST	Holding down a key MUST result in the repeating the events keydown , beforeinput , input in this order, at a rate determined by the system configuration.
+idl-keyboardevent	MUST	For mobile devices which have long-key-press behavior, the first key event with a repeat attribute value of true MUST serve as an indication of a long-key-press .
+idl-keyboardevent	MUST	The length of time that the key MUST be pressed in order to begin repeating is configuration-dependent.
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be false .
+idl-keyboardevent	MUST	The un-initialized value of this attribute MUST be false .
+events-keyboard-key-location	MUST	key Valid location values " Shift " , " Control " , " Alt " , " Meta " DOM_KEY_LOCATION_LEFT , DOM_KEY_LOCATION_RIGHT " ArrowDown " , " ArrowLeft " , " ArrowRight " , " ArrowUp " DOM_KEY_LOCATION_STANDARD , DOM_KEY_LOCATION_NUMPAD " End " , " Home " , " PageDown " , " PageUp " DOM_KEY_LOCATION_STANDARD , DOM_KEY_LOCATION_NUMPAD "0" , "1" , "2" , "2" , "4" , "5" , "6" , "7" , "8" , "9" , "." , " Enter " , "+" , "-" , "*" , "/" DOM_KEY_LOCATION_STANDARD , DOM_KEY_LOCATION_NUMPAD For all other keys not listed in this table, the location attribute MUST always be set to DOM_KEY_LOCATION_STANDARD .
+events-keyboard-event-order	MAY	4 keyup If the key is depressed for a sustained period, the following events MAY repeat at an environment-dependent rate: Event Type Notes 1 keydown (with repeat attribute set to true ) 2 beforeinput (only for keys which produce a character value ) Any default actions related to this key, such as inserting a character in to the DOM.
+events-keyboard-event-order	MAY	This is often an HTML input element or a textual element which is editable, but MAY be an element defined by the host language to accept keyboard input for non-text purposes, such as the activation of an accelerator key or trigger of some other behavior.
+event-type-keydown	MUST	isComposing : true if the key event occurs as part of a composition session, otherwise false A user agent MUST dispatch this event when a key is pressed down.
+event-type-keydown	MUST	This event type MUST be generated after the key mapping .
+event-type-keydown	MUST	This event type MUST be dispatched before the beforeinput , input , and keyup events associated with the same key.
+event-type-keydown	MUST	The default action of the keydown event depends upon the key: If the key is associated with a character, the default action MUST be to dispatch a beforeinput event followed by an input event.
+event-type-keydown	MUST	In the case where the key which is associated with multiple characters (such as with a macro or certain sequences of dead keys), the default action MUST be to dispatch one set of beforeinput / input events for each character If the key is associated with a text composition system , the default action MUST be to launch that system If the key is the Tab key, the default action MUST be to shift the document focus from the currently focused element (if any) to the new focused element, as described in Focus Event Types If the key is the Enter or   (Space) key and the current focus is on a state-changing element, the default action MUST be to dispatch a click event, and a DOMActivate event if that event type is supported by the user agent .
+event-type-keydown	MUST NOT	If this event is canceled, the associated event types MUST NOT be dispatched, and the associated actions MUST NOT be performed.
+event-type-keyup	MUST	isComposing : true if the key event occurs as part of a composition session, otherwise false A user agent MUST dispatch this event when a key is released.
+event-type-keyup	MUST	This event type MUST be generated after the key mapping .
+event-type-keyup	MUST	This event type MUST be dispatched after the keydown , beforeinput , and input events associated with the same key.
+events-compositionevents	MAY	Not all IME systems or devices expose the necessary data to the DOM, so the active composition string (the Reading Window or candidate selection menu option ) might not be available through this interface, in which case the selection MAY be represented by the empty string .
+idl-compositionevent	MAY	This MAY be a single Unicode character or a non-empty sequence of Unicode characters [Unicode] .
+idl-compositionevent	SHOULD	Characters SHOULD be normalized as defined by the Unicode normalization form NFC , defined in [UAX15] .
+idl-compositionevent	MAY	This attribute MAY be the empty string .
+idl-compositionevent	MUST	The un-initialized value of this attribute MUST be "" (the empty string).
+events-composition-order	MUST	The Composition Events defined in this specification MUST occur in the following set order relative to one another: Event Type Notes 1 compositionstart 2 compositionupdate Multiple events 3 compositionend
+events-composition-canceling	SHOULD	If a keydown event is canceled then any Composition Events that would have fired as a result of that keydown SHOULD not be dispatched: Event Type Notes 1 keydown The default action is prevented, e.g., by invoking preventDefault() .
+events-composition-canceling	SHOULD	No Composition Events are dispatched 2 keyup If the initial compositionstart event is canceled then the text composition session SHOULD be terminated.
+events-composition-canceling	MUST	Regardless of whether or not the composition session is terminated, the compositionend event MUST be sent.
+events-composition-key-events	MUST	During the composition session, keydown and keyup events MUST still be sent, and these events MUST have the isComposing attribute set to true .
+events-composition-key-events	MUST	Any key events sent during the composition session MUST have isComposing set to true .
+events-composition-input-events	MUST	During the composition session, the compositionupdate MUST be dispatched after the beforeinput is sent, but before the input event is sent.
+event-type-compositionstart	MUST	data : the original string being edited, otherwise the empty string A user agent MUST dispatch this event when a text composition system is enabled and a new composition session is about to begin (or has begun, depending on the text composition system ) in preparation for composing a passage of text.
+event-type-compositionstart	MAY	This event type is device-dependent, and MAY rely upon the capabilities of the text conversion system and how it is mapped into the operating system.
+event-type-compositionstart	MAY	When a keyboard is used to feed an input method editor, this event type is generated after a keydown event, but speech or handwriting recognition systems MAY send this event type without keyboard events.
+event-type-compositionstart	MAY	Some implementations MAY populate the data attribute of the compositionstart event with the text currently selected in the document (for editing and replacement).
+event-type-compositionstart	MUST	Otherwise, the value of the data attribute MUST be the empty string .
+event-type-compositionstart	MUST	This event MUST be dispatched immediately before a text composition system begins a new composition session, and before the DOM is modified due to the composition process.
+event-type-compositionstart	SHOULD	If this event is canceled, the text composition system SHOULD discard the current composition session.
+event-type-compositionupdate	MAY	data : the string comprising the current results of the composition session, which MAY be the empty string if the content has been deleted A user agent SHOULD dispatch this event during a composition session when a text composition system updates its active text passage with a new character, which is reflected in the string in data .
+event-type-compositionupdate	MUST	In text composition systems which keep the ongoing composition in sync with the input control, the compositionupdate event MUST be dispatched before the control is updated.
+event-type-compositionend	MAY	data : the string comprising the final result of the composition session, which MAY be the empty string if the content has been deleted or if the composition process has been canceled A user agent MUST dispatch this event when a text composition system completes or cancels the current composition session, and the compositionend event MUST be dispatched after the control is updated.
+code-virtual-keyboards	MUST	In general, if a virtual (or remote control) keyboard is mimicking the layout and functionality of a standard keyboard, then it MUST also set the code attribute as appropriate.
+code-virtual-keyboards	MAY	For keyboards which are not mimicking the layout of a standard keyboard, then the code attribute MAY be set to the closest match on a standard keyboard or it MAY be left undefined.
+keys-keyvalues	MAY	These key values MAY be used as return values for keyboard events generated by the implementation, or as input values by the content author to specify desired input (such as for keyboard shortcuts).
+keys-keyvalues	SHOULD	A conforming host language SHOULD allow content authors to use either of the two equivalent string values for a key value: the character value , or the key value .
+keys-keyvalues	MAY	For example, many standard keyboards contain more than one key with the Shift key value (normally distinguished by the location values DOM_KEY_LOCATION_LEFT and DOM_KEY_LOCATION_RIGHT ) or 8 key value (normally distinguished by the location values DOM_KEY_LOCATION_STANDARD and DOM_KEY_LOCATION_NUMPAD ), and user-configured custom keyboard layouts MAY duplicate any key value in multiple key-state scenarios (note that location is intended for standard keyboard layouts, and cannot always indicate a meaningful distinction).
+keys-dead	MAY	While Unicode combining characters always follow the handwriting sequence, with the combining character trailing the corresponding letter, typical dead key input MAY reverse the sequence, with the combining character before the corresponding letter.
+keys-dead	MAY	For example, the word naïve , using the combining diacritic ¨ , would be represented sequentially in Unicode as nai¨ve , but MAY be typed na¨ive .
+keys-IME	MAY	Additionally, IME systems and devices vary in their functionality, and in which keys are used for activating that functionality, such that the Convert and Accept keys MAY be represented by other available keys.
+keys-IME	MAY	The keys Convert and Accept MAY be replaced by others depending on the input device in use and the configuration of the IME, e.g., it can be respectively U+0020 (Space key) and Enter .
+keys-IME-keys	MAY	If an IME is already active when the key is pressed, the active IME might change to the indicated mode, or a different IME might be launched, or the might MAY be ignored, on a device- and application-specific basis.
+keys-cancelable-keys	MUST NOT	Canceling the default action of a keydown event MUST NOT affect its respective keyup event, but it MUST prevent the respective beforeinput and input (and keypress if supported) events from being generated.
+keys-cancelable-keys	MUST	No beforeinput or input (or keypress , if supported) events are generated 3 keyup "Q" shiftKey 4 keyup " Shift " If the key is a modifier key, the keystroke MUST still be taken into account for the modifiers states.
+keys-cancelable-keys	MUST	2 keydown "Q" shiftKey 3 beforeinput "Q" 4 input 5 keyup "Q" shiftKey 6 keyup " Shift " If the key is part of a sequence of several keystrokes, whether it is a dead key or it is contributing to an Input Method Editor sequence, the keystroke MUST be ignored (not taken into account) only if the default action is canceled on the keydown event.
+legacy-event-initializers	MAY	Due in part to the length of time in the development of this standard, some implementations MAY have taken a dependency on these (now deprecated) initializer methods.
+idl-interface-UIEvent-initializers	MAY	This value MAY be null .
+idl-interface-KeyboardEvent-initializers	MAY	This value MAY be null .
+idl-interface-CompositionEvent-initializers	MAY	This value MAY be null .
+legacy-key-attributes	MAY	Therefore, this specification does not normatively define the events and attributes commonly employed for handling keyboard input, though they MAY be present in user agents for compatibility with legacy content.
+legacy-key-attributes	SHOULD	Authors SHOULD use the key attribute instead of the charCode and keyCode attributes.
+legacy-interface-KeyboardEvent	SHOULD	Typically, these value of the keyCode SHOULD represent the decimal codepoint in ASCII [RFC20] [US-ASCII] or Windows 1252 [WIN1252] , but MAY be drawn from a different appropriate character set.
+legacy-key-models	MAY	An implementation MAY choose to expose both virtual key codes and character codes in the keyCode property ( conflated model ), or report separate keyCode and charCode properties ( split model ).
+optionally-fixed-virtual-key-codes	MAY	The following punctuation characters MAY change virtual codes between keyboard layouts, but reporting these values will likely be more compatible with legacy content expecting US-English keyboard layout: Key Character Virtual Key Code Semicolon ";" 186 Colon ":" 186 Equals sign "=" 187 Plus "+" 187 Comma "," 188 Less than sign "<" 188 Minus "-" 189 Underscore "_" 189 Period "." 190 Greater than sign ">" 190 Forward slash "/" 191 Question mark "?" 191 Backtick "`" 192 Tilde "~" 192 Opening squace bracket "[" 219 Opening curly brace "{" 219 Backslash "\" 220 Pipe "|" 220 Closing square bracket "]" 221 Closing curly brace "}" 221 Single quote "'" 222 Double quote """ 222
+event-type-DOMActivate	MUST	detail : 0 A user agent MUST dispatch this event when a button, link, or other state-changing element is activated.
+event-type-DOMActivate	MAY	Other specifications MAY define and maintain their own DOMActivate event type for backwards compatibility.
+event-type-DOMActivate	SHOULD	Implementations which support the DOMActivate event type SHOULD also dispatch a DOMActivate event as a default action of a click event which is associated with an activation trigger .
+event-type-DOMActivate	SHOULD	However, such implementations SHOULD only initiate the associated activation behavior once for any given occurrence of an activation trigger .
+event-type-DOMActivate	REQUIRED	The DOMActivate event type is REQUIRED to be supported for XForms [XFORMS11] , which is intended for implementation within a host language .
+legacy-uievent-event-order	MUST	If the DOMActivate event is supported by the user agent , then the events MUST be dispatched in a set order relative to each other: (with only pertinent events listed): Event Type Notes 1 click 2 DOMActivate default action , if supported by the user agent ; synthesized; isTrusted="true" 3 All other default actions , including the activation behavior If the focused element is activated by a key event, then the following shows the typical sequence of events (with only pertinent events listed): Event Type Notes 1 keydown MUST be a key which can activate the element, such as the Enter or    (spacebar) key, or the element is not activated 2 click default action ; synthesized; isTrusted="true" 3 DOMActivate default action , if supported by the user agent ; synthesized; isTrusted="true" 4 All other default actions , including the activation behavior
+event-type-DOMFocusIn	MUST	relatedTarget : null A user agent MUST dispatch this event when an event target receives focus.
+event-type-DOMFocusIn	MUST	The focus MUST be given to the element before the dispatch of this event type.
+event-type-DOMFocusIn	MUST	This event type MUST be dispatched after the event type focus .
+event-type-DOMFocusOut	MUST	relatedTarget : null A user agent MUST dispatch this event when an event target loses focus.
+event-type-DOMFocusOut	MUST	The focus MUST be taken from the element before the dispatch of this event type.
+event-type-DOMFocusOut	MUST	This event type MUST be dispatched after the event type blur .
+event-type-keypress	MUST	isComposing : true if the key event occurs as part of a composition session, otherwise false If supported by a user agent , this event MUST be dispatched when a key is pressed down, if and only if that key normally produces a character value .
+event-type-keypress	MUST	This event type MUST be generated after the key mapping .
+event-type-keypress	MUST NOT	It MUST NOT be fired when using an input method editor .
+event-type-keypress	SHOULD	Authors SHOULD use the beforeinput event instead of the keypress event.
+keypress-event-order	MUST	The keypress event type MUST be dispatched after the keydown event and before the keyup event associated with the same key.
+keypress-event-order	MUST	The keypress event type MUST be dispatched after the beforeinput event and before the input event associated with the same key.
+extending-events-Custom_Events	MAY	A script author MAY wish to define an application in terms of functional components, with event types that are meaningful to the application architecture.
+extending-events-Impl_Extensions	SHOULD	Implementors SHOULD prefix event types specific to their implementations with a short string to distinguish it from the same event in other implementations and from standardized events.
+security-considerations	SHOULD	Implementers SHOULD consult the specifications of such features for their respective security considerations.
+security-considerations	MAY	For conformance with this specification, DOM implementations MAY take reasonable steps to ensure that DOM applications do not get access to confidential or sensitive information.
+glossary	OPTIONAL	default action A default action is an OPTIONAL supplementary behavior that an implementation MUST perform in combination with the dispatch of the event object.
+glossary	MAY	An instance of an event MAY have more than one default action under some circumstances, such as when associated with an activation trigger .
+glossary	MAY	A default action MAY be cancelled through the invocation of the preventDefault() method.
+glossary	OPTIONAL	deprecated Features marked as deprecated are included in the specification as reference to older implementations or specifications, but are OPTIONAL and discouraged.
+glossary	MUST	Only features which have existing or in-progress replacements MUST be deprecated in this specification.
+glossary	MAY	Implementations which do not already include support for the feature MAY implement deprecated features for reasons of backwards compatibility with existing content, but content authors creating content SHOULD NOT use deprecated features, unless there is no other way to solve a use case.
+glossary	SHOULD NOT	Other specifications which reference this specification SHOULD NOT use deprecated features, but SHOULD point instead to the replacements of which the feature is deprecated in favor.
+glossary	MAY	A host language MAY define one or more ways to determine the order of targets, such as document order, a numerical index defined per focus target, explicit pointers between focus targets, or a hybrid of different models.
+glossary	MAY	Each document MAY contain multiple focus rings, or conditional focus rings.
+glossary	MAY	An IME MAY also be used for dictionary-based word completion, such as on mobile devices.
+w3c-conventions	MUST	The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” in the normative parts of this document are to be interpreted as described in RFC 2119.

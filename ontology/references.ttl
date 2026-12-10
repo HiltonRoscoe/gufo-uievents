@@ -1,0 +1,180 @@
+@prefix uievents: <https://hiltonroscoe.com/ns/gufo/uievents#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Citation records for the four pinned editions. The spine does not import
+# this vocabulary. A reasoned module does not import this file.
+# Edition anchors for the four pins are bookkeeping IRIs in this file.
+# Nothing owl:imports those anchors. Cross-edition rows use them so a
+# different cited date is not treated as the pinned text.
+
+<https://hiltonroscoe.com/ns/gufo/uievents#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ,
+                <https://hiltonroscoe.com/ns/gufo/uievents#> ;
+    dc:title "gUFO-UI Events citation records"@en ;
+    rdfs:comment "Bibliography of the four pinned editions. Not part of the reasoned graph."@en .
+
+uievents:edition-uievents a owl:Ontology ;
+    rdfs:label "UI Events edition anchor"@en ;
+    cit:modeledEdition "UI Events, W3C Working Draft, 21 February 2026" .
+
+uievents:edition-keys a owl:Ontology ;
+    rdfs:label "key values edition anchor"@en ;
+    cit:modeledEdition "UI Events KeyboardEvent key Values, W3C Recommendation, 22 April 2025" .
+
+uievents:edition-pointer a owl:Ontology ;
+    rdfs:label "pointer events edition anchor"@en ;
+    cit:modeledEdition "Pointer Events Level 4, W3C Working Draft, 8 October 2026" .
+
+uievents:edition-pointer-lock a owl:Ontology ;
+    rdfs:label "pointer lock edition anchor"@en ;
+    cit:modeledEdition "Pointer Lock 2.0, W3C Working Draft, 25 February 2026" .
+
+# --- Dates inside the family that are not the pins ---
+
+uievents:citedUiEvents20240907 a markup:ReferencedPublication ;
+    rdfs:label "UI Events, W3C Working Draft, 7 September 2024"@en ;
+    cit:citedEdition "UI Events, W3C Working Draft, 7 September 2024" ;
+    cit:modeledBy uievents:edition-uievents ;
+    rdfs:comment "Cited by the key-values recommendation. The pin is the working draft of 21 February 2026. T2. Not an import."@en .
+
+uievents:citedPointerEvents20260211 a markup:ReferencedPublication ;
+    rdfs:label "Pointer Events, W3C Working Draft, 11 February 2026"@en ;
+    cit:citedEdition "Pointer Events, W3C Working Draft, 11 February 2026" ;
+    cit:modeledBy uievents:edition-pointer ;
+    rdfs:comment "Cited by UI Events of 21 February 2026 and by Pointer Lock of 25 February 2026. The pin is the working draft of 8 October 2026. T2. Not an import."@en .
+
+uievents:citedPointerLock20250929 a markup:ReferencedPublication ;
+    rdfs:label "Pointer Lock 2.0, W3C Working Draft, 29 September 2025"@en ;
+    cit:citedEdition "Pointer Lock 2.0, W3C Working Draft, 29 September 2025" ;
+    cit:modeledBy uievents:edition-pointer-lock ;
+    rdfs:comment "Cited by UI Events of 21 February 2026. The pin is the working draft of 25 February 2026. T2. Not an import."@en .
+
+# --- T2, external ontologies, no import ---
+
+uievents:citedDom a markup:ReferencedPublication ;
+    rdfs:label "DOM Standard, Living Standard"@en ;
+    cit:citedEdition "DOM Standard, Living Standard" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/dom#> ;
+    rdfs:comment "Normative in UI Events, Pointer Events, and Pointer Lock. The entry is the undated living standard. gufo-dom models the review draft of 15 June 2020. T2. Not an import. Not a subclass of dom:EventObject. Alignment is ontology/alignment.ttl."@en .
+
+<https://hiltonroscoe.com/ns/gufo/dom#> cit:modeledEdition "DOM Standard Review Draft, 15 June 2020" .
+
+uievents:citedHtml a markup:ReferencedPublication ;
+    rdfs:label "HTML Standard, Living Standard"@en ;
+    cit:citedEdition "HTML Standard, Living Standard" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/html#> ;
+    rdfs:comment "Normative. The entry is the undated living standard. gufo-html models HTML5, W3C Recommendation, 28 October 2014. T2. Not an import. No Window class."@en .
+
+uievents:citedHtml401 a markup:ReferencedPublication ;
+    rdfs:label "HTML 4.01 Specification, 27 March 2018"@en ;
+    cit:citedEdition "HTML 4.01 Specification, 27 March 2018" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/html#> ;
+    rdfs:comment "Normative in Pointer Events, dated 27 March 2018 in that bibliography. gufo-html models HTML5, W3C Recommendation, 28 October 2014. T2. Not an import. No HTML 4.01 element class."@en .
+
+<https://hiltonroscoe.com/ns/gufo/html#> cit:modeledEdition "HTML5, W3C Recommendation, 28 October 2014" .
+
+uievents:citedUax15 a markup:ReferencedPublication ;
+    rdfs:label "Unicode Normalization Forms, 14 August 2024"@en ;
+    cit:citedEdition "UAX #15, 14 August 2024, revision 56" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/uax15#> ;
+    rdfs:comment "Normative in the key-values recommendation. The entry is revision 56. gufo-uax15 models revision 58, 2026-08-12. T2. Not an import. A key string is not the NFC individual."@en .
+
+<https://hiltonroscoe.com/ns/gufo/uax15#> cit:modeledEdition "UAX #15 revision 58, 2026-08-12, Unicode 18.0.0" .
+
+uievents:citedCss21 a markup:ReferencedPublication ;
+    rdfs:label "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1) Specification, 7 June 2011"@en ;
+    cit:citedEdition "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1) Specification, 7 June 2011" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/css#> ;
+    rdfs:comment "Normative in Pointer Events, dated 7 June 2011. gufo-css models that recommendation together with the in-place edits of 12 April 2016 and 07 December 2021. The dates are not the same edition string. T2. Not an import. touch-action is not a CSS 2.1 property, and no CSS property class is declared here."@en .
+
+<https://hiltonroscoe.com/ns/gufo/css#> cit:modeledEdition "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1), W3C Recommendation 07 June 2011, edited in place 12 April 2016 and 07 December 2021" .
+
+# --- T4, no modeled ontology, or no construct of the same idea ---
+
+uievents:citedCssColor3 a markup:ReferencedPublication ;
+    rdfs:label "CSS Color Module Level 3, W3C Recommendation, 18 January 2022"@en ;
+    cit:citedEdition "CSS Color Module Level 3, W3C Recommendation, 18 January 2022" ;
+    rdfs:comment "Normative in UI Events. The css-core spine names that recommendation as a module. This family declares no color class. T4. Not an import."@en .
+
+uievents:citedCssomView a markup:ReferencedPublication ;
+    rdfs:label "CSSOM View Module, W3C Working Draft, 16 September 2025"@en ;
+    cit:citedEdition "CSSOM View Module, W3C Working Draft, 16 September 2025" ;
+    rdfs:comment "Normative in Pointer Events. No ontology of that draft. T4."@en .
+
+uievents:citedCssOverflow3 a markup:ReferencedPublication ;
+    rdfs:label "CSS Overflow Module Level 3, W3C Working Draft, 7 October 2025"@en ;
+    cit:citedEdition "CSS Overflow Module Level 3, W3C Working Draft, 7 October 2025" ;
+    rdfs:comment "Normative in Pointer Events. No ontology of that draft. T4."@en .
+
+uievents:citedCssPosition3 a markup:ReferencedPublication ;
+    rdfs:label "CSS Positioned Layout Module Level 3, W3C Working Draft, 7 October 2025"@en ;
+    cit:citedEdition "CSS Positioned Layout Module Level 3, W3C Working Draft, 7 October 2025" ;
+    rdfs:comment "Normative in Pointer Events. No ontology of that draft. T4."@en .
+
+uievents:citedDomLevel3Core a markup:ReferencedPublication ;
+    rdfs:label "Document Object Model (DOM) Level 3 Core Specification, 28 September 2021"@en ;
+    cit:citedEdition "Document Object Model (DOM) Level 3 Core Specification, 28 September 2021" ;
+    rdfs:comment "Normative in UI Events, dated 28 September 2021 in that bibliography. That date is not the DOM review draft of 15 June 2020, so modeledBy is not the DOM ontology. No ontology of this entry. T4."@en .
+
+uievents:citedWebIdl a markup:ReferencedPublication ;
+    rdfs:label "Web IDL Standard, Living Standard"@en ;
+    cit:citedEdition "Web IDL Standard, Living Standard" ;
+    rdfs:comment "Normative. gufo-webidl has no ontology document. T4. A mixin is not declared as an OWL class."@en .
+
+uievents:citedInfra a markup:ReferencedPublication ;
+    rdfs:label "Infra Standard, Living Standard"@en ;
+    cit:citedEdition "Infra Standard, Living Standard" ;
+    rdfs:comment "Normative. No ontology. T4."@en .
+
+uievents:citedEcmascript a markup:ReferencedPublication ;
+    rdfs:label "ECMAScript Language Specification"@en ;
+    cit:citedEdition "ECMAScript Language Specification" ;
+    rdfs:comment "Normative in Pointer Events. Undated multipage URL. No ontology. T4."@en .
+
+uievents:citedFullscreen a markup:ReferencedPublication ;
+    rdfs:label "Fullscreen API Standard, Living Standard"@en ;
+    cit:citedEdition "Fullscreen API Standard, Living Standard" ;
+    rdfs:comment "Normative in Pointer Lock. No ontology. T4."@en .
+
+uievents:citedTouchEvents a markup:ReferencedPublication ;
+    rdfs:label "Touch Events, W3C Recommendation, 10 October 2013"@en ;
+    cit:citedEdition "Touch Events, W3C Recommendation, 10 October 2013" ;
+    rdfs:comment "Normative in Pointer Events. No ontology. T4. No touch-event class is declared here."@en .
+
+uievents:citedRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "Key words for use in RFCs to Indicate Requirement Levels, March 1997"@en ;
+    cit:citedEdition "RFC 2119, March 1997" ;
+    rdfs:comment "Normative. No ontology. T4."@en .
+
+uievents:citedRfc8174 a markup:ReferencedPublication ;
+    rdfs:label "Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words, May 2017"@en ;
+    cit:citedEdition "RFC 8174, May 2017" ;
+    rdfs:comment "Normative in Pointer Events. No ontology. T4."@en .
+
+uievents:citedWebDriverBidi a markup:ReferencedPublication ;
+    rdfs:label "WebDriver BiDi, W3C Working Draft, 8 October 2026"@en ;
+    cit:citedEdition "WebDriver BiDi, W3C Working Draft, 8 October 2026" ;
+    rdfs:comment "Normative in Pointer Events. No ontology. T4."@en .
+
+uievents:citedCodeValues20250422 a markup:ReferencedPublication ;
+    rdfs:label "UI Events KeyboardEvent code Values, W3C Recommendation, 22 April 2025"@en ;
+    cit:citedEdition "UI Events KeyboardEvent code Values, W3C Recommendation, 22 April 2025" ;
+    rdfs:comment "Normative in UI Events of 21 February 2026. Not a pinned member. No repository. T4. No code-value token is declared here."@en .
+
+uievents:citedCodeValues20230530 a markup:ReferencedPublication ;
+    rdfs:label "UI Events KeyboardEvent code Values, Candidate Recommendation, 30 May 2023"@en ;
+    cit:citedEdition "UI Events KeyboardEvent code Values, Candidate Recommendation, 30 May 2023" ;
+    rdfs:comment "Normative in the key-values recommendation. A different edition from the recommendation of 22 April 2025. No repository. T4."@en .
+
+uievents:citedUnicodeLatest a markup:ReferencedPublication ;
+    rdfs:label "The Unicode Standard"@en ;
+    cit:citedEdition "The Unicode Standard, latest version" ;
+    rdfs:comment "Normative in the key-values recommendation. The entry is the undated latest-version URL. A latest-version URL is not an edition match. gufo-unicode-core has no ontology document. T4."@en .
+
+# T1. Grove, XDM, the function library, and serialization are not cited.
+# They are not imported, and this ontology declares no class in those namespaces.
